@@ -1,0 +1,123 @@
+{
+  "status": "COHORT_AND_ARM_MANIFEST_FROZEN_NO_SHIFT_RUNS",
+  "selected_ids": [
+    "9QDV",
+    "9AYN",
+    "9KWV",
+    "3Q46",
+    "4JP6",
+    "7Q0O",
+    "2WFI",
+    "5AL6",
+    "4YSL",
+    "2XRH",
+    "6STL",
+    "5FAF",
+    "9LTB",
+    "3BMZ",
+    "2OPC",
+    "1Y8A",
+    "4KWD",
+    "3LWA",
+    "3B4Q",
+    "8KIH",
+    "1MG7",
+    "2GSV",
+    "3UCE",
+    "8CIH"
+  ],
+  "reserves": [
+    "4HS1",
+    "4BJ0",
+    "3QPA",
+    "1V5V",
+    "4J8C",
+    "4WH5",
+    "5D22",
+    "1XT8"
+  ],
+  "per_band": {
+    "le1.0": [
+      "9QDV",
+      "9AYN",
+      "9KWV",
+      "3Q46",
+      "4JP6",
+      "7Q0O",
+      "2WFI",
+      "5AL6"
+    ],
+    "gt1.0_le1.5": [
+      "4YSL",
+      "2XRH",
+      "6STL",
+      "5FAF",
+      "9LTB",
+      "3BMZ",
+      "2OPC",
+      "1Y8A"
+    ],
+    "gt1.5_le2.0": [
+      "4KWD",
+      "3LWA",
+      "3B4Q",
+      "8KIH",
+      "1MG7",
+      "2GSV",
+      "3UCE",
+      "8CIH"
+    ]
+  },
+  "original_download_manifest_sha256": "cd2f84ee079d6e20e4b0a3e954f896dae993ee0fa39677d120482f3cb8b882b7",
+  "selected_manifest_sha256": "e5ec7e74d854fec3495eec555b702179259b5b01aecda4e9638f14577168ed21",
+  "all_candidate_decisions_sha256": "1016b5f10daeaf9e201952cec3bbca4442cef51ad7dd2c54b4b6260348e57043",
+  "arms": [
+    "stock",
+    "cac_plus",
+    "cac_minus",
+    "nca_plus",
+    "nca_minus",
+    "cacn_plus",
+    "cacn_minus",
+    "tau_plus",
+    "tau_minus",
+    "compensated_plus",
+    "compensated_minus",
+    "aco_plus",
+    "aco_minus",
+    "ocn_plus",
+    "ocn_minus"
+  ],
+  "planned_unique_structure_arms": 360,
+  "stock_repeats": [
+    "9QDV",
+    "4YSL",
+    "4KWD"
+  ],
+  "kit_files_sha256": {
+    "audit_base.py": "f91bdcc0c3c26eebdc5c0e17cc90b0fc6ca5a67c31f37630070249d10c5f98ef",
+    "audit_stock.py": "5f332884bbd3754374d3f785afd99787f4c53ad88a9ef8d1c3fe927e3c119f2b",
+    "check_selection.py": "2195327cc6bd47fd54697b98955cfe15207b04bf45ce3c3f061b745beeab973b",
+    "download_manifest.tsv": "cd2f84ee079d6e20e4b0a3e954f896dae993ee0fa39677d120482f3cb8b882b7",
+    "freeze.py": "c6e9100f82114934ee0f5d9e37db46d4d8558a0b8e8fc86dce681f5efad10112",
+    "helpers.py": "e8b888e3fe2c8d487c2df8d1cfa3be90fcbaa34ddf84184dfb2e9803038f4bd3",
+    "protocol.phil": "c510fc195b30586a8c646be4ba5217b61b632b34a570de86068e6fa4ec8b691d",
+    "README.md": "499c2443a401271125eb3e9d8f5b6102ca76a5c9cacd34251acff6d21ca8857d",
+    "REVIEWED_FIRST_STOCK.json": "559284e7bc275ffbd43c56ba8c719bebdbb686b37571a9b671afe88c161d149d",
+    "run.sh": "d83ada85ac0b5a1bf7503595af16e5446cc92c291cd4306ebd504af4ff9766b3",
+    "run_refine.py": "53afd8e6fd9277146705726fe55b331aae6ae6ee4bb3003a9677cc0e470c5dd2",
+    "selection.py": "e954adabc478ab584dc0b106d6c8e99093d89ce38732a82ef12a057bf67372b8",
+    "SHA256SUMS.txt": "048281a41eb243f6f4ef28d7d171e554db7fe8d8c97d9e9e4d3a2c3de9fd32ae"
+  },
+  "reviewed_exclusions_sha256": "f5d43815abf9666635611d41320bd3f9a5d8f90b80bfff152287602f063842d5",
+  "matrix_extension_disclosure": "ACO +/-1 and OCN +/-1 are added to the original 11-arm protocol after pilot inspection and before expanded signed outcomes. Exploratory matrix endpoint; original primary contrast unchanged.",
+  "primary_contrast": "Equal-structure mean of mean(CAC,NCA) transmission minus mean(ACN,tau) transmission; band-stratified structure bootstrap 10000 draws seed20261106",
+  "key_secondary": "Compensated minus isolated ACN on identical junctions, equal structure weights",
+  "resolution_analysis": "Exploratory; no inference from two pilots",
+  "stock_reuse": "Eligible stock outputs are candidates for reuse only after the final batch runner verifies these saved hashes and protocol identity. No refinement run is launched here.",
+  "limits": [
+    "Eligibility audits do not establish convergence",
+    "Sites/chains within a crystal are not independent structure replicates",
+    "Do not replace failures after viewing shifted outcomes; retain attrition"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS_END_TO_END_SYNTHETIC_PIPELINE",
+  "synthetic_structures": 60,
+  "draws": 10,
+  "source_hash_guard_overridden_only_in_isolated_test_process": true,
+  "fixed_reference_estimates_reproduced": true,
+  "next_identity_flag_disagreements": 0,
+  "json_serialization_passed": true
+}

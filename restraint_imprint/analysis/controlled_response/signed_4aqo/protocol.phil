@@ -1,0 +1,13 @@
+data_manager.fmodel.xray_data.r_free_flags.test_flag_value = 0
+refinement.refine.strategy = individual_sites
+refinement.main.number_of_macro_cycles = 1
+refinement.main.ordered_solvent = False
+refinement.main.nqh_flips = False
+refinement.main.flip_peptides = False
+refinement.main.apply_overall_isotropic_scale_to_adp = False
+refinement.target_weights.optimize_xyz_weight = False
+refinement.target_weights.fix_wxc = 1.0
+refinement.pdb_interpretation.restraints_library.cdl = True
+refinement.pdb_interpretation.restraints_library.omega_cdl = False
+refinement.output.write_geo_file = True
+refinement.output.write_final_geo_file = True

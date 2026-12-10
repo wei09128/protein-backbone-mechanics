@@ -1,0 +1,9 @@
+before_pro angle_CaCN structures 6570
+before_pro angle_O_C_N_next structures 6571
+before_pro bond_C_N_next structures 6570
+before_pro angle_CA_C_O structures 6570
+before_gly_placebo angle_CaCN structures 7339
+before_gly_placebo angle_O_C_N_next structures 7338
+before_gly_placebo bond_C_N_next structures 7339
+before_gly_placebo angle_CA_C_O structures 7338
+Done /mnt/c/Wei/PBM/pbm_required_checks.mvof9b/ptrans_checks

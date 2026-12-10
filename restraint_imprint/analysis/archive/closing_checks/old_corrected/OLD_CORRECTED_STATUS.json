@@ -1,0 +1,8 @@
+{
+  "status": "CANDIDATE_COMPARISONS_WRITTEN",
+  "sources": [
+    "/mnt/c/Wei/PBM/pbm_rdd_did_results_v1/RESULTS.json"
+  ],
+  "rows": 48,
+  "scope": "No DiD using sample-derived switch dates is promoted or compared."
+}

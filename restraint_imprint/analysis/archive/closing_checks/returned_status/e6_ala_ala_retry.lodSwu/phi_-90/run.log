@@ -1,0 +1,100 @@
+CondaError: KeyboardInterrupt
+
+Unknown Error:
+Traceback (most recent call last):
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/geometric/optimize.py", line 1399, in main
+    run_optimizer(**args)
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/geometric/optimize.py", line 1367, in run_optimizer
+    progress = Optimize(coords, M, IC, engine, dirname, params)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/geometric/optimize.py", line 1155, in Optimize
+    return optimizer.optimizeGeometry()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/geometric/optimize.py", line 1073, in optimizeGeometry
+    self.calcEnergyForce()
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/geometric/optimize.py", line 312, in calcEnergyForce
+    spcalc = self.engine.calc(self.X, self.dirname, read_data=(self.Iteration==0))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/geometric/engine.py", line 257, in calc
+    result = self.calc_new(coords, dirname)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/geometric/engine.py", line 1424, in calc_new
+    subprocess.check_call('psi4%s input.dat run.out' % self.nt(), cwd=dirname, shell=True)
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/subprocess.py", line 408, in check_call
+    retcode = call(*popenargs, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/subprocess.py", line 391, in call
+    return p.wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/subprocess.py", line 2053, in _wait
+    (pid, sts) = self._try_wait(0)
+                 ^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/subprocess.py", line 2011, in _try_wait
+    (pid, sts) = os.waitpid(self.pid, wait_flags)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/bin/geometric-optimize", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/geometric/optimize.py", line 1399, in main
+    run_optimizer(**args)
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/geometric/optimize.py", line 1367, in run_optimizer
+    progress = Optimize(coords, M, IC, engine, dirname, params)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/geometric/optimize.py", line 1155, in Optimize
+    return optimizer.optimizeGeometry()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/geometric/optimize.py", line 1073, in optimizeGeometry
+    self.calcEnergyForce()
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/geometric/optimize.py", line 312, in calcEnergyForce
+    spcalc = self.engine.calc(self.X, self.dirname, read_data=(self.Iteration==0))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/geometric/engine.py", line 257, in calc
+    result = self.calc_new(coords, dirname)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/geometric/engine.py", line 1424, in calc_new
+    subprocess.check_call('psi4%s input.dat run.out' % self.nt(), cwd=dirname, shell=True)
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/subprocess.py", line 408, in check_call
+    retcode = call(*popenargs, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/subprocess.py", line 391, in call
+    return p.wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/subprocess.py", line 2053, in _wait
+    (pid, sts) = self._try_wait(0)
+                 ^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/subprocess.py", line 2011, in _try_wait
+    (pid, sts) = os.waitpid(self.pid, wait_flags)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/bin/psi4", line 375, in <module>
+    exec(content)
+  File "<string>", line 61, in <module>
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/psi4/driver/driver.py", line 646, in gradient
+    wfn = procedures['gradient'][lowername](lowername, molecule=molecule, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/psi4/driver/procrouting/proc.py", line 96, in select_scf_gradient
+    return func(name, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/psi4/driver/procrouting/proc.py", line 2860, in run_scf_gradient
+    ref_wfn = run_scf(name, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/psi4/driver/procrouting/proc.py", line 2760, in run_scf
+    scf_wfn = scf_helper(name, post_scf=False, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/psi4/driver/procrouting/proc.py", line 2047, in scf_helper
+    e_scf = scf_wfn.compute_energy()
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/psi4/driver/procrouting/scf_proc/scf_iterator.py", line 86, in scf_compute_energy
+    self.iterations()
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/psi4/driver/procrouting/scf_proc/scf_iterator.py", line 377, in scf_iterate
+    self.form_G()
+KeyboardInterrupt

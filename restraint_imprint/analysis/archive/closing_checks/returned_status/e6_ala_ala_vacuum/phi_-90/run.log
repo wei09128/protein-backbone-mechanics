@@ -1,0 +1,100 @@
+Dihedral 11-9-15-16
+Dihedral 11-9-15-17
+Dihedral 9-15-17-18
+Dihedral 16-15-17-18
+Dihedral 16-15-17-19
+Dihedral 15-17-19-20
+Dihedral 15-17-19-21
+Dihedral 18-17-19-20
+Dihedral 18-17-19-21
+Dihedral 18-17-19-25
+Dihedral 17-19-21-22
+Dihedral 17-19-21-23
+Dihedral 17-19-21-24
+Dihedral 20-19-21-22
+Dihedral 20-19-21-23
+Dihedral 20-19-21-24
+Dihedral 25-19-21-22
+Dihedral 25-19-21-23
+Dihedral 25-19-21-24
+Dihedral 17-19-25-26
+Dihedral 20-19-25-26
+Dihedral 20-19-25-27
+Dihedral 21-19-25-26
+Dihedral 21-19-25-27
+Dihedral 19-25-27-28
+Dihedral 26-25-27-28
+Dihedral 26-25-27-29
+Dihedral 25-27-29-30
+Dihedral 25-27-29-31
+Dihedral 25-27-29-32
+Dihedral 28-27-29-30
+Dihedral 28-27-29-31
+Dihedral 28-27-29-32
+Translation-X 1-32
+Translation-Y 1-32
+Translation-Z 1-32
+Rotation-A 1-32
+Rotation-B 1-32
+Rotation-C 1-32
+<class 'geometric.internal.Dihedral'> : 66
+<class 'geometric.internal.Distance'> : 31
+<class 'geometric.internal.Angle'> : 48
+<class 'geometric.internal.OutOfPlane'> : 6
+<class 'geometric.internal.TranslationX'> : 1
+<class 'geometric.internal.TranslationY'> : 1
+<class 'geometric.internal.TranslationZ'> : 1
+<class 'geometric.internal.RotationA'> : 1
+<class 'geometric.internal.RotationB'> : 1
+<class 'geometric.internal.RotationC'> : 1
+#===================================================================================#
+#| [91mNote: Detected the use of DFT for a system containing only one fragment.[0m        |#
+#|                                                                                 |#
+#| DFT calculations that use small to medium-sized grids can sometimes result in   |#
+#| energies and/or gradients that are not translationally/rotationally invariant,  |#
+#| which varies depending on the QC program used.                                  |#
+#|                                                                                 |#
+#| Spurious translation/rotation contributions to the energy and/or gradient       |#
+#| may cause convergence failure that is observable as 'movement' or 'tumbling'    |#
+#| of the molecule in the optimization output. If observed, rerun the calculation  |#
+#| using --coordsys dlc and --subfrctor 2. It will project out overall translation |#
+#| and rotation from the optimization space.                                       |#
+#===================================================================================#
+Dropping DLC 92 (almost redundant); after projection norm is 4.439e-07 of original - ov(ui, ui) = 8.826e-15
+Dropping DLC 92 (almost redundant); after projection norm is 0.000e+00 of original - ov(ui, ui) = -2.659e-14
+Constraint                         Current      Target       Diff.
+Dihedral 2-5-7-9                 180.00000   180.00000     0.00000
+Dihedral 5-7-9-15                -60.00000   -60.00000     0.00000
+Dihedral 7-9-15-17               -40.00000   -40.00000    -0.00000
+Dihedral 9-15-17-19              180.00000   180.00000    -0.00000
+Dihedral 15-17-19-25             -90.00000   -90.00000     0.00000
+Dihedral 17-19-25-27             -40.00000   -40.00000    -0.00000
+Dihedral 19-25-27-29             180.00000   180.00000    -0.00000
+> ===== Optimization Info: ====
+> Job type: Energy minimization
+> Maximum number of optimization cycles: 300
+> Initial / maximum trust radius (Angstrom): 0.100 / 0.300
+> Convergence Criteria:
+> Will converge when all 5 criteria are reached:
+>  |Delta-E| < 1.00e-06
+>  RMS-Ortho-Grad < 3.00e-04
+>  Max-Ortho-Grad < 4.50e-04
+>  RMS-Disp  < 1.20e-03
+>  Max-Disp  < 1.80e-03
+> 
+> Constraints are requested. The following criterion is added:
+>  Max Constraint Violation (in Angstroms/degrees) < 1.00e-02 
+> === End Optimization Info ===
+Step    0 : Gradient = 1.952e-02/5.923e-02 (rms/max) Energy = -742.4076614232
+Hessian Eigenvalues: 1.61295e-03 1.80751e-03 2.28607e-03 ... 2.51362e+00 4.99298e+00 6.48470e+00
+Warning: Failed to enforce exact constraint satisfaction. Please remove possible redundant constraints. See below:
+Constraint                         Current      Target       Diff.
+Dihedral 2-5-7-9                 179.84632   180.00000    -0.15368
+Dihedral 5-7-9-15                -57.33474   -60.00000     2.66526
+Dihedral 7-9-15-17               -41.25150   -40.00000    -1.25150
+Dihedral 9-15-17-19             -179.93560   180.00000     0.06440
+Dihedral 15-17-19-25             -88.15466   -90.00000     1.84534
+Dihedral 17-19-25-27             -37.19582   -40.00000     2.80418
+Dihedral 19-25-27-29             -33.20186   180.00000   146.79814
+<<< Enforcing constraint satisfaction >>>
+Terminated

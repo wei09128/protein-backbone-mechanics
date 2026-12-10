@@ -1,0 +1,44 @@
+{
+  "status": "BATCH_ENDPOINT_SUMMARY_REVIEW_REQUIRED",
+  "locked_structures": 24,
+  "primary_bond_minus_isolated_angles": {
+    "n_structures": 19,
+    "by_band": {
+      "le1.0": 6,
+      "gt1.0_le1.5": 7,
+      "gt1.5_le2.0": 6
+    },
+    "estimate": 0.31455210057217853,
+    "ci95": [
+      0.2957130796900181,
+      0.3319255625807832
+    ],
+    "bootstrap": "Equal-structure mean; resample structures within bands, 10000 draws, seed20261106",
+    "scope": "Complete audited endpoint cases from the locked cohort; inspect attrition before population interpretation"
+  },
+  "secondary_compensated_minus_isolated_ACN": {
+    "n_structures": 19,
+    "by_band": {
+      "le1.0": 6,
+      "gt1.0_le1.5": 7,
+      "gt1.5_le2.0": 6
+    },
+    "estimate": 0.29465902617025724,
+    "ci95": [
+      0.27907279506094124,
+      0.3089197633121409
+    ],
+    "bootstrap": "Equal-structure mean; resample structures within bands, 10000 draws, seed20261106",
+    "scope": "Complete audited endpoint cases from the locked cohort; inspect attrition before population interpretation"
+  },
+  "matrix_complete_structures": 19,
+  "criterion_primary_positive_with_ci_above_zero": true,
+  "no_failed_structures_replaced": true,
+  "resolution_analysis": "Exploratory; individual structure and band summaries retained",
+  "limits": [
+    "One-cycle finite-protocol response, not proof of convergence",
+    "Original target edits are global across each structure",
+    "No site-based independent-structure confidence intervals",
+    "Failures and complete-pair denominators must be reported"
+  ]
+}

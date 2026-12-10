@@ -1,0 +1,1296 @@
+pdb_id	component	refinement_stratum	phenix_version_labels
+10AK	10AK	REFMAC	[]
+10BR	10BR	REFMAC	[]
+10CB	10CB	PHENIX_post_default	"[""1.20.1_4487""]"
+10CF	10CF	PHENIX_post_default	"[""1.20.1_4487""]"
+10CW	10CW	mixed_review	[]
+10CX	10CW	mixed_review	[]
+10GP	10GP	PHENIX_post_default	"[""1.20.1_4487""]"
+10GR	10GR	PHENIX_post_default	"[""1.20.1_4487""]"
+10GW	10GW	PHENIX_post_default	"[""1.21.2_5419""]"
+10GZ	10GZ	PHENIX_post_default	"[""1.20.1_4487""]"
+10HB	10HB	PHENIX_post_default	"[""1.20.1_4487""]"
+10HZ	10HZ	BUSTER	[]
+10IA	10HZ	BUSTER	[]
+10IZ	10IZ	PHENIX_post_default	"[""1.20.1_4487""]"
+10JX	10JX	PHENIX_post_default	"[""1.21.2_5419""]"
+10JY	10JX	PHENIX_post_default	"[""1.21.2_5419""]"
+10KZ	10KZ	BUSTER	[]
+10LG	10LG	PHENIX_post_default	"[""2.0_5904""]"
+10PS	10PA	PHENIX_post_default	"[""1.21.2_5419""]"
+10QF	10QF	REFMAC	[]
+10QG	10QF	REFMAC	[]
+10QH	10QF	REFMAC	[]
+10QI	10QF	REFMAC	[]
+10UR	10UR	PHENIX_post_default	"[""1.21.2_5419""]"
+10UT	10UT	PHENIX_post_default	"[""1.21.2_5419""]"
+10UV	10UV	PHENIX_post_default	"[""1.21.2_5419""]"
+10UW	10UW	PHENIX_post_default	"[""1.21.2_5419""]"
+10UX	10UW	PHENIX_post_default	"[""1.21.2_5419""]"
+10UY	10UT	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+10WY	10WY	PHENIX_post_default	"[""1.20.1_4487""]"
+10XA	10WY	PHENIX_post_default	"[""1.20.1_4487""]"
+10XC	10WY	PHENIX_post_default	"[""1.20.1_4487""]"
+10XD	10WY	PHENIX_post_default	"[""1.20.1_4487""]"
+10XE	10WY	PHENIX_post_default	"[""1.20.1_4487""]"
+10XF	10WY	PHENIX_post_default	"[""1.20.1_4487""]"
+10XG	10WY	PHENIX_post_default	"[""1.20.1_4487""]"
+10XH	10XH	PHENIX_post_default	"[""1.20.1_4487""]"
+10XL	10WY	PHENIX_post_default	"[""1.20.1_4487""]"
+10XN	10XN	PHENIX_post_default	"[""1.21.2_5419""]"
+10XO	10WY	PHENIX_post_default	"[""1.20.1_4487""]"
+10XP	10WY	PHENIX_post_default	"[""1.20.1_4487""]"
+10YM	10YM	PHENIX_post_default	"[""1.20.1_4487""]"
+10YP	10YM	PHENIX_post_default	"[""1.20.1_4487""]"
+10YR	10YM	PHENIX_post_default	"[""1.20.1_4487""]"
+10ZI	10ZI	REFMAC	[]
+11BM	10ZI	REFMAC	[]
+11CF	11CF	REFMAC	[]
+11CG	11CF	REFMAC	[]
+11CH	11CF	REFMAC	[]
+11EK	11EK	PHENIX_post_default	"[""1.20.1_4487""]"
+11KB	11KB	PHENIX_post_default	"[""1.21.2_5419""]"
+11KP	11KP	PHENIX_post_default	"[""1.21.2-5419""]"
+11LB	11KB	PHENIX_post_default	"[""1.21.2_5419""]"
+11LI	11LI	REFMAC	[]
+11OS	11OS	PHENIX_post_default	"[""(2.0_5750: ???)""]"
+11OT	11OS	PHENIX_post_default	"[""(2.0_5750: ???)""]"
+11OW	11OS	PHENIX_post_default	"[""(2.0_5740: ???)""]"
+11OX	11OS	PHENIX_post_default	"[""(2.0_5750: ???)""]"
+11PU	11PU	PHENIX_post_default	"[""2.0_5936""]"
+11TV	11TU	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+11TW	11TU	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+11UX	11UX	PHENIX_post_default	"[""1.20.1_4487""]"
+11UZ	11UX	PHENIX_post_default	"[""1.21""]"
+11VD	11UX	PHENIX_post_default	"[""1.21""]"
+11VF	11UX	PHENIX_post_default	"[""1.21""]"
+11VH	11UX	PHENIX_post_default	"[""1.21""]"
+11VL	11UX	PHENIX_post_default	"[""1.21""]"
+11VM	11UX	PHENIX_post_default	"[""1.21.2_5419""]"
+11WX	11WX	PHENIX_post_default	"[""2.0_5936""]"
+12AF	12AF	PHENIX_post_default	"[""1.20.1_4487""]"
+12EZ	12EZ	PHENIX_post_default	"[""1.20.1_4487""]"
+12HP	12HP	PHENIX_post_default	"[""2.0_5885""]"
+12KM	12KM	PHENIX_post_default	"[""(1.21.1_5286: ???)""]"
+12KO	12KM	PHENIX_post_default	"[""(1.21.1_5286: ???)""]"
+12LG	12LG	PHENIX_post_default	"[""(1.20.1-4487_final: ???)""]"
+12NQ	12NQ	PHENIX_post_default	"[""1.21.2_5419""]"
+12NR	12NQ	PHENIX_post_default	"[""1.20.1_4487""]"
+12NS	12NQ	PHENIX_post_default	"[""1.21.2_5419""]"
+12NT	12NQ	PHENIX_post_default	"[""1.20.1_4487""]"
+12NU	12NQ	PHENIX_post_default	"[""1.20.1_4487""]"
+12NV	12NQ	PHENIX_post_default	"[""1.20.1_4487""]"
+12NW	12NQ	PHENIX_post_default	"[""1.20.1_4487""]"
+12NX	12NQ	PHENIX_post_default	"[""1.21.2_5419""]"
+12NY	12NQ	PHENIX_post_default	"[""1.21.2_5419""]"
+12OA	12NQ	PHENIX_post_default	"[""1.20.1_4487""]"
+12QH	12AF	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+12SV	12AF	PHENIX_post_default	"[""(1.19.2_4158: ???)""]"
+12TA	12AF	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+12TD	12TD	PHENIX_post_default	"[""2.0_5848""]"
+12TH	12TH	PHENIX_post_default	"[""1.20.1_4487""]"
+12TI	12TI	PHENIX_post_default	"[""1.20.1_4487""]"
+12TJ	12TJ	PHENIX_post_default	"[""1.20.1_4487""]"
+12UX	12UX	REFMAC	[]
+12VD	12UX	REFMAC	[]
+12VQ	12UX	REFMAC	[]
+12VT	12UX	REFMAC	[]
+12VU	12AF	PHENIX_post_default	"[""1.21.2_5419""]"
+12VW	12UX	REFMAC	[]
+12WC	12AF	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+12XD	12AF	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+12XX	12TD	PHENIX_post_default	"[""2.0_5848""]"
+12YE	12YE	PHENIX_post_default	"[""1.20.1_4487""]"
+12YF	12AF	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+12YG	12YG	PHENIX_post_default	"[""1.20.1_4487""]"
+12YU	12YU	PHENIX_post_default	"[""1.20.1_4487""]"
+12ZG	12AF	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+12ZL	12AF	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+13AG	13AG	PHENIX_post_default	"[""1.20.1_4487""]"
+13AI	13AI	PHENIX_post_default	"[""1.20.1_4487""]"
+13BB	13BB	PHENIX_post_default	"[""2.0_5936""]"
+13BN	13BN	PHENIX_post_default	"[""1.20.1_4487""]"
+13BO	13BO	PHENIX_post_default	"[""1.20.1_4487""]"
+13BW	12AF	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+13CI	13CI	PHENIX_post_default	"[""1.20.1_4487""]"
+13CL	12AF	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+13CT	13CT	PHENIX_post_default	"[""1.20.1_4487""]"
+13CY	13CY	PHENIX_post_default	"[""2.0_5936""]"
+13DN	13DN	PHENIX_post_default	"[""1.20.1_4487""]"
+13DO	13DO	PHENIX_post_default	"[""1.20.1_4487""]"
+13EE	13EE	REFMAC	[]
+13FA	12AF	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+13FC	13FC	PHENIX_post_default	"[""2.0_5936""]"
+13FI	13FI	PHENIX_post_default	"[""1.21.2_5419""]"
+13FV	13FV	PHENIX_post_default	"[""1.21.2_5419""]"
+13FW	13FV	PHENIX_post_default	"[""1.21.2_5419""]"
+13FX	13FV	PHENIX_post_default	"[""1.21.2_5419""]"
+13HN	13FV	PHENIX_post_default	"[""1.21.2_5419""]"
+13HO	12AF	other	[]
+13IQ	13IQ	PHENIX_post_default	"[""1.20.1_4487""]"
+13IU	13IQ	PHENIX_post_default	"[""1.20.1_4487""]"
+13JG	13IQ	PHENIX_post_default	"[""1.20.1_4487""]"
+20ZO	20ZO	PHENIX_post_default	"[""1.20.1_4487""]"
+20ZP	20ZO	PHENIX_post_default	"[""1.20.1_4487""]"
+21AZ	21AZ	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+21CH	21CH	PHENIX_post_default	"[""(1.19.2_4158: ???)""]"
+21IH	21IH	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+21II	21IH	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+21NG	21NG	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+21NH	21NG	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+21VT	21VT	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+21WR	11OS	PHENIX_post_default	"[""1.21.2_5419""]"
+21XG	21XG	PHENIX_post_default	"[""2.0_5885""]"
+22DR	12AF	REFMAC	[]
+22FD	22FD	REFMAC	[]
+22FF	22FD	REFMAC	[]
+22FG	22FG	REFMAC	[]
+22FH	22FG	REFMAC	[]
+22GA	22GA	PHENIX_post_default	"[""(1.21.1_5286: ???)""]"
+22GU	22GU	PHENIX_post_default	"[""1.15.2_3472""]"
+22GV	22GU	PHENIX_post_default	"[""1.15.2_3472""]"
+22GW	22GU	PHENIX_post_default	"[""1.15.2_3472""]"
+22GX	22GU	PHENIX_post_default	"[""1.15.2_3472""]"
+22HH	22HH	REFMAC	[]
+22HI	22HH	REFMAC	[]
+22HJ	22HH	REFMAC	[]
+22HK	22HH	REFMAC	[]
+22HL	22HH	REFMAC	[]
+22LX	22LX	REFMAC	[]
+22MJ	22MJ	PHENIX_post_default	"[""1.20_4459""]"
+22NU	22NU	PHENIX_post_default	"[""1.20.1_4487""]"
+22OC	22OC	REFMAC	[]
+22VI	22VI	PHENIX_post_default	"[""2.0_5936""]"
+22YZ	22YZ	REFMAC	[]
+23LW	12AF	REFMAC	[]
+23LX	12AF	REFMAC	[]
+23LY	12AF	REFMAC	[]
+23LZ	12AF	REFMAC	[]
+23MC	12AF	REFMAC	[]
+23MD	12AF	REFMAC	[]
+23ME	12AF	REFMAC	[]
+23MF	12AF	REFMAC	[]
+23MG	12AF	REFMAC	[]
+23MH	12AF	REFMAC	[]
+23MI	12AF	REFMAC	[]
+23MJ	12AF	REFMAC	[]
+23WS	23WS	REFMAC	[]
+24AI	24AI	REFMAC	[]
+24AJ	24AJ	PHENIX_post_default	"[""1.20.1_4487""]"
+24AN	24AJ	PHENIX_post_default	"[""1.20.1_4487""]"
+24AO	24AJ	PHENIX_post_default	"[""1.20.1_4487""]"
+24AP	24AJ	PHENIX_post_default	"[""1.20.1_4487""]"
+24AQ	24AJ	PHENIX_post_default	"[""1.20.1_4487""]"
+24AW	24AJ	PHENIX_post_default	"[""1.20.1_4487""]"
+24AZ	24AI	REFMAC	[]
+24BD	24AJ	PHENIX_post_default	"[""1.20.1_4487""]"
+24BL	24AJ	PHENIX_post_default	"[""1.20.1_4487""]"
+24BS	24AJ	PHENIX_post_default	"[""1.20.1_4487""]"
+24BU	24AJ	PHENIX_post_default	"[""1.20.1_4487""]"
+24BW	24AJ	PHENIX_post_default	"[""1.20.1_4487""]"
+24BZ	24AJ	PHENIX_post_default	"[""1.20.1_4487""]"
+24CA	24AJ	PHENIX_post_default	"[""1.20.1_4487""]"
+24GC	24GC	REFMAC	[]
+24GD	24GC	REFMAC	[]
+24GE	24GC	REFMAC	[]
+24GF	24GC	REFMAC	[]
+24GH	24GH	REFMAC	[]
+24IL	24AI	REFMAC	[]
+24IR	24AI	REFMAC	[]
+24IS	24AI	REFMAC	[]
+24RR	24RR	REFMAC	[]
+24TD	24TD	REFMAC	[]
+24TE	24TD	REFMAC	[]
+24TF	24TD	REFMAC	[]
+25HK	25HK	PHENIX_post_default	"[""1.17.1_3660""]"
+25XZ	25XZ	PHENIX_post_default	"[""1.20.1_4487""]"
+25YD	25XZ	PHENIX_post_default	"[""1.20.1_4487""]"
+25YR	25YR	PHENIX_post_default	"[""v1.19.2_4158""]"
+26AO	26AO	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+27AA	27AA	REFMAC	[]
+27AE	27AE	PHENIX_post_default	"[""1.21.2_5419""]"
+27AF	27AE	PHENIX_post_default	"[""1.21.2_5419""]"
+27AH	27AH	PHENIX_post_default	"[""1.21.2_5419""]"
+27GY	27GY	REFMAC	[]
+27IL	27IL	PHENIX_post_default	"[""2.1_6048""]"
+27IV	27IV	PHENIX_post_default	"[""1.21.2_5419""]"
+27JK	27IV	PHENIX_post_default	"[""1.21.2_5419""]"
+27JQ	27IV	PHENIX_post_default	"[""1.21.2_5419""]"
+27LJ	27LJ	PHENIX_post_default	"[""1.12_2829""]"
+27ON	27ON	PHENIX_post_default	"[""(1.21.1_5286: ???)""]"
+27RD	27RD	PHENIX_post_default	"[""1.21.2_5419""]"
+27RQ	27RQ	PHENIX_post_default	"[""1.21.2_5419""]"
+28JB	28JB	PHENIX_post_default	"[""1.21.1-5286""]"
+28LK	28LK	PHENIX_post_default	"[""1.19.2_4158""]"
+28MT	28MT	mixed_review	[]
+28MU	28MT	mixed_review	[]
+28PB	28PB	REFMAC	[]
+28WB	28WB	REFMAC	[]
+28WL	28WL	REFMAC	[]
+29AJ	29AJ	PHENIX_post_default	"[""2.0_5936""]"
+29EI	29EI	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+29JC	29JC	BUSTER	[]
+29JO	29JO	REFMAC	[]
+29JQ	29JO	REFMAC	[]
+29JV	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+29JY	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+29KJ	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+29KX	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+29KY	29KY	PHENIX_post_default	"[""1.21.2_5419""]"
+29KZ	29KY	PHENIX_post_default	"[""1.21.2_5419""]"
+29LA	29KY	PHENIX_post_default	"[""1.21.2_5419""]"
+29LB	29KY	PHENIX_post_default	"[""1.21.2_5419""]"
+29LC	29KY	PHENIX_post_default	"[""1.21.2_5419""]"
+29LE	29KY	PHENIX_post_default	"[""1.21.2_5419""]"
+29LW	29LW	REFMAC	[]
+29LX	29LW	REFMAC	[]
+29MK	29MK	REFMAC	[]
+29MQ	29MK	REFMAC	[]
+29MT	29MK	REFMAC	[]
+29MW	29JC	BUSTER	[]
+29MX	29MX	PHENIX_post_default	"[""1.21rc1_5109""]"
+29NV	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+29NW	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+29OJ	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+29OK	12AF	REFMAC	[]
+29OO	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+29PW	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+29PZ	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+29QA	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+29QC	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+29QE	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+29QG	29QG	PHENIX_post_default	"[""1.21.2_5419""]"
+29QH	29QG	PHENIX_post_default	"[""2.0_5936""]"
+29QI	29QG	PHENIX_post_default	"[""1.21.2_5419""]"
+29QS	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+29QU	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+29QX	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+29RS	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+29RU	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+29RV	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+29RW	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+29TM	29TM	REFMAC	[]
+29TN	29TM	REFMAC	[]
+29UT	29TM	REFMAC	[]
+29UU	29TM	REFMAC	[]
+29ZE	29ZE	PHENIX_post_default	"[""(\""2.0_5936\"": ???)""]"
+30CT	30CT	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+30CU	30CT	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+30CV	30CT	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+30CW	30CT	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+30CX	30CT	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+30CY	30CT	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+30EW	30EW	REFMAC	[]
+30HE	30HE	PHENIX_pre_default	"[""1.8.4_1496""]"
+30KD	30KD	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+30SM	30SM	PHENIX_post_default	"[""(1.21_5207: ???)""]"
+30TV	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+30TW	30TW	BUSTER	[]
+30VA	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+31DF	31DF	REFMAC	[]
+31EE	31EE	PHENIX_post_default	"[""(1.14_3260: ???)""]"
+31GI	12AF	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+31GJ	12AF	PHENIX_post_default	"[""(2.1_6048: ???)""]"
+31HE	31HE	REFMAC	[]
+31KA	31KA	PHENIX_post_default	"[""1.21.1_5286""]"
+31KJ	31KJ	REFMAC	[]
+31LP	31LP	PHENIX_post_default	"[""1.20.1_4487""]"
+31LQ	31LP	PHENIX_post_default	"[""1.20.1_4487""]"
+31LR	31LP	PHENIX_post_default	"[""1.20.1_4487""]"
+31ML	31ML	PHENIX_post_default	"[""2.1_6048""]"
+31NP	31ML	PHENIX_post_default	"[""2.1_6048""]"
+31NS	31NS	PHENIX_post_default	"[""2.0""]"
+31NV	31ML	PHENIX_post_default	"[""2.1_6048""]"
+31NW	31ML	PHENIX_post_default	"[""2.1_6048""]"
+31OF	31ML	PHENIX_post_default	"[""2.1_6048""]"
+31VO	31VO	PHENIX_post_default	"[""2.2.1_6174""]"
+32MQ	32MQ	BUSTER	[]
+32NU	12AF	REFMAC	[]
+32PV	32PV	PHENIX_post_default	"[""1.21.2_5419""]"
+32XB	32XB	REFMAC	[]
+33CT	33CT	REFMAC	[]
+33CU	33CT	REFMAC	[]
+33CV	33CT	REFMAC	[]
+33ZJ	33ZJ	PHENIX_post_default	"[""1.17.1_3660""]"
+34PU	34PU	REFMAC	[]
+34RJ	34PU	REFMAC	[]
+34SN	34PU	REFMAC	[]
+34TV	30EW	PHENIX_post_default	"[""1.19.2_4158""]"
+35CF	35CF	REFMAC	[]
+35SB	35SB	PHENIX_post_default	"[""2.0_5936""]"
+35SL	35SL	PHENIX_post_default	"[""2.0_5936""]"
+35TM	35TM	PHENIX_post_default	"[""1.21.2_5419""]"
+35UG	35UG	PHENIX_post_default	"[""1.13_2998""]"
+35VX	35VX	PHENIX_post_default	"[""1.20.1_4487""]"
+35WF	10HZ	REFMAC	[]
+35WG	10HZ	REFMAC	[]
+36AC	36AC	PHENIX_post_default	"[""2.0_5885""]"
+36AW	36AW	PHENIX_post_default	"[""1.20.1_4487""]"
+36CA	36CA	PHENIX_post_default	"[""(1.18rc3_3805: ???)""]"
+36IQ	36IQ	PHENIX_post_default	"[""2.0_5848""]"
+36IW	36IW	PHENIX_post_default	"[""(dev_6082: ???)""]"
+36LN	36LN	REFMAC	[]
+36MB	36MB	PHENIX_post_default	"[""1.21.2_5419""]"
+36WK	36WK	PHENIX_post_default	"[""1.21.2_5419""]"
+36WN	36WK	PHENIX_post_default	"[""1.21.2_5419""]"
+36YY	13CY	PHENIX_post_default	"[""1.21_5207""]"
+36YZ	13CY	PHENIX_post_default	"[""1.21_5207""]"
+37BG	37BG	PHENIX_post_default	"[""(2.1_6048: ???)""]"
+37EL	37BG	PHENIX_post_default	"[""2.0_5936""]"
+37EO	37BG	PHENIX_post_default	"[""2.0_5936""]"
+37EP	37BG	PHENIX_post_default	"[""2.0_5936""]"
+37JY	37JY	PHENIX_post_default	"[""2.0_5885""]"
+37SN	37SN	PHENIX_post_default	"[""2.0_5936""]"
+37TG	37JY	PHENIX_post_default	"[""2.1-6048""]"
+39PL	12AF	PHENIX_post_default	"[""2.0_5885""]"
+43EA	43EA	PHENIX_post_default	"[""1.13_2998""]"
+43WJ	43WJ	REFMAC	[]
+44ND	44ND	PHENIX_post_default	"[""(1.20_4459: ???)""]"
+44NR	44ND	PHENIX_post_default	"[""(1.20_4459: ???)""]"
+44OO	44OO	REFMAC	[]
+45UQ	45UQ	PHENIX_post_default	"[""(2.0_5936: ???)""]"
+7I04	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I05	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I06	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I07	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I0E	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I0F	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I0H	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I0I	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I0J	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I0K	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I0L	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I0M	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I0O	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I0Q	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I0R	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I0S	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I0T	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I0X	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I0Y	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I0Z	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I10	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I11	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+7I12	7I04	PHENIX_post_default	"[""1.20.1_4487""]"
+9D08	12AF	PHENIX_post_default	"[""1.20.1_4487""]"
+9E72	9E72	REFMAC	[]
+9E9P	12AF	PHENIX_post_default	"[""1.17.1-3660""]"
+9E9W	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9EH9	9EH9	PHENIX_post_default	"[""1.21rc1_5015""]"
+9EHA	9EH9	PHENIX_post_default	"[""1.21.2_5419""]"
+9EHD	9EH9	PHENIX_post_default	"[""1.21rc1_5015""]"
+9EIC	9EH9	PHENIX_post_default	"[""1.21.2_5419""]"
+9EIK	9EH9	PHENIX_post_default	"[""1.21.2_5419""]"
+9FRP	9FRP	REFMAC	[]
+9FZN	9FZN	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9G2I	9FZN	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9G6Y	9G6Y	PHENIX_post_default	"[""1.19.2_4158""]"
+9G7L	9G7L	PHENIX_post_default	"[""1.21_5207""]"
+9H0D	9H0D	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9H0G	9H0D	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9HEF	9HEF	PHENIX_post_default	"[""1.21.1_5286""]"
+9HK7	12LG	PHENIX_post_default	"[""1.20.1_4487""]"
+9HK9	12LG	PHENIX_post_default	"[""1.20.1_4487""]"
+9HLN	9HLN	PHENIX_post_default	"[""1.21.2_5419""]"
+9HLV	9HLN	PHENIX_post_default	"[""1.21.2_5419""]"
+9HM3	9HLN	PHENIX_post_default	"[""1.21.2_5419""]"
+9HMJ	9HLN	PHENIX_post_default	"[""1.21.2_5419""]"
+9HT9	9HT9	REFMAC	[]
+9HTB	9HT9	BUSTER	[]
+9HWH	9HWH	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9HX8	9HX8	mixed_review	[]
+9I1Y	9I1Y	REFMAC	[]
+9I25	9I1Y	REFMAC	[]
+9I49	9I49	PHENIX_post_default	"[""1.20.1_4487""]"
+9I85	9I85	REFMAC	[]
+9I87	9HWH	PHENIX_post_default	"[""1.20.1_4487""]"
+9I99	9I99	REFMAC	[]
+9I9A	9I9A	REFMAC	[]
+9I9G	9I9G	REFMAC	[]
+9IAQ	9IAQ	REFMAC	[]
+9IBU	9IBU	REFMAC	[]
+9ID1	9ID1	REFMAC	[]
+9ID2	9ID1	REFMAC	[]
+9ID3	9ID1	REFMAC	[]
+9ID4	9ID1	REFMAC	[]
+9ID5	9ID1	REFMAC	[]
+9ID6	9ID1	REFMAC	[]
+9ID7	9ID1	REFMAC	[]
+9ID8	9ID1	REFMAC	[]
+9ID9	9ID1	REFMAC	[]
+9IDA	9ID1	REFMAC	[]
+9IDB	9ID1	REFMAC	[]
+9IDC	9ID1	REFMAC	[]
+9IDD	9ID1	REFMAC	[]
+9IDE	9ID1	REFMAC	[]
+9IDF	9ID1	REFMAC	[]
+9IDG	9ID1	REFMAC	[]
+9IDH	9ID1	REFMAC	[]
+9IDI	9ID1	REFMAC	[]
+9IDJ	9ID1	REFMAC	[]
+9IDK	9ID1	REFMAC	[]
+9IDL	9ID1	REFMAC	[]
+9IDM	9ID1	REFMAC	[]
+9IDN	9ID1	REFMAC	[]
+9IDO	9ID1	REFMAC	[]
+9IDP	9ID1	REFMAC	[]
+9IDQ	9ID1	REFMAC	[]
+9IDR	9ID1	REFMAC	[]
+9IDS	9ID1	REFMAC	[]
+9IDT	9ID1	REFMAC	[]
+9IDU	9ID1	REFMAC	[]
+9IDV	9ID1	REFMAC	[]
+9IDW	9ID1	REFMAC	[]
+9IDX	9ID1	REFMAC	[]
+9IDY	9ID1	REFMAC	[]
+9IDZ	9ID1	REFMAC	[]
+9IE0	9ID1	REFMAC	[]
+9IE1	9ID1	REFMAC	[]
+9IE2	9ID1	REFMAC	[]
+9IE3	9ID1	REFMAC	[]
+9IE4	9ID1	REFMAC	[]
+9IE5	9ID1	REFMAC	[]
+9IE6	9ID1	REFMAC	[]
+9IE7	9ID1	REFMAC	[]
+9IE8	9ID1	REFMAC	[]
+9IE9	9ID1	REFMAC	[]
+9IEA	9ID1	REFMAC	[]
+9IEB	9ID1	REFMAC	[]
+9IEC	9ID1	REFMAC	[]
+9IED	9ID1	REFMAC	[]
+9IEE	9ID1	REFMAC	[]
+9IEF	9ID1	REFMAC	[]
+9IEG	9ID1	REFMAC	[]
+9IEH	9ID1	REFMAC	[]
+9IEI	9ID1	REFMAC	[]
+9IEJ	9ID1	REFMAC	[]
+9IEK	9ID1	REFMAC	[]
+9IEL	9ID1	REFMAC	[]
+9IEM	9ID1	REFMAC	[]
+9IEN	9ID1	REFMAC	[]
+9IEO	9ID1	REFMAC	[]
+9IEP	9ID1	REFMAC	[]
+9IEQ	9ID1	REFMAC	[]
+9IER	9ID1	REFMAC	[]
+9IES	9ID1	REFMAC	[]
+9IET	9ID1	REFMAC	[]
+9IEU	9ID1	REFMAC	[]
+9IEV	9ID1	REFMAC	[]
+9IEX	9ID1	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9IH9	30HE	PHENIX_post_default	"[""dev_5373""]"
+9IW7	9IW7	PHENIX_post_default	"[""(1.15rc1_3423: ???)""]"
+9IW8	9IW7	PHENIX_post_default	"[""(1.15rc1_3423: ???)""]"
+9J5Q	9J5Q	PHENIX_post_default	"[""1.17.1_3660""]"
+9J5T	9J5Q	PHENIX_post_default	"[""1.17.1_3660""]"
+9JGT	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9JGU	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9JGV	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9JGW	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9JGY	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9JJS	9JJS	PHENIX_post_default	"[""1.19.2_4158""]"
+9JJZ	9JJS	PHENIX_post_default	"[""1.19.2_4158""]"
+9JS8	9JS8	PHENIX_post_default	"[""(1.16_3549: ???)""]"
+9JSC	9JS8	PHENIX_post_default	"[""(1.16_3549: ???)""]"
+9JV0	22YX	PHENIX_post_default	"[""1.19.1_4122""]"
+9JV9	9JS8	PHENIX_post_default	"[""(1.16_3549: ???)""]"
+9JVD	9JVD	PHENIX_post_default	"[""2.0_5936""]"
+9JVF	22YX	PHENIX_post_default	"[""1.19.1_4122""]"
+9JVI	9JS8	PHENIX_post_default	"[""(1.16_3549: ???)""]"
+9JVJ	22YX	PHENIX_post_default	"[""1.19.1_4122""]"
+9JW4	9JS8	PHENIX_post_default	"[""(1.21.1_5286: ???)""]"
+9KH0	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9KH1	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9KH3	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9KPG	9KPG	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9KU5	9KU5	PHENIX_post_default	"[""1.21.2_5419""]"
+9L52	9L52	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9L65	9L65	PHENIX_post_default	"[""(1.19.2_4158: ???)""]"
+9L87	9L87	PHENIX_post_default	"[""1.21.1_5127""]"
+9L8B	9L87	PHENIX_post_default	"[""1.21.1_5127""]"
+9L8H	9L8H	REFMAC	[]
+9LA8	9LA8	PHENIX_post_default	"[""1.19.1_4122""]"
+9LAC	9LA8	PHENIX_post_default	"[""1.20.1""]"
+9LDU	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9LEH	9LEH	PHENIX_post_default	"[""(1.17.1_3660: ???)""]"
+9LEI	9LEH	PHENIX_post_default	"[""(1.17.1_3660: ???)""]"
+9LEP	9LEP	PHENIX_post_default	"[""(1.19.2_4158: ???)""]"
+9LGQ	12AF	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9LH1	30HE	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9LHG	9LHG	PHENIX_post_default	"[""(1.10_2155: ???)""]"
+9LHI	9LHG	PHENIX_post_default	"[""(1.10_2155: ???)""]"
+9LIC	9LIC	mixed_review	[]
+9LK0	9LK0	PHENIX_post_default	"[""1.20.1_4487""]"
+9LLN	9LLN	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9LLO	9LLO	PHENIX_post_default	"[""(1.21rc1_5109: ???)""]"
+9LLP	9LLP	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9LLR	9LLR	PHENIX_post_default	"[""(1.11.1_2575: ???)""]"
+9LM7	9LM7	PHENIX_post_default	"[""(1.19.2_4158: ???)""]"
+9LMZ	9LMZ	PHENIX_post_default	"[""(1.18.2_3874: ???)""]"
+9LOA	9LOA	REFMAC	[]
+9LOM	9LOA	REFMAC	[]
+9LQ0	9LQ0	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9LSN	9LMZ	PHENIX_post_default	"[""(1.18.2_3874: ???)""]"
+9LVU	9LVU	PHENIX_post_default	"[""1.15.1_3469""]"
+9LYT	9LYT	PHENIX_post_default	"[""(1.14_3260: ???)""]"
+9LZM	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9LZO	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9LZP	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9LZS	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9M0H	9M0H	PHENIX_post_default	"[""1.20.1-4487""]"
+9M0L	22GA	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9M0U	9LOA	REFMAC	[]
+9M29	12AF	REFMAC	[]
+9M2J	22VI	REFMAC	[]
+9M2U	12AF	REFMAC	[]
+9M37	9M37	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9M39	9M37	PHENIX_version_review	"[""4.7""]"
+9M62	9M62	REFMAC	[]
+9M6Q	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9M6R	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9M6T	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9M6U	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9M6V	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9M9N	12AF	PHENIX_post_default	"[""(1.19.2_4158: ???)""]"
+9MBV	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9MCH	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9MCI	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9MCJ	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9MCK	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9MCM	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9MCN	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9MCO	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9MCP	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9MJS	10AK	REFMAC	[]
+9MJT	10AK	REFMAC	[]
+9MJU	10AK	BUSTER	[]
+9MJW	10AK	REFMAC	[]
+9MJX	10AK	REFMAC	[]
+9MJY	10AK	REFMAC	[]
+9MJZ	10AK	REFMAC	[]
+9MK0	10AK	REFMAC	[]
+9MUQ	9EH9	PHENIX_post_default	"[""1.21.2_5419""]"
+9MVN	9MVN	PHENIX_post_default	"[""2.0_5936""]"
+9MVR	9MVR	PHENIX_post_default	"[""1.20.1_4487""]"
+9MYT	9MYT	PHENIX_post_default	"[""1.21.2_5419""]"
+9MZ5	9MYT	PHENIX_post_default	"[""1.21.2_5419""]"
+9N1B	9N1B	PHENIX_post_default	"[""1.20.1_4487""]"
+9N1C	9N1B	PHENIX_post_default	"[""1.20.1_4487""]"
+9N1D	9N1B	PHENIX_post_default	"[""1.20.1_4487""]"
+9N2X	9N2X	PHENIX_post_default	"[""1.21.2_5419""]"
+9N2Y	9N2Y	PHENIX_post_default	"[""1.21.2_5419""]"
+9N2Z	9N2Y	PHENIX_post_default	"[""1.21.2_5419""]"
+9N3A	9N3A	PHENIX_post_default	"[""1.21.2-5419""]"
+9N42	9N42	REFMAC	[]
+9N5R	12AF	PHENIX_post_default	"[""1.21.1_5286""]"
+9N99	12AF	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9N9A	9N9A	PHENIX_post_default	"[""(1.19.1_4122: ???)""]"
+9N9T	12AF	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9NA0	12AF	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9NCE	9NCE	REFMAC	[]
+9NCL	9NCE	REFMAC	[]
+9NDU	9NDU	PHENIX_post_default	"[""1.21_5207-000""]"
+9NIC	9NIC	PHENIX_post_default	"[""(1.21.1_5286: 000)""]"
+9NME	12AF	PHENIX_post_default	"[""1.21_5207""]"
+9NMF	12AF	PHENIX_post_default	"[""1.21_5207""]"
+9NMG	12AF	PHENIX_post_default	"[""1.21_5207""]"
+9NQX	9NQX	REFMAC	[]
+9NS2	9NS2	PHENIX_post_default	"[""1.21.2_5419""]"
+9NTZ	9NTZ	PHENIX_post_default	"[""(dev_5438: ???)""]"
+9NU0	9NTZ	PHENIX_post_default	"[""(dev_5438: ???)""]"
+9NVT	9NVT	PHENIX_post_default	"[""1.21.2_5419""]"
+9NWG	9NWG	PHENIX_post_default	"[""(1.20_4459: ???)""]"
+9NZE	9NZE	PHENIX_post_default	"[""1.20.1_4487""]"
+9NZJ	10BR	PHENIX_post_default	"[""1.20.1_4487""]"
+9O00	9O00	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9O01	9O00	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9O03	9O00	PHENIX_post_default	"[""(1.21_5207: ???)""]"
+9O6B	9O6B	PHENIX_post_default	"[""1.18.2_3874""]"
+9O7U	9O7U	PHENIX_post_default	"[""1.20.1_4487""]"
+9OBH	12AF	BUSTER	[]
+9OC3	9OC3	PHENIX_post_default	"[""1.21.2_5419""]"
+9OCK	12AF	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9OFS	9OFS	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9OJT	12AF	PHENIX_post_default	"[""1.21.2_5419""]"
+9ON4	9ON4	PHENIX_post_default	"[""1.21.2_5419""]"
+9OOA	29TM	PHENIX_pre_default	"[""1.8.4_1496""]"
+9OOB	29TM	PHENIX_post_default	"[""1.20.1_4487""]"
+9OOF	29TM	PHENIX_post_default	"[""1.11.1-2575_1496""]"
+9OOJ	29TM	PHENIX_post_default	"[""1.11.1-2575_1496""]"
+9OT8	9OT8	PHENIX_post_default	"[""1.21_5207""]"
+9OXP	9OXP	PHENIX_post_default	"[""1.19.2_4158""]"
+9OZD	9OZD	PHENIX_post_default	"[""1.21.1_5286""]"
+9OZE	9OZE	PHENIX_post_default	"[""1.20.1_4487""]"
+9OZF	9OZE	PHENIX_post_default	"[""1.20.1_4487""]"
+9OZG	9OZE	PHENIX_post_default	"[""1.20.1-4487""]"
+9P0Q	9P0Q	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9P0R	9P0Q	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9P0S	9P0Q	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9P0T	9P0Q	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9P0U	9P0Q	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9P0V	9P0Q	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9P19	9P19	PHENIX_post_default	"[""1.21.2_5419""]"
+9P1A	9P19	PHENIX_post_default	"[""1.21.2_5419""]"
+9P1P	9P1O	PHENIX_post_default	"[""(1.18.2_3874: ???)""]"
+9P2U	9P2U	PHENIX_post_default	"[""(1.19.2_4158: ???)""]"
+9P3B	9P2U	PHENIX_post_default	"[""1.19.2_4158""]"
+9P3C	9P2U	PHENIX_post_default	"[""1.20.1_4487""]"
+9P3H	9P3H	REFMAC	[]
+9P47	9P47	PHENIX_post_default	"[""1.20.1_4487""]"
+9P48	9P47	PHENIX_post_default	"[""1.20.1_4487""]"
+9P49	9P47	PHENIX_post_default	"[""1.20.1_4487""]"
+9P4U	9P4U	REFMAC	[]
+9P50	9P50	REFMAC	[]
+9P5C	9P5C	REFMAC	[]
+9P6D	9P6D	REFMAC	[]
+9P6F	12AF	PHENIX_post_default	"[""1.18.2_3874""]"
+9PA9	12AF	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9PAA	12AF	PHENIX_post_default	"[""1.21.1_5286""]"
+9PAD	12AF	PHENIX_post_default	"[""1.21.1_5286""]"
+9PAH	12AF	PHENIX_post_default	"[""1.21.1_5286""]"
+9PAJ	12AF	PHENIX_post_default	"[""(1.21.1_5286: ???)""]"
+9PAK	12AF	PHENIX_post_default	"[""1.21.2_5419""]"
+9PAN	12AF	PHENIX_post_default	"[""1.21.2_5419""]"
+9PC1	9PC1	PHENIX_post_default	"[""1.19.2_4158""]"
+9PDO	9KPG	PHENIX_post_default	"[""1.20.1_4487""]"
+9PDZ	9PDZ	REFMAC	[]
+9PEP	9PEP	PHENIX_post_default	"[""1.21.1_5286""]"
+9PKQ	9PKQ	PHENIX_post_default	"[""1.21.1_5286""]"
+9PL3	9PL3	REFMAC	[]
+9PL4	9PL3	REFMAC	[]
+9PL6	9PL3	REFMAC	[]
+9PPU	9PPU	PHENIX_post_default	"[""1.20.1_4487""]"
+9PQ8	9PQ8	PHENIX_post_default	"[""1.21_5207""]"
+9PRE	9NIC	PHENIX_post_default	"[""1.21.1_5286""]"
+9PRF	9NIC	PHENIX_post_default	"[""(1.19.2_4158: ???)""]"
+9PRG	9NIC	PHENIX_post_default	"[""1.21.1_5286""]"
+9PRI	9NIC	PHENIX_post_default	"[""(1.19.2_4158: ???)""]"
+9PRJ	9NIC	PHENIX_post_default	"[""(1.19.2_4158: ???)""]"
+9PRK	9NIC	PHENIX_post_default	"[""1.21.1_5286""]"
+9PRL	9NIC	PHENIX_post_default	"[""1.21.1_5286""]"
+9PS9	9PS9	REFMAC	[]
+9PSD	9PS9	PHENIX_post_default	"[""1.21.1_5286""]"
+9PSS	9PSS	PHENIX_post_default	"[""1.21_5207""]"
+9PUF	9PUF	PHENIX_post_default	"[""1.16_3549""]"
+9PUG	9PUG	PHENIX_post_default	"[""1.16_3549""]"
+9PV1	9PV1	PHENIX_post_default	"[""1.20.1_4487""]"
+9PVL	9PVL	PHENIX_post_default	"[""1.21.2_5419""]"
+9PW2	9PW2	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9Q04	9PV1	PHENIX_post_default	"[""1.20.1_4487""]"
+9Q1T	9Q1T	PHENIX_post_default	"[""(1.21.2-5419)""]"
+9Q21	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Q27	29JV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Q41	13FV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Q45	9P0Q	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9Q46	9P0Q	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9Q5F	9Q5F	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9Q8B	9Q8B	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9Q8D	9Q8D	PHENIX_post_default	"[""1.21.2_5419+SVN""]"
+9Q8E	9Q8B	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9Q8K	9Q8K	BUSTER	[]
+9QBS	30HE	PHENIX_post_default	"[""2.0rc1-5599""]"
+9QCA	9QCA	PHENIX_post_default	"[""1.20.1_4487""]"
+9QD6	29EI	REFMAC	[]
+9QDC	29EI	REFMAC	[]
+9QDD	29EI	REFMAC	[]
+9QDG	29EI	REFMAC	[]
+9QDK	21FN	REFMAC	[]
+9QDR	9QDR	PHENIX_post_default	"[""1.21.2_5419""]"
+9QDZ	9QDZ	REFMAC	[]
+9QI9	9QI9	PHENIX_post_default	"[""1.21.2_5419""]"
+9QIL	9P5C	REFMAC	[]
+9QIS	29EI	REFMAC	[]
+9QJG	9QJG	PHENIX_post_default	"[""1.19.2_4158""]"
+9QL9	9QJG	PHENIX_post_default	"[""1.21.2_5419""]"
+9QMF	9QMF	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9QMJ	9QMF	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9QML	9QMF	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9QMM	9QMF	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9QN0	9QN0	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9QN1	9QN0	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9QN2	9QN0	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9QN3	9QN0	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9QN4	9QN0	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9QQ7	9QQ7	PHENIX_post_default	"[""1.20.1_4487""]"
+9QQ9	9QQ7	PHENIX_post_default	"[""1.18.2_3874""]"
+9QR0	9I49	PHENIX_post_default	"[""1.20.1_4487""]"
+9QRG	27LJ	REFMAC	[]
+9QSW	27LJ	REFMAC	[]
+9QWL	9QWL	PHENIX_post_default	"[""(1.19.2_4158)""]"
+9QXQ	9QXQ	REFMAC	[]
+9QY8	9QY8	REFMAC	[]
+9QZ4	9QZ4	REFMAC	[]
+9QZ5	9QZ4	REFMAC	[]
+9QZ6	9QZ4	REFMAC	[]
+9QZ7	9QZ4	REFMAC	[]
+9QZ8	9QZ8	REFMAC	[]
+9QZA	9QZA	BUSTER	[]
+9QZG	9QDZ	REFMAC	[]
+9QZI	9QDZ	REFMAC	[]
+9QZR	9QZA	BUSTER	[]
+9QZX	9QZA	BUSTER	[]
+9R0V	9HT9	BUSTER	[]
+9R1C	30HE	PHENIX_post_default	"[""(1.19.1_4122: ???)""]"
+9R1J	9R1J	PHENIX_post_default	"[""1.20.1_4487""]"
+9R1L	9R1J	PHENIX_post_default	"[""1.20.1_4487""]"
+9R1S	27LJ	REFMAC	[]
+9R1Z	30HE	PHENIX_post_default	"[""1.21.2_5419""]"
+9R5A	27LJ	REFMAC	[]
+9R6V	9R6V	PHENIX_post_default	"[""1.21.2_5419""]"
+9R6W	9R6W	REFMAC	[]
+9R7G	9R6W	REFMAC	[]
+9R9C	12YU	PHENIX_post_default	"[""1.10.1_2155""]"
+9R9Q	29EI	REFMAC	[]
+9R9R	29EI	REFMAC	[]
+9R9S	29EI	REFMAC	[]
+9R9U	29EI	REFMAC	[]
+9R9V	29EI	REFMAC	[]
+9RAR	10YM	REFMAC	[]
+9RBZ	9RBZ	PHENIX_post_default	"[""1.21.2_5419""]"
+9RDD	27LJ	REFMAC	[]
+9RFP	9RFP	REFMAC	[]
+9RFR	9RFR	REFMAC	[]
+9RFS	9RFR	REFMAC	[]
+9RHP	9RHP	PHENIX_post_default	"[""(1.21_5207: ???)""]"
+9RI6	9RI6	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9RIC	9RI6	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9RJ6	9RI6	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9RJ9	29EI	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9RJO	29EI	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9RJQ	29EI	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9RK6	9RK6	REFMAC	[]
+9RKM	9RKM	PHENIX_post_default	"[""1.21.1_5286""]"
+9RLL	9RLL	SHELXL	[]
+9RMF	9QZA	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9RMQ	9RMQ	REFMAC	[]
+9RN0	9RLL	SHELXL	[]
+9RNZ	9RLL	REFMAC	[]
+9RO1	9RLL	REFMAC	[]
+9ROC	9RLL	REFMAC	[]
+9ROS	9RLL	SHELXL	[]
+9RPQ	9RPQ	PHENIX_post_default	"[""1.20.1_4487""]"
+9RSB	9RSB	PHENIX_post_default	"[""1.14""]"
+9RSI	9RSI	REFMAC	[]
+9RSL	9RSI	REFMAC	[]
+9RU4	9RSI	REFMAC	[]
+9RUI	9RUI	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9RUL	9RUI	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9RUO	9RUI	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9RWC	9RSI	REFMAC	[]
+9RXN	9RXN	PHENIX_post_default	"[""1.21_5207""]"
+9RXR	9RXN	PHENIX_post_default	"[""1.21_5207""]"
+9RZQ	9RZQ	REFMAC	[]
+9S03	9S03	PHENIX_post_default	"[""1.14_3260""]"
+9S0L	9RSI	REFMAC	[]
+9S17	10AK	BUSTER	[]
+9S18	10AK	BUSTER	[]
+9S1A	10AK	BUSTER	[]
+9S1P	9S1P	REFMAC	[]
+9S1Q	9S1P	REFMAC	[]
+9S2Y	9S2Y	REFMAC	[]
+9S3W	9P19	PHENIX_post_default	"[""1.21.2_5419""]"
+9S4B	9S4B	PHENIX_post_default	"[""1.21rc1_5156""]"
+9S4C	9P19	PHENIX_post_default	"[""1.21.2_5419""]"
+9S4O	9P19	PHENIX_post_default	"[""(1.21.1_5286: ???)""]"
+9S4P	9P19	REFMAC	[]
+9S4R	9P19	PHENIX_post_default	"[""(1.21.1_5286: ???)""]"
+9S4W	9S4W	REFMAC	[]
+9S59	9P19	PHENIX_post_default	"[""(1.21.1_5286: ???)""]"
+9S5D	9P19	PHENIX_post_default	"[""(1.21.1_5286: ???)""]"
+9S5V	9P19	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9S66	9P19	PHENIX_post_default	"[""1.21.2_5419""]"
+9S6D	9S6D	REFMAC	[]
+9S6M	9S6M	BUSTER	[]
+9S7L	9S7L	PHENIX_post_default	"[""1.21.2_5419""]"
+9S7W	29EI	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9S7X	9S7X	REFMAC	[]
+9S85	9S7X	REFMAC	[]
+9S88	9S7X	REFMAC	[]
+9S89	9P5C	REFMAC	[]
+9S8A	9S8A	REFMAC	[]
+9S8H	29EI	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9S8Y	9S03	REFMAC	[]
+9S9D	29EI	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9S9F	9S9F	PHENIX_post_default	"[""1.20.1_4487""]"
+9S9S	29EI	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9S9U	9S9U	PHENIX_post_default	"[""2.0_5716""]"
+9S9V	29EI	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9S9W	29EI	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9S9Z	29EI	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9SAD	9RKM	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9SAG	29EI	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9SCD	9SCD	PHENIX_post_default	"[""1.21_5207""]"
+9SCE	9SCD	PHENIX_post_default	"[""1.21_5207""]"
+9SDC	9SDC	mixed_review	[]
+9SDK	30CT	PHENIX_post_default	"[""1.20.1_4487""]"
+9SDM	12AF	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9SF2	9SF2	REFMAC	[]
+9SF6	9S8A	REFMAC	[]
+9SG5	9SG5	REFMAC	[]
+9SG6	9SG5	REFMAC	[]
+9SG7	9SG5	REFMAC	[]
+9SG8	9SG5	REFMAC	[]
+9SG9	9SG5	REFMAC	[]
+9SGA	9SG5	REFMAC	[]
+9SGB	9SG5	REFMAC	[]
+9SGC	9SG5	REFMAC	[]
+9SGD	9SG5	REFMAC	[]
+9SGE	9SG5	REFMAC	[]
+9SJI	9SJI	REFMAC	[]
+9SJP	9SJP	PHENIX_post_default	"[""1.21.2_5419""]"
+9SJQ	9SJP	PHENIX_post_default	"[""1.20.1_4487""]"
+9SLA	9QMF	PHENIX_post_default	"[""1.21.2_5419""]"
+9SMV	9SMV	REFMAC	[]
+9SQD	9SMV	REFMAC	[]
+9SQG	9SMV	REFMAC	[]
+9SQL	9SQL	REFMAC	[]
+9SR1	9SQL	PHENIX_post_default	"[""1.21.2_5419""]"
+9SRH	9SRH	PHENIX_post_default	"[""1.21.2_5419""]"
+9SRP	9SRP	REFMAC	[]
+9SSD	9SG5	REFMAC	[]
+9SSE	9SG5	REFMAC	[]
+9SSF	9SG5	REFMAC	[]
+9SSG	9SG5	REFMAC	[]
+9SSH	9SG5	REFMAC	[]
+9SSI	9SG5	REFMAC	[]
+9SSJ	35UG	REFMAC	[]
+9SSN	12AF	REFMAC	[]
+9SSO	12AF	REFMAC	[]
+9SUZ	9SUZ	REFMAC	[]
+9SV1	9SV1	PHENIX_post_default	"[""1.20.1_4487""]"
+9SV2	9SV1	PHENIX_post_default	"[""1.20.1_4487""]"
+9SV4	9SV4	REFMAC	[]
+9SW9	9RSB	PHENIX_post_default	"[""1.14""]"
+9SXA	35UG	REFMAC	[]
+9SY9	9SY9	REFMAC	[]
+9SYB	35UG	REFMAC	[]
+9SYK	9SYK	PHENIX_post_default	"[""1.21.2_5419""]"
+9SYL	9SYK	PHENIX_post_default	"[""1.21.2_5419""]"
+9SYM	9SYK	PHENIX_post_default	"[""1.21.2_5419""]"
+9SYO	9SYO	PHENIX_post_default	"[""1.21.1_5286""]"
+9SZK	9SMV	REFMAC	[]
+9T04	9JJS	REFMAC	[]
+9T0R	12AF	REFMAC	[]
+9T0W	9T0W	REFMAC	[]
+9T0X	9PL3	REFMAC	[]
+9T24	9T24	PHENIX_post_default	"[""1.21.1_5286""]"
+9T48	9T48	REFMAC	[]
+9T49	9T48	REFMAC	[]
+9T4A	9T48	REFMAC	[]
+9T4B	9T48	REFMAC	[]
+9T4C	9T48	REFMAC	[]
+9T4D	9T48	REFMAC	[]
+9T4E	9T48	REFMAC	[]
+9T4F	9T48	REFMAC	[]
+9T4G	9T48	REFMAC	[]
+9T4H	9T48	REFMAC	[]
+9T4I	9T48	REFMAC	[]
+9T4J	9T48	REFMAC	[]
+9T4K	9T48	REFMAC	[]
+9T4L	9T48	REFMAC	[]
+9T4M	9T48	REFMAC	[]
+9T4Y	30EW	REFMAC	[]
+9T4Z	9T4Z	PHENIX_post_default	"[""1.21.2_5419""]"
+9T52	12AF	REFMAC	[]
+9T55	12AF	REFMAC	[]
+9T5E	12AF	REFMAC	[]
+9T5F	12AF	REFMAC	[]
+9T5R	31AL	PHENIX_post_default	"[""1.21.2_5419+SVN""]"
+9T6O	9RLL	REFMAC	[]
+9T6Q	9RLL	REFMAC	[]
+9T6S	9T6S	PHENIX_post_default	"[""1.21.2_5419""]"
+9T6T	9T6S	PHENIX_post_default	"[""1.21.2_5419""]"
+9T6U	9RLL	REFMAC	[]
+9T72	12AF	REFMAC	[]
+9T7G	30EW	REFMAC	[]
+9T7O	29EI	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9T7S	29EI	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9T8B	9T8B	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9T8Y	9T8Y	BUSTER	[]
+9T91	30EW	REFMAC	[]
+9T9C	9T8G	PHENIX_post_default	"[""1.20.1_4487""]"
+9T9N	9T9N	PHENIX_post_default	"[""(1.19.2_4158: ???)""]"
+9T9O	9T9N	PHENIX_post_default	"[""(1.19.2_4158: ???)""]"
+9T9W	9T8Y	BUSTER	[]
+9TA7	9T9N	REFMAC	[]
+9TA8	9TA8	PHENIX_post_default	"[""1.18.2_3874""]"
+9TAQ	9TAQ	REFMAC	[]
+9TAR	9TAQ	REFMAC	[]
+9TAS	9TAQ	REFMAC	[]
+9TAT	9TAQ	REFMAC	[]
+9TAU	9TAQ	REFMAC	[]
+9TAV	9TAQ	REFMAC	[]
+9TB1	9TB1	REFMAC	[]
+9TBU	9T8G	PHENIX_post_default	"[""1.20.1""]"
+9TCK	9T8G	PHENIX_post_default	"[""1.20.1""]"
+9TCV	9TCV	REFMAC	[]
+9TCX	9TCV	REFMAC	[]
+9TCY	9TCV	REFMAC	[]
+9TD1	9TCV	REFMAC	[]
+9TD3	9TD3	BUSTER	[]
+9TD4	9TD3	BUSTER	[]
+9TD5	9TD3	BUSTER	[]
+9TD7	9TD3	BUSTER	[]
+9TD8	9TCV	REFMAC	[]
+9TD9	9TCV	REFMAC	[]
+9TDA	9TD3	BUSTER	[]
+9TDB	9TCV	REFMAC	[]
+9TDC	9TCV	REFMAC	[]
+9TDD	9TCV	REFMAC	[]
+9TDE	9TCV	REFMAC	[]
+9TDF	9TCV	REFMAC	[]
+9TDH	9TCV	REFMAC	[]
+9TDI	9TCV	REFMAC	[]
+9TDJ	9TCV	REFMAC	[]
+9TDK	9TCV	REFMAC	[]
+9TDZ	9T8Y	BUSTER	[]
+9TEC	9PC1	PHENIX_post_default	"[""1.21.2_5419""]"
+9TES	9T8Y	BUSTER	[]
+9TET	9TET	PHENIX_post_default	"[""2.0_5885""]"
+9TF3	9TD3	BUSTER	[]
+9TF4	9TD3	BUSTER	[]
+9TF6	9TD3	BUSTER	[]
+9TFN	9TD3	BUSTER	[]
+9TFU	9T8Y	BUSTER	[]
+9TG7	9T8Y	BUSTER	[]
+9TGV	31KA	PHENIX_post_default	"[""1.21.1-5286""]"
+9TGX	31KA	PHENIX_post_default	"[""1.21.1_5286""]"
+9THU	9THU	REFMAC	[]
+9THV	9THU	REFMAC	[]
+9THW	9THU	REFMAC	[]
+9THX	9THX	REFMAC	[]
+9THY	30CT	PHENIX_post_default	"[""1.21.2-5419""]"
+9TKU	9EH9	PHENIX_post_default	"[""(1.20.1_4487)""]"
+9TLL	9I85	PHENIX_post_default	"[""1.21_5207""]"
+9TLM	9I85	PHENIX_post_default	"[""1.21_5207""]"
+9TLN	9I85	PHENIX_post_default	"[""1.21_5207""]"
+9TLP	9I85	PHENIX_post_default	"[""1.21_5207""]"
+9TLR	9I85	PHENIX_post_default	"[""1.21_5207""]"
+9TLS	9I85	PHENIX_post_default	"[""1.21_5207""]"
+9TLT	9I85	PHENIX_post_default	"[""1.21_5207""]"
+9TLV	9I85	PHENIX_post_default	"[""1.21_5207""]"
+9TM7	9TM7	REFMAC	[]
+9TMR	9RUJ	PHENIX_post_default	"[""1.21.1_5286""]"
+9TMX	9RUJ	PHENIX_post_default	"[""1.20.1_4487""]"
+9TN5	9RUJ	PHENIX_post_default	"[""1.21.1_5286""]"
+9TNF	9TNF	PHENIX_post_default	"[""1.20.1_4487""]"
+9TNG	9TNF	PHENIX_post_default	"[""1.20.1_4487""]"
+9TP1	9TP1	REFMAC	[]
+9TP2	9TP2	PHENIX_post_default	"[""1.19.1_4122""]"
+9TP4	9TP1	REFMAC	[]
+9TPC	9TPC	PHENIX_post_default	"[""1.20_4459""]"
+9TRK	9TRK	REFMAC	[]
+9TSM	12YU	PHENIX_post_default	"[""1.21_5207""]"
+9TUF	9TUF	REFMAC	[]
+9TV9	9TV9	PHENIX_post_default	"[""(1.12_2829: ???)""]"
+9U5N	44OO	REFMAC	[]
+9U5V	44OO	REFMAC	[]
+9U8O	9U8O	PHENIX_post_default	"[""1.17.1_3660""]"
+9UC5	9UC5	PHENIX_version_review	"[""v21.1""]"
+9UDH	9UDH	PHENIX_post_default	"[""1.20.1_4487""]"
+9UFG	9UFG	PHENIX_post_default	"[""(1.21.1_5286: ???)""]"
+9UG7	9UG7	PHENIX_post_default	"[""1.21.1_5286""]"
+9UIB	9UIB	PHENIX_post_default	"[""(1.18.2_3874: ???)""]"
+9UJ3	9UJ3	REFMAC	[]
+9ULF	9ULF	PHENIX_post_default	"[""(1.10.1_2155: ???)""]"
+9ULG	9ULF	PHENIX_post_default	"[""(1.10.1_2155: ???)""]"
+9ULH	9ULF	PHENIX_post_default	"[""(1.10.1_2155: ???)""]"
+9ULI	9ULF	PHENIX_post_default	"[""(1.10.1_2155: ???)""]"
+9UOD	9UOD	REFMAC	[]
+9UP9	9UP9	REFMAC	[]
+9UPQ	9UPQ	PHENIX_post_default	"[""1.20.1_4487""]"
+9URF	9URF	PHENIX_post_default	"[""1.21.2_5419""]"
+9URG	9URF	PHENIX_post_default	"[""1.21.2_5419""]"
+9UUV	9UUV	PHENIX_post_default	"[""1.20.1_4487""]"
+9UWC	9UWC	REFMAC	[]
+9UWK	28RL	PHENIX_post_default	"[""1.19.2_4158""]"
+9UWN	28RL	PHENIX_post_default	"[""1.19.2_4158""]"
+9UWO	28RL	PHENIX_post_default	"[""1.19.2_4158""]"
+9UWP	28RL	PHENIX_post_default	"[""1.19.2_4158""]"
+9UWS	28RL	PHENIX_post_default	"[""1.19.2_4158""]"
+9UWU	28RL	PHENIX_post_default	"[""1.19.2_4158""]"
+9UX6	12AF	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9UY0	9UY0	PHENIX_post_default	"[""(1.18.2_3874: ???)""]"
+9V3A	9V3A	PHENIX_post_default	"[""1.20""]"
+9V4L	9V4L	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9V5U	9OZE	REFMAC	[]
+9V5V	9OZE	REFMAC	[]
+9V5W	9OZE	REFMAC	[]
+9V5X	9OZE	REFMAC	[]
+9V5Y	9OZE	REFMAC	[]
+9V5Z	9OZE	REFMAC	[]
+9V6G	9JJS	mixed_review	[]
+9V6M	9V6M	PHENIX_post_default	"[""1.13_2998""]"
+9V6P	9JJS	mixed_review	[]
+9V77	9V6M	PHENIX_post_default	"[""1.13_2998""]"
+9V99	9V99	PHENIX_post_default	"[""1.15.2_3472""]"
+9V9A	9V99	PHENIX_post_default	"[""1.15.2_3472""]"
+9V9B	9V99	PHENIX_post_default	"[""1.15.2_3472""]"
+9VA5	9VA5	PHENIX_post_default	"[""1.19.2_4158""]"
+9VA8	9S60	REFMAC	[]
+9VAH	9VAH	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9VF2	12AF	REFMAC	[]
+9VF3	12AF	REFMAC	[]
+9VFK	9VFK	REFMAC	[]
+9VGJ	9VGJ	PHENIX_post_default	"[""1.20.1_4487""]"
+9VLE	9LMZ	REFMAC	[]
+9VLF	9VLF	PHENIX_post_default	"[""1.20.1_4487""]"
+9VLP	9VLP	PHENIX_post_default	"[""(Version: 1.14)""]"
+9VLR	9VLR	REFMAC	[]
+9VLU	9VLU	PHENIX_post_default	"[""1.21_5207""]"
+9VME	9VME	PHENIX_post_default	"[""1.21.1""]"
+9VN8	9VN8	mixed_review	[]
+9VNO	9VNO	PHENIX_post_default	"[""(1.19.1_4122: ???)""]"
+9VP9	9VP9	REFMAC	[]
+9VPH	12AF	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9VQJ	9VQJ	PHENIX_pre_default	"[""1.9_1692+SVN""]"
+9VRV	9VRV	PHENIX_post_default	"[""1.21.2_5419""]"
+9VTA	9VTA	PHENIX_post_default	"[""1.20.1_4487""]"
+9VTB	9VTA	PHENIX_post_default	"[""1.20.1_4487""]"
+9VTL	12AF	REFMAC	[]
+9VUV	12AF	PHENIX_post_default	"[""(1.18.2_3874: ???)""]"
+9VUW	12AF	PHENIX_post_default	"[""(1.18.2_3874: ???)""]"
+9VUX	12AF	PHENIX_post_default	"[""(1.18.2_3874: ???)""]"
+9VV8	9VV8	REFMAC	[]
+9VVA	9VVA	PHENIX_post_default	"[""1.21.2_5419""]"
+9VVC	12AF	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9VVF	12AF	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9VVU	9VVU	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9VY4	9VY4	PHENIX_post_default	"[""1.19.2_4158""]"
+9VY5	9VY4	PHENIX_post_default	"[""1.19.2_4158""]"
+9VY7	9VY4	PHENIX_post_default	"[""1.19.2_4158""]"
+9VY9	9VY4	PHENIX_post_default	"[""1.19.2_4158""]"
+9VYA	9VY4	PHENIX_post_default	"[""1.19.2_4158""]"
+9VZC	9VZC	REFMAC	[]
+9W3Y	9M62	mixed_review	[]
+9W47	9W47	PHENIX_post_default	"[""1.19.1_4122""]"
+9W48	9W48	PHENIX_post_default	"[""(1.17.1_3660: ???)""]"
+9W4W	9W4W	REFMAC	[]
+9W58	9W58	PHENIX_post_default	"[""1.21.2_5419""]"
+9W59	9W59	PHENIX_post_default	"[""1.20.1_4487""]"
+9W5A	9W59	PHENIX_post_default	"[""1.20.1_4487""]"
+9WA6	9TM7	PHENIX_post_default	"[""1.19.2_4158""]"
+9WA8	9WA8	PHENIX_post_default	"[""(1.21.1_5286: ???)""]"
+9WAQ	9WAQ	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9WBA	25YV	PHENIX_post_default	"[""1.19.2_4158""]"
+9WDG	9WDG	REFMAC	[]
+9WDL	9WDL	PHENIX_pre_default	"[""1.9_1692""]"
+9WEX	9WEX	PHENIX_post_default	"[""1.20.1_4487""]"
+9WFM	9WFM	mixed_review	[]
+9WGD	9WGD	PHENIX_post_default	"[""1.20.1-4487""]"
+9WIA	9WIA	PHENIX_post_default	"[""1.19""]"
+9WJK	9WJK	PHENIX_post_default	"[""1.20.1_4487""]"
+9WM7	12AF	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9WN0	9WN0	PHENIX_post_default	"[""(dev_3885: ???)""]"
+9WO4	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9WO5	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9WO9	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9WP7	9WP7	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9WQW	9WQW	PHENIX_post_default	"[""1.17.1_3660""]"
+9WQY	9WQW	PHENIX_post_default	"[""1.17.1_3660""]"
+9WRI	9WRI	REFMAC	[]
+9WS1	9WS1	PHENIX_post_default	"[""1.20.1_4487""]"
+9WSE	9WS1	PHENIX_post_default	"[""1.20.1_4487""]"
+9WT8	9WT8	PHENIX_post_default	"[""1.20.1_4487""]"
+9WT9	9WT8	PHENIX_post_default	"[""1.20.1_4487""]"
+9WTU	9WTU	REFMAC	[]
+9WUH	9WUH	REFMAC	[]
+9WUI	9WUH	REFMAC	[]
+9WUJ	9WUJ	PHENIX_post_default	"[""1.20.1_4487""]"
+9WVS	9WVP	PHENIX_post_default	"[""1.21.2_5419""]"
+9WW0	9WVP	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9WW2	9WVP	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9WX2	9WX2	PHENIX_post_default	"[""(1.15.2_3472: ???)""]"
+9WXE	9M62	REFMAC	[]
+9WXW	12AF	PHENIX_post_default	"[""1.12_2829""]"
+9WYB	9WYB	REFMAC	[]
+9WYJ	9WYJ	PHENIX_post_default	"[""(1.19.2_4158: ???)""]"
+9WYY	9WYY	PHENIX_post_default	"[""1.20.1_4487""]"
+9WZ1	9WZ1	PHENIX_post_default	"[""1.17.1_3660""]"
+9X0H	9WUJ	PHENIX_post_default	"[""1.15.2_3472""]"
+9X4U	9X4U	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9X4V	9X4U	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9X4W	9X4U	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9X51	9X4U	PHENIX_post_default	"[""1.20.1-4487""]"
+9X64	9X64	PHENIX_post_default	"[""1.21.2_5419""]"
+9X6I	9X6I	PHENIX_post_default	"[""(1.19.2_4158: ???)""]"
+9X6L	21FN	REFMAC	[]
+9X6M	21FN	PHENIX_post_default	"[""(1.16_3549: ???)""]"
+9X6N	21FN	REFMAC	[]
+9X6O	21FN	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9X77	9X77	REFMAC	[]
+9X7Q	9X7Q	REFMAC	[]
+9X81	9X81	REFMAC	[]
+9X8A	9X8A	PHENIX_post_default	"[""1.21.1_5286""]"
+9X8C	9X8A	PHENIX_post_default	"[""1.21.1_5286""]"
+9X8F	43WJ	REFMAC	[]
+9X90	9X90	PHENIX_post_default	"[""1.21_5207""]"
+9X9P	9ON4	REFMAC	[]
+9XBC	9XBC	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9XBQ	12AF	PHENIX_post_default	"[""(1.16_3549: ???)""]"
+9XF5	9XF5	PHENIX_post_default	"[""1.21.2_5419""]"
+9XFU	9XF5	PHENIX_post_default	"[""1.21.2_5419""]"
+9XG4	12AF	PHENIX_post_default	"[""(1.16_3549: ???)""]"
+9XGP	9XGP	PHENIX_post_default	"[""(1.19_4092: ???)""]"
+9XHC	12AF	REFMAC	[]
+9XHF	9XHF	REFMAC	[]
+9XHO	9XHO	PHENIX_post_default	"[""1.12_2829""]"
+9XHP	9XHO	PHENIX_post_default	"[""1.12_2829""]"
+9XHR	9S60	REFMAC	[]
+9XM1	9VN8	PHENIX_post_default	"[""1.21.2_5419""]"
+9XOE	9XOE	PHENIX_post_default	"[""(1.13-2988)""]"
+9XOR	9XOR	PHENIX_post_default	"[""(1.21.1_5286: ???)""]"
+9XPQ	9XOR	PHENIX_post_default	"[""(1.21.1_5286: ???)""]"
+9XPR	9XOR	PHENIX_post_default	"[""(1.21.1_5286: ???)""]"
+9XPU	9XOR	PHENIX_post_default	"[""(1.21.1_5286: ???)""]"
+9XQ6	9XOR	PHENIX_post_default	"[""(1.21.1_5286: ???)""]"
+9XQ7	9XOR	PHENIX_post_default	"[""(1.21.1_5286: ???)""]"
+9XQL	9XOR	PHENIX_post_default	"[""(1.21.1_5286: ???)""]"
+9XUI	9XUI	REFMAC	[]
+9XVH	9XVH	PHENIX_post_default	"[""1.20.1_4487""]"
+9XXW	9XXW	PHENIX_post_default	"[""1.19.2_4158""]"
+9XZ9	9XZ9	REFMAC	[]
+9Y0N	9NIC	PHENIX_post_default	"[""1.21.2_5419""]"
+9Y0O	9NIC	PHENIX_post_default	"[""1.21.2_5419""]"
+9Y0P	9NIC	PHENIX_post_default	"[""1.21.2_5419""]"
+9Y0Q	9NIC	PHENIX_post_default	"[""1.21.2_5419""]"
+9Y15	9NPU	PHENIX_post_default	"[""1.20.1_4487""]"
+9Y16	9NPU	PHENIX_post_default	"[""1.20.1_4487""]"
+9Y17	9NPU	PHENIX_post_default	"[""1.20.1_4487""]"
+9Y18	9NPU	PHENIX_post_default	"[""1.20.1_4487""]"
+9Y19	9NPU	PHENIX_post_default	"[""1.20.1_4487""]"
+9Y1A	9NPU	PHENIX_post_default	"[""1.20.1_4487""]"
+9Y1B	9NPU	PHENIX_post_default	"[""1.20.1_4487""]"
+9Y1C	9NPU	PHENIX_post_default	"[""1.20.1_4487""]"
+9Y1D	9NPU	PHENIX_post_default	"[""1.20.1_4487""]"
+9Y1E	9NPU	PHENIX_post_default	"[""1.20.1_4487""]"
+9Y1F	9NPU	PHENIX_post_default	"[""1.20.1_4487""]"
+9Y1G	9NPU	PHENIX_post_default	"[""1.20.1_4487""]"
+9Y1H	9NPU	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9Y1J	9NPU	PHENIX_post_default	"[""1.20.1_4487""]"
+9Y1K	9NPU	PHENIX_post_default	"[""1.20.1_4487""]"
+9Y1S	9Y1S	PHENIX_post_default	"[""1.13-2998""]"
+9Y4Q	9Y4Q	REFMAC	[]
+9Y5X	9EH9	PHENIX_post_default	"[""1.21.2_5419""]"
+9Y7S	29MX	REFMAC	[]
+9Y7T	29MX	REFMAC	[]
+9Y7U	29MX	REFMAC	[]
+9Y8K	30HE	PHENIX_post_default	"[""1.19.1_4122""]"
+9Y8L	30HE	PHENIX_post_default	"[""1.19.1_4122""]"
+9Y8M	30HE	REFMAC	[]
+9Y8N	30HE	REFMAC	[]
+9Y8O	30HE	REFMAC	[]
+9Y8Q	30HE	REFMAC	[]
+9Y8R	30HE	REFMAC	[]
+9Y8S	30HE	REFMAC	[]
+9Y8T	30HE	REFMAC	[]
+9Y8U	30HE	REFMAC	[]
+9Y8V	30HE	REFMAC	[]
+9YCW	9YCW	PHENIX_post_default	"[""1.21.2_5419""]"
+9YDM	9LIC	PHENIX_post_default	"[""(1.20.1_4487: 000)""]"
+9YEB	9YEB	PHENIX_post_default	"[""1.21.2_5419""]"
+9YG0	9LIC	PHENIX_post_default	"[""(1.20.1_4487-000)""]"
+9YG1	9LIC	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9YG3	9LIC	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9YKL	9YKL	PHENIX_post_default	"[""1.21.2_5419""]"
+9YKM	9YKL	PHENIX_post_default	"[""1.21.2_5419""]"
+9YKR	9YKR	mixed_review	[]
+9YKS	9YKR	mixed_review	[]
+9YL6	9WTU	PHENIX_post_default	"[""1.19.2-4158""]"
+9YL8	9WTU	PHENIX_post_default	"[""1.19.2-4158""]"
+9YL9	9WTU	PHENIX_post_default	"[""1.19.2-4158""]"
+9YLA	9WTU	PHENIX_post_default	"[""1.19.2-4158""]"
+9YLC	9WTU	PHENIX_post_default	"[""1.19.2-4158""]"
+9YLD	9WTU	PHENIX_post_default	"[""1.19.2-4158""]"
+9YLG	9WTU	PHENIX_post_default	"[""1.19.2-4158""]"
+9YLM	12UM	PHENIX_post_default	"[""1.21.2_5419""]"
+9YNM	9YNM	PHENIX_post_default	"[""1.21.2_5419""]"
+9YOY	9YOY	PHENIX_post_default	"[""1.21.2_5419""]"
+9YP0	9YNM	PHENIX_post_default	"[""1.21.2_5419""]"
+9YSM	9YSM	PHENIX_post_default	"[""1.20.1_4487""]"
+9YSO	9YSM	PHENIX_post_default	"[""1.20.1_4487""]"
+9YSP	9YSM	PHENIX_post_default	"[""1.20.1_4487""]"
+9YTV	22YX	PHENIX_post_default	"[""1.19.2_4158""]"
+9YU2	9YU2	PHENIX_post_default	"[""1.20.1_4487""]"
+9YUT	9YUT	REFMAC	[]
+9YUU	9YUT	REFMAC	[]
+9YUX	9YUT	REFMAC	[]
+9YV2	9Y4Q	REFMAC	[]
+9YYS	9YYS	REFMAC	[]
+9Z01	9Z01	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z3V	9I85	PHENIX_post_default	"[""1.20.1_4487""]"
+9Z5L	9NTZ	PHENIX_post_default	"[""1.20.1_4487""]"
+9Z5M	9NTZ	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z6D	10OO	PHENIX_post_default	"[""2.0_5885""]"
+9Z70	9EH9	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z71	9Z71	PHENIX_post_default	"[""1.21.1_5286""]"
+9Z73	9Z71	PHENIX_post_default	"[""1.21.1_5286""]"
+9Z8O	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z8P	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z8Q	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z8R	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z8S	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z8T	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z8U	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z8V	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z8W	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z8X	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z8Y	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z8Z	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z90	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z92	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z93	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z94	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z95	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z96	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z97	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z98	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9Z99	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZA5	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZA6	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZA7	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZA8	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZA9	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZAA	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZAB	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZAC	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZAD	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZAE	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZAF	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZAH	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZAI	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZAJ	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZAL	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZAM	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZAN	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZAP	9ZAP	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZAQ	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZAR	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZAS	9TCV	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZDM	9ZDM	PHENIX_post_default	"[""1.21_5207""]"
+9ZFQ	9ZFQ	PHENIX_post_default	"[""1.21rc1_5156""]"
+9ZJ0	12AF	PHENIX_post_default	"[""(1.21_5219: ???)""]"
+9ZJ1	12AF	PHENIX_post_default	"[""(dev_5396: ???)""]"
+9ZJ2	12AF	PHENIX_post_default	"[""(1.21rc1_4933: ???)""]"
+9ZJ5	12AF	PHENIX_post_default	"[""(2.0_5875: ???)""]"
+9ZJ6	12AF	PHENIX_post_default	"[""(2.0_5875: ???)""]"
+9ZJB	12AF	PHENIX_post_default	"[""(2.0_5875: ???)""]"
+9ZJC	12AF	PHENIX_post_default	"[""(2.0_5855: ???)""]"
+9ZL3	9ZL3	mixed_review	[]
+9ZL4	9ZL3	mixed_review	[]
+9ZLO	9ZLO	PHENIX_post_default	"[""1.21.2_5419""]"
+9ZME	9LIC	BUSTER	[]
+9ZMH	9LIC	BUSTER	[]
+9ZMY	9ZMY	PHENIX_post_default	"[""(1.14_3260: ???)""]"
+9ZNM	10HZ	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9ZO0	10HZ	PHENIX_post_default	"[""(1.21.2_5419: ???)""]"
+9ZPJ	10ZI	REFMAC	[]
+9ZQG	10BR	PHENIX_post_default	"[""(1.20.1_4487: ???)""]"
+9ZU3	9ZU3	PHENIX_post_default	"[""1.21rc1_5109""]"
+9ZU4	9ZU3	PHENIX_post_default	"[""1.21rc1_5109""]"
+9ZUK	12YU	PHENIX_post_default	"[""1.21rc1_5109""]"
+9ZVU	9ZVU	PHENIX_post_default	"[""1.20.1_4487""]"
+9ZWQ	9ZWQ	PHENIX_post_default	"[""2.0_5936""]"
+9ZWS	9ZWQ	PHENIX_post_default	"[""2.0_5936""]"
+9ZWW	9ZWQ	PHENIX_post_default	"[""2.0_5936""]"
+9ZXA	9ZWQ	PHENIX_post_default	"[""(\""2.0_5936\"": ???)""]"
+9ZZH	12AF	PHENIX_post_default	"[""(2.0_5931: ???)""]"

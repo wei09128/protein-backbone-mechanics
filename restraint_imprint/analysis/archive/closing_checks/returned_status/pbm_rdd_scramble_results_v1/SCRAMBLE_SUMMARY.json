@@ -1,0 +1,38 @@
+{
+  "script_sha256": "68dc7ef540f5f0d391bafeef53be30862b8d59053ac95b010c42f08975dfa79f",
+  "main_script_sha256": "ee5998671df2676b38e4e2f4406acf887b339f13376bc8cc53e0a5c01e05da97",
+  "features_sha256": "01931165cacb759f06643be2a237d4615b209b14676d51903eeec65963bbf6ab",
+  "cdl_sha256": "4ddd2b9d8d349aae095ca8624f94a882ab7124e522163b3b6f66f36437dce369",
+  "settings": {
+    "cut": 2155,
+    "bandwidth": 700,
+    "resolution_covariate": true,
+    "switch_date": "2016-09-15",
+    "window_years": 3.0,
+    "n_perm": 20,
+    "seed": 20261110
+  },
+  "real": {
+    "rdd": 0.2805712046979495,
+    "did": 0.2861159968458721,
+    "mean_b": 0.8454472499904515
+  },
+  "scrambled": {
+    "rdd_mean": 0.014033045214024431,
+    "rdd_range": [
+      -0.07518486134173044,
+      0.10449435722376452
+    ],
+    "did_mean": 0.006212895874902433,
+    "did_range": [
+      -0.05455832963895073,
+      0.08058246279933588
+    ],
+    "mean_b_mean": 0.008411339550470992
+  },
+  "permutation_p_one_sided": {
+    "rdd": 0.047619047619047616,
+    "did": 0.047619047619047616
+  },
+  "finished": "2026-11-09T13:32:44"
+}

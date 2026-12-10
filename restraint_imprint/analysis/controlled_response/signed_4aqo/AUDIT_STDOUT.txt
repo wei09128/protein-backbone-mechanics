@@ -1,0 +1,56 @@
+Initial GEO PASS cac 1650 {'mAC': 93}
+Initial GEO PASS nca 1650 {'mNA': 93}
+Initial GEO PASS cacn 1650 {'mACN': 93}
+Initial GEO PASS tau 1650 {'mNAC': 93}
+Initial GEO PASS compensated 1650 {'mACN': 93, 'mOCN': 84}
+stock: filtered amplitude scale 1.00000000
+stock: 32572 F-obs, 32571 filtered, 32572 flags, 1623 filtered free, 2998 extra filled-map HKLs
+Input HKLs absent from filtered F-obs (HKL, input flag): [((19, 2, 2), 1)]
+cac_plus: filtered amplitude scale 1.00000000
+cac_plus: 32572 F-obs, 32571 filtered, 32572 flags, 1623 filtered free, 2998 extra filled-map HKLs
+Input HKLs absent from filtered F-obs (HKL, input flag): [((19, 2, 2), 1)]
+cac_minus: filtered amplitude scale 1.00000000
+cac_minus: 32572 F-obs, 32571 filtered, 32572 flags, 1623 filtered free, 2998 extra filled-map HKLs
+Input HKLs absent from filtered F-obs (HKL, input flag): [((19, 2, 2), 1)]
+nca_plus: filtered amplitude scale 1.00000000
+nca_plus: 32572 F-obs, 32571 filtered, 32572 flags, 1623 filtered free, 2998 extra filled-map HKLs
+Input HKLs absent from filtered F-obs (HKL, input flag): [((19, 2, 2), 1)]
+nca_minus: filtered amplitude scale 1.00000000
+nca_minus: 32572 F-obs, 32571 filtered, 32572 flags, 1623 filtered free, 2998 extra filled-map HKLs
+Input HKLs absent from filtered F-obs (HKL, input flag): [((19, 2, 2), 1)]
+cacn_plus: filtered amplitude scale 1.00000000
+cacn_plus: 32572 F-obs, 32571 filtered, 32572 flags, 1623 filtered free, 2998 extra filled-map HKLs
+Input HKLs absent from filtered F-obs (HKL, input flag): [((19, 2, 2), 1)]
+cacn_minus: filtered amplitude scale 1.00000000
+cacn_minus: 32572 F-obs, 32571 filtered, 32572 flags, 1623 filtered free, 2998 extra filled-map HKLs
+Input HKLs absent from filtered F-obs (HKL, input flag): [((19, 2, 2), 1)]
+tau_plus: filtered amplitude scale 1.00000000
+tau_plus: 32572 F-obs, 32571 filtered, 32572 flags, 1623 filtered free, 2998 extra filled-map HKLs
+Input HKLs absent from filtered F-obs (HKL, input flag): [((19, 2, 2), 1)]
+tau_minus: filtered amplitude scale 1.00000000
+tau_minus: 32572 F-obs, 32571 filtered, 32572 flags, 1623 filtered free, 2998 extra filled-map HKLs
+Input HKLs absent from filtered F-obs (HKL, input flag): [((19, 2, 2), 1)]
+compensated_plus: filtered amplitude scale 1.00000000
+compensated_plus: 32572 F-obs, 32571 filtered, 32572 flags, 1623 filtered free, 2998 extra filled-map HKLs
+Input HKLs absent from filtered F-obs (HKL, input flag): [((19, 2, 2), 1)]
+compensated_minus: filtered amplitude scale 1.00000000
+compensated_minus: 32572 F-obs, 32571 filtered, 32572 flags, 1623 filtered free, 2998 extra filled-map HKLs
+Input HKLs absent from filtered F-obs (HKL, input flag): [((19, 2, 2), 1)]
+MTZ parity PASS
+stock discrete calls 252 final R-work/R-free 0.1321 0.1659
+cac_plus discrete calls 252 final R-work/R-free 0.1323 0.1662
+cac_minus discrete calls 252 final R-work/R-free 0.1321 0.1655
+nca_plus discrete calls 252 final R-work/R-free 0.1321 0.1660
+nca_minus discrete calls 252 final R-work/R-free 0.1321 0.1657
+cacn_plus discrete calls 252 final R-work/R-free 0.1321 0.1657
+cacn_minus discrete calls 252 final R-work/R-free 0.1322 0.1660
+tau_plus discrete calls 252 final R-work/R-free 0.1322 0.1664
+tau_minus discrete calls 252 final R-work/R-free 0.1321 0.1655
+compensated_plus discrete calls 252 final R-work/R-free 0.1321 0.1657
+compensated_minus discrete calls 252 final R-work/R-free 0.1323 0.1661
+Transmission cac mAC all 93 0.8082113831668172 blank 76 0.7886385004093444
+Transmission nca mNA all 93 0.8106920998391955 blank 76 0.7974220747413764
+Transmission cacn mACN all 93 0.3768844839070981 blank 76 0.34758379210218465
+Transmission tau mNAC all 93 0.4486008007118967 blank 76 0.4199261943025848
+Transmission compensated mACN all 93 0.5893960751067044 blank 76 0.56532761744427
+Transmission compensated mOCN all 84 0.6814058854288922 blank 84 0.6814058854288922

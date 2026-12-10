@@ -1,0 +1,164 @@
+{
+  "status": "clean_rebuild_ready_for_benchmark",
+  "model_names": [
+    "matched_unsplit",
+    "next_pro"
+  ],
+  "cohort": "Pre-2020 training chain keys intersected with the final 7938-chain retained manifest",
+  "structures": 5926,
+  "chains": 5926,
+  "source_rows": 1224328,
+  "audit_source_rows_excluded": 45158,
+  "audit": {
+    "rows": 1224328,
+    "training_ids_present": 5926,
+    "missing_allowed_ids": [],
+    "adjacent_standard_next": 1198998,
+    "measured_cn_link": 1195101,
+    "primary_qc_comparable": 1119095,
+    "flag_unavailable": 0,
+    "flag_disagreements": 0,
+    "placeholder_risk_117_at_missing_link": 0,
+    "terms": {
+      "angle_CaCN": {
+        "rows": 1119095,
+        "before_pro": 49080,
+        "non_pro": 1070015,
+        "split_cells_ge_10": 5882,
+        "quantiles_01_50_99": [
+          113.72537140233018,
+          116.67675555791892,
+          119.9204415462185
+        ]
+      },
+      "angle_O_C_N_next": {
+        "rows": 1119089,
+        "before_pro": 49080,
+        "non_pro": 1070009,
+        "split_cells_ge_10": 5882,
+        "quantiles_01_50_99": [
+          120.16515208968973,
+          122.81402114314032,
+          125.21161266335135
+        ]
+      },
+      "bond_C_N_next": {
+        "rows": 1119095,
+        "before_pro": 49080,
+        "non_pro": 1070015,
+        "split_cells_ge_10": 5882,
+        "quantiles_01_50_99": [
+          1.3065779731803235,
+          1.3302804215653248,
+          1.35600776546449
+        ]
+      }
+    }
+  },
+  "additional_terms": {
+    "tau_deg": {
+      "rows": 1119095,
+      "before_pro": 49080,
+      "non_pro": 1070015
+    },
+    "angle_N_CA_CB": {
+      "rows": 1032744,
+      "before_pro": 46256,
+      "non_pro": 986488
+    },
+    "angle_C_CA_CB": {
+      "rows": 1032744,
+      "before_pro": 46256,
+      "non_pro": 986488
+    },
+    "angle_CNCa": {
+      "rows": 1119095,
+      "before_pro": 49080,
+      "non_pro": 1070015
+    },
+    "angle_CA_C_O": {
+      "rows": 1119089,
+      "before_pro": 49080,
+      "non_pro": 1070009
+    },
+    "bond_N_CA": {
+      "rows": 1119095,
+      "before_pro": 49080,
+      "non_pro": 1070015
+    },
+    "bond_CA_C": {
+      "rows": 1119095,
+      "before_pro": 49080,
+      "non_pro": 1070015
+    },
+    "bond_C_O": {
+      "rows": 1119089,
+      "before_pro": 49080,
+      "non_pro": 1070009
+    },
+    "bond_CA_CB": {
+      "rows": 1032744,
+      "before_pro": 46256,
+      "non_pro": 986488
+    }
+  },
+  "target_sha256": "ef7b86b359c84492a0be791de52a1e64112a0153142b9f9f5a0417448d2731b1",
+  "terms": [
+    "tau_deg",
+    "angle_N_CA_CB",
+    "angle_C_CA_CB",
+    "angle_CaCN",
+    "angle_CNCa",
+    "angle_CA_C_O",
+    "bond_N_CA",
+    "bond_CA_C",
+    "bond_C_O",
+    "bond_CA_CB",
+    "angle_O_C_N_next",
+    "bond_C_N_next"
+  ],
+  "split_order": [
+    "non_pro",
+    "before_pro"
+  ],
+  "min_count": 10,
+  "fallback": "Split node requires 10 observations, else matched unsplit. Unsplit residue node requires 10; pooled node also requires 10, else global training mean.",
+  "interpolation": "Periodic Catmull-Rom at 10-degree bin centers (-175 to 175); identical for both models",
+  "closure_diagnostic": {
+    "all_node_correction_quantiles": [
+      0.0048026950052246775,
+      0.013539475083106822,
+      0.03639368094266615,
+      0.12866955791410817,
+      2.515996398141155
+    ],
+    "supported_node_correction_quantiles": [
+      0.0048026950052246775,
+      0.01154810749524117,
+      0.038142816166576665,
+      0.13905269873013054,
+      2.515996398141155
+    ],
+    "supported_nodes": 5882
+  },
+  "closure_export": "Raw O-C-N retained. Closure is applied and labeled separately for refinement deployment.",
+  "inputs": {
+    "altloc_results_review/pbm_altloc_training_audit_results_v1/blank_only_geometry.csv.gz": "a2929836e8f23fc6d5109b1423baea24952ae9cb98e492bc64a8c25c3765300f",
+    "altloc_results_review/pbm_altloc_training_audit_results_v1/audit_summary.json": "de7509cdc161dc23915fad690f521723b1b0071c7a36e651a6a4d30125674925",
+    "/workspace/scratch/aebc57262bd5/PBM_CLEAN_REBUILD_v1/final_chain_manifest.csv": "ed890c11f86e7752e03951a0c31aa0371c66d33637d42b8adb5ae2e2c654fc7e"
+  },
+  "code": {
+    "build_cdl_gap_rows.py": "7cfbc0f5a899a4f4bc27277adde9e113650fae165196f60e43817446046fcfee",
+    "rebuild.py": "3c8510ec204a4c1308534f5659dbeb1562ace5922a12edaaa97986aa3e5b6bae",
+    "training_qc.py": "ecddba51abfcbeea48e2ddea111c58a856b6449b9c966b79e1e605236d4e03ca"
+  },
+  "runtime_versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "limitations": [
+    "Blank-only is a conservative sensitivity policy that also excludes valid alternate conformers",
+    "Matched unsplit baseline differs from the released v1 atlas used in existing MD",
+    "Fresh-cohort rescore and full-term refinement adapter validation remain pending"
+  ]
+}

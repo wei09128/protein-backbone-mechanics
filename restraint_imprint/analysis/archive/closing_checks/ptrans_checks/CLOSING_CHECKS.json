@@ -1,0 +1,1986 @@
+{
+  "status": "CLOSING_CHECKS_COMPLETED_FIXED_POINT_ESTIMATES_REPRODUCED",
+  "context_audit": {
+    "rows_after_original_filters": 1588519,
+    "next_identity_available": 1555074,
+    "comparable_link_rows": 1553217,
+    "pro_flag_disagreements_excluded": 0,
+    "context_verified_rows": 1553217,
+    "next_identity_policy": "Exact consecutive exported source ordinal within same PDB/chain; finite C-N <=1.8 A; inferred next-Pro must agree with original flag. Missing neighbor rows excluded; no gap filling."
+  },
+  "results": {
+    "before_pro": {
+      "angle_CaCN": {
+        "contrasts": {
+          "new_minus_old|all": {
+            "estimate": 0.47158723361912125,
+            "fixed_reference_interval95": [
+              0.4085838432892275,
+              0.5329669190658305
+            ],
+            "joint_reference_interval95": [
+              0.4079302899500247,
+              0.5338374451439725
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|all": {
+            "estimate": 1.1966172051239574,
+            "fixed_reference_interval95": [
+              1.1203999395322124,
+              1.272771612787303
+            ],
+            "joint_reference_interval95": [
+              1.121139952440297,
+              1.2711542938286453
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|all": {
+            "estimate": 0.29696518617012424,
+            "fixed_reference_interval95": [
+              0.18322286838418753,
+              0.41384072725006077
+            ],
+            "joint_reference_interval95": [
+              0.17950326051646753,
+              0.4069657099985732
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|all": {
+            "estimate": 0.036963212176615357,
+            "fixed_reference_interval95": [
+              -0.024979045205037638,
+              0.10323904572012625
+            ],
+            "joint_reference_interval95": [
+              -0.01937531670163234,
+              0.10851989291754323
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|le1.0": {
+            "estimate": 0.11644100435504612,
+            "fixed_reference_interval95": [
+              -0.07883801176525126,
+              0.3549724240646875
+            ],
+            "joint_reference_interval95": [
+              -0.08021062512574048,
+              0.3593741654066495
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|le1.0": {
+            "estimate": 0.5753064857165969,
+            "fixed_reference_interval95": [
+              0.09940973652708844,
+              1.0571723622178566
+            ],
+            "joint_reference_interval95": [
+              0.08839980586922325,
+              1.071902192153751
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|le1.0": {
+            "estimate": 0.2832524576217499,
+            "fixed_reference_interval95": [
+              -0.15897225650745841,
+              0.7741478651929654
+            ],
+            "joint_reference_interval95": [
+              -0.1778819763108312,
+              0.7600979497973863
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|le1.0": {
+            "estimate": -0.034934408680001694,
+            "fixed_reference_interval95": [
+              -0.3093909062528521,
+              0.23690535980598088
+            ],
+            "joint_reference_interval95": [
+              -0.31560609641834814,
+              0.25135026062704574
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|gt1.0_le1.5": {
+            "estimate": 0.4112963229411586,
+            "fixed_reference_interval95": [
+              0.32264183584710204,
+              0.5013746862353912
+            ],
+            "joint_reference_interval95": [
+              0.32353097525328456,
+              0.503030227102461
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|gt1.0_le1.5": {
+            "estimate": 1.132461163742471,
+            "fixed_reference_interval95": [
+              1.0299523459584505,
+              1.2393621879005725
+            ],
+            "joint_reference_interval95": [
+              1.031920811080425,
+              1.2381278267276357
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|gt1.0_le1.5": {
+            "estimate": 0.16083623446461465,
+            "fixed_reference_interval95": [
+              -0.024901301068830275,
+              0.34181930011385625
+            ],
+            "joint_reference_interval95": [
+              -0.02982939700312346,
+              0.3339674565128324
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|gt1.0_le1.5": {
+            "estimate": 0.09404623541888868,
+            "fixed_reference_interval95": [
+              -0.0016521328519590696,
+              0.20129436440452256
+            ],
+            "joint_reference_interval95": [
+              0.001964740224418929,
+              0.2063665303434107
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|gt1.5_le2.0": {
+            "estimate": 0.5537781832166847,
+            "fixed_reference_interval95": [
+              0.45820395771403255,
+              0.6584698666249073
+            ],
+            "joint_reference_interval95": [
+              0.4564255594021613,
+              0.6556780676566581
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|gt1.5_le2.0": {
+            "estimate": 1.3012987302702737,
+            "fixed_reference_interval95": [
+              1.1968224185863625,
+              1.4134621325161563
+            ],
+            "joint_reference_interval95": [
+              1.1963624037040055,
+              1.4124293306407045
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|gt1.5_le2.0": {
+            "estimate": 0.42065012763278886,
+            "fixed_reference_interval95": [
+              0.27374904750072904,
+              0.5810478888945904
+            ],
+            "joint_reference_interval95": [
+              0.26485548459947317,
+              0.5698078187813832
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|gt1.5_le2.0": {
+            "estimate": -0.005303029520067226,
+            "fixed_reference_interval95": [
+              -0.0829028598417258,
+              0.0677375783605041
+            ],
+            "joint_reference_interval95": [
+              -0.07421948388774528,
+              0.07455552669490818
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|lower_resolution_minus_atomic": {
+            "estimate": 0.4373371788616386,
+            "fixed_reference_interval95": [
+              0.170849492925308,
+              0.6648252120506113
+            ],
+            "joint_reference_interval95": [
+              0.17183767563352242,
+              0.6557052970720754
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|lower_resolution_minus_atomic": {
+            "estimate": 0.7259922445536767,
+            "fixed_reference_interval95": [
+              0.2238851376855929,
+              1.2230294177627887
+            ],
+            "joint_reference_interval95": [
+              0.20413542976351448,
+              1.225630525473852
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|lower_resolution_minus_atomic": {
+            "estimate": 0.13739767001103897,
+            "fixed_reference_interval95": [
+              -0.40120153389542895,
+              0.6031770167231354
+            ],
+            "joint_reference_interval95": [
+              -0.38365900780985457,
+              0.5985303738368314
+            ],
+            "valid_draws": 1000
+          }
+        },
+        "eligible_structures": 6570,
+        "eligible_groups": 6323,
+        "reference_supported_cells": 1938,
+        "structure_counts": {
+          "old": 897,
+          "new": 341,
+          "late": 132,
+          "REFMAC_pre": 147,
+          "REFMAC_post": 305,
+          "PHENIX_pre": 171,
+          "PHENIX_post": 572
+        }
+      },
+      "angle_O_C_N_next": {
+        "contrasts": {
+          "new_minus_old|all": {
+            "estimate": -1.9083329592648268,
+            "fixed_reference_interval95": [
+              -1.9786465924445826,
+              -1.8296629902807848
+            ],
+            "joint_reference_interval95": [
+              -1.978478173970162,
+              -1.8288595008546575
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|all": {
+            "estimate": -1.6613388052438247,
+            "fixed_reference_interval95": [
+              -1.7442351081069791,
+              -1.577949150308992
+            ],
+            "joint_reference_interval95": [
+              -1.7407262756231665,
+              -1.5766070590178836
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|all": {
+            "estimate": -1.4797090372822228,
+            "fixed_reference_interval95": [
+              -1.611902087974891,
+              -1.3495996464740243
+            ],
+            "joint_reference_interval95": [
+              -1.6081715875414002,
+              -1.3445734085886583
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|all": {
+            "estimate": -0.029011541591058232,
+            "fixed_reference_interval95": [
+              -0.07433528310725085,
+              0.012302480198671722
+            ],
+            "joint_reference_interval95": [
+              -0.07915334696968258,
+              0.006430384035938569
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|le1.0": {
+            "estimate": -1.1104271071959053,
+            "fixed_reference_interval95": [
+              -1.4197150365245148,
+              -0.8521171877142665
+            ],
+            "joint_reference_interval95": [
+              -1.4146582451815213,
+              -0.851904562179428
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|le1.0": {
+            "estimate": -0.8174323373233598,
+            "fixed_reference_interval95": [
+              -0.9205373585707115,
+              -0.6994901853599221
+            ],
+            "joint_reference_interval95": [
+              -0.9279809300183139,
+              -0.6976549801097728
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|le1.0": {
+            "estimate": -0.8921901493099871,
+            "fixed_reference_interval95": [
+              -1.284382732924909,
+              -0.5115756520164103
+            ],
+            "joint_reference_interval95": [
+              -1.2816856189891963,
+              -0.5008293114498332
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|le1.0": {
+            "estimate": 0.13173056074160083,
+            "fixed_reference_interval95": [
+              -0.08253616576733541,
+              0.3578469726126516
+            ],
+            "joint_reference_interval95": [
+              -0.09039447308517884,
+              0.3564284892779999
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|gt1.0_le1.5": {
+            "estimate": -1.7026449954665595,
+            "fixed_reference_interval95": [
+              -1.8016112955795174,
+              -1.599008224971068
+            ],
+            "joint_reference_interval95": [
+              -1.8010898212535893,
+              -1.5990801596656898
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|gt1.0_le1.5": {
+            "estimate": -1.5501326730816876,
+            "fixed_reference_interval95": [
+              -1.669636667316383,
+              -1.4280470993625538
+            ],
+            "joint_reference_interval95": [
+              -1.6676352839774777,
+              -1.4248494754596195
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|gt1.0_le1.5": {
+            "estimate": -1.3474876510132638,
+            "fixed_reference_interval95": [
+              -1.5290637262495987,
+              -1.1642529955850598
+            ],
+            "joint_reference_interval95": [
+              -1.5337923733037138,
+              -1.1601256915875409
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|gt1.0_le1.5": {
+            "estimate": -0.05740822403967444,
+            "fixed_reference_interval95": [
+              -0.13359684814182368,
+              0.013503833417208542
+            ],
+            "joint_reference_interval95": [
+              -0.13932053473010483,
+              0.009027892428982604
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|gt1.5_le2.0": {
+            "estimate": -2.163524963654,
+            "fixed_reference_interval95": [
+              -2.266602351108438,
+              -2.0478317529028867
+            ],
+            "joint_reference_interval95": [
+              -2.2660276277264044,
+              -2.044747443947905
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|gt1.5_le2.0": {
+            "estimate": -1.8369968087367812,
+            "fixed_reference_interval95": [
+              -1.9555386996263173,
+              -1.7023468151598555
+            ],
+            "joint_reference_interval95": [
+              -1.9578931611713493,
+              -1.7006902067114935
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|gt1.5_le2.0": {
+            "estimate": -1.6547183481361338,
+            "fixed_reference_interval95": [
+              -1.8481433853197795,
+              -1.4474749935377023
+            ],
+            "joint_reference_interval95": [
+              -1.8360008547523403,
+              -1.4366377592646582
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|gt1.5_le2.0": {
+            "estimate": -0.011912766049514967,
+            "fixed_reference_interval95": [
+              -0.068789379834878,
+              0.04442723797787629
+            ],
+            "joint_reference_interval95": [
+              -0.07192679053116816,
+              0.0394346821615616
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|lower_resolution_minus_atomic": {
+            "estimate": -1.0530978564580946,
+            "fixed_reference_interval95": [
+              -1.3524693805992805,
+              -0.7268653766784303
+            ],
+            "joint_reference_interval95": [
+              -1.346132601964791,
+              -0.7298554666626031
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|lower_resolution_minus_atomic": {
+            "estimate": -1.0195644714134213,
+            "fixed_reference_interval95": [
+              -1.1985671080730025,
+              -0.8687574350961688
+            ],
+            "joint_reference_interval95": [
+              -1.2002322179548481,
+              -0.8570736613213281
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|lower_resolution_minus_atomic": {
+            "estimate": -0.7625281988261468,
+            "fixed_reference_interval95": [
+              -1.2021964420383877,
+              -0.35283489112973254
+            ],
+            "joint_reference_interval95": [
+              -1.1956994393190328,
+              -0.34637612164883247
+            ],
+            "valid_draws": 1000
+          }
+        },
+        "eligible_structures": 6571,
+        "eligible_groups": 6324,
+        "reference_supported_cells": 1938,
+        "structure_counts": {
+          "old": 897,
+          "new": 341,
+          "late": 132,
+          "REFMAC_pre": 147,
+          "REFMAC_post": 305,
+          "PHENIX_pre": 171,
+          "PHENIX_post": 572
+        }
+      },
+      "bond_C_N_next": {
+        "contrasts": {
+          "new_minus_old|all": {
+            "estimate": 0.00485394773485729,
+            "fixed_reference_interval95": [
+              0.004178717309391799,
+              0.005462239274467023
+            ],
+            "joint_reference_interval95": [
+              0.004198283141337236,
+              0.005486878686375504
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|all": {
+            "estimate": 0.00031879758050288145,
+            "fixed_reference_interval95": [
+              -0.000372436764870567,
+              0.001015242318832821
+            ],
+            "joint_reference_interval95": [
+              -0.00037099912599494733,
+              0.0010466044554110487
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|all": {
+            "estimate": 0.004443528239648865,
+            "fixed_reference_interval95": [
+              0.0032648318692789766,
+              0.005734227348408698
+            ],
+            "joint_reference_interval95": [
+              0.0033262893911015497,
+              0.005750352176975325
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|all": {
+            "estimate": -0.0003792477437314333,
+            "fixed_reference_interval95": [
+              -0.0009963138754797193,
+              0.00019549124967019603
+            ],
+            "joint_reference_interval95": [
+              -0.0010497827543522755,
+              0.0001282604454604663
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|le1.0": {
+            "estimate": 0.010254671329586419,
+            "fixed_reference_interval95": [
+              0.006753518968466532,
+              0.012758461367026318
+            ],
+            "joint_reference_interval95": [
+              0.006722534569218373,
+              0.012805013805663155
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|le1.0": {
+            "estimate": 0.002072868330729831,
+            "fixed_reference_interval95": [
+              -0.0011878520491862613,
+              0.005380919246491854
+            ],
+            "joint_reference_interval95": [
+              -0.0013734137639527576,
+              0.005366415413003674
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|le1.0": {
+            "estimate": 0.008148978160202375,
+            "fixed_reference_interval95": [
+              0.0029876547503602208,
+              0.012839579855666052
+            ],
+            "joint_reference_interval95": [
+              0.0029006238801849125,
+              0.01285679766881415
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|le1.0": {
+            "estimate": 0.0008108406052552662,
+            "fixed_reference_interval95": [
+              -0.0014720349371748253,
+              0.00322857266593342
+            ],
+            "joint_reference_interval95": [
+              -0.0015576613350676612,
+              0.0033052355252342347
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|gt1.0_le1.5": {
+            "estimate": 0.005615334809664854,
+            "fixed_reference_interval95": [
+              0.004582971155059306,
+              0.006485632264320384
+            ],
+            "joint_reference_interval95": [
+              0.004571821013050415,
+              0.006500042653712599
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|gt1.0_le1.5": {
+            "estimate": 0.0007817572728352098,
+            "fixed_reference_interval95": [
+              -0.0001048220388140621,
+              0.0016675848491126694
+            ],
+            "joint_reference_interval95": [
+              -9.865616416952472e-05,
+              0.0016836437268577498
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|gt1.0_le1.5": {
+            "estimate": 0.006617495946059789,
+            "fixed_reference_interval95": [
+              0.004637787071113169,
+              0.008709164090097242
+            ],
+            "joint_reference_interval95": [
+              0.004674188434602422,
+              0.008713925847362676
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|gt1.0_le1.5": {
+            "estimate": -0.0010916018676686932,
+            "fixed_reference_interval95": [
+              -0.0021467282813419806,
+              -0.0002843033753298065
+            ],
+            "joint_reference_interval95": [
+              -0.002168229994730985,
+              -0.00033723662244255386
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|gt1.5_le2.0": {
+            "estimate": 0.0037211640972457066,
+            "fixed_reference_interval95": [
+              0.002819468017207008,
+              0.0045906786902688715
+            ],
+            "joint_reference_interval95": [
+              0.0028439164879083645,
+              0.004600723128301615
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|gt1.5_le2.0": {
+            "estimate": -0.00048136596549895063,
+            "fixed_reference_interval95": [
+              -0.0018891607957232661,
+              0.000696930985142193
+            ],
+            "joint_reference_interval95": [
+              -0.001882133632845258,
+              0.0007265186985295798
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|gt1.5_le2.0": {
+            "estimate": 0.002218355307719553,
+            "fixed_reference_interval95": [
+              0.0007499711423531864,
+              0.0037315247387213206
+            ],
+            "joint_reference_interval95": [
+              0.000855493651432601,
+              0.0037793658412441154
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|gt1.5_le2.0": {
+            "estimate": 0.00015528668239108215,
+            "fixed_reference_interval95": [
+              -0.0006389401796172698,
+              0.0009210053599520832
+            ],
+            "joint_reference_interval95": [
+              -0.0006671008460003654,
+              0.0008760596077335438
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|lower_resolution_minus_atomic": {
+            "estimate": -0.006533507232340712,
+            "fixed_reference_interval95": [
+              -0.009345538070543188,
+              -0.0030595319863966856
+            ],
+            "joint_reference_interval95": [
+              -0.009363318876128568,
+              -0.0029753345005915895
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|lower_resolution_minus_atomic": {
+            "estimate": -0.002554234296228782,
+            "fixed_reference_interval95": [
+              -0.006110801331052943,
+              0.001022203721972295
+            ],
+            "joint_reference_interval95": [
+              -0.006138358306110056,
+              0.0011134870517693714
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|lower_resolution_minus_atomic": {
+            "estimate": -0.005930622852482822,
+            "fixed_reference_interval95": [
+              -0.01075154582196522,
+              -0.0005398240416778697
+            ],
+            "joint_reference_interval95": [
+              -0.010769801934026288,
+              -0.00024258180794844612
+            ],
+            "valid_draws": 1000
+          }
+        },
+        "eligible_structures": 6570,
+        "eligible_groups": 6323,
+        "reference_supported_cells": 1936,
+        "structure_counts": {
+          "old": 897,
+          "new": 341,
+          "late": 132,
+          "REFMAC_pre": 147,
+          "REFMAC_post": 305,
+          "PHENIX_pre": 171,
+          "PHENIX_post": 572
+        }
+      },
+      "angle_CA_C_O": {
+        "contrasts": {
+          "new_minus_old|all": {
+            "estimate": 1.4395674135941112,
+            "fixed_reference_interval95": [
+              1.3511403807853766,
+              1.518140703303569
+            ],
+            "joint_reference_interval95": [
+              1.3517898999934732,
+              1.5181143027726172
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|all": {
+            "estimate": 0.4654502844934916,
+            "fixed_reference_interval95": [
+              0.3959616535956592,
+              0.5377608812932624
+            ],
+            "joint_reference_interval95": [
+              0.393685582111132,
+              0.5371064672093603
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|all": {
+            "estimate": 1.1855766948141107,
+            "fixed_reference_interval95": [
+              1.0619155470539199,
+              1.3077502574199475
+            ],
+            "joint_reference_interval95": [
+              1.0605832062402991,
+              1.3073178460110282
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|all": {
+            "estimate": -0.008036080084680167,
+            "fixed_reference_interval95": [
+              -0.04993725533834109,
+              0.031968530631841706
+            ],
+            "joint_reference_interval95": [
+              -0.049143744127798865,
+              0.030778244110985446
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|le1.0": {
+            "estimate": 1.0009703870266782,
+            "fixed_reference_interval95": [
+              0.6615758340942274,
+              1.3183533039352913
+            ],
+            "joint_reference_interval95": [
+              0.6623495562326623,
+              1.3175497930759374
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|le1.0": {
+            "estimate": 0.273996619287387,
+            "fixed_reference_interval95": [
+              -0.1908114507963346,
+              0.7127024998410569
+            ],
+            "joint_reference_interval95": [
+              -0.1885880632230306,
+              0.7134190450484603
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|le1.0": {
+            "estimate": 0.5594018981647584,
+            "fixed_reference_interval95": [
+              0.07083811006270352,
+              1.0316560414832177
+            ],
+            "joint_reference_interval95": [
+              0.062428379952472864,
+              1.0327913685897192
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|le1.0": {
+            "estimate": -0.10503259998374602,
+            "fixed_reference_interval95": [
+              -0.3127602780004165,
+              0.11820391583027584
+            ],
+            "joint_reference_interval95": [
+              -0.31595978725991614,
+              0.1202593338509211
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|gt1.0_le1.5": {
+            "estimate": 1.2969769832571576,
+            "fixed_reference_interval95": [
+              1.182479722186386,
+              1.394523981283745
+            ],
+            "joint_reference_interval95": [
+              1.1835012124189674,
+              1.3942240791920548
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|gt1.0_le1.5": {
+            "estimate": 0.4202398690297864,
+            "fixed_reference_interval95": [
+              0.32431556981302867,
+              0.5185338003834208
+            ],
+            "joint_reference_interval95": [
+              0.3238766073105269,
+              0.5241078831973107
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|gt1.0_le1.5": {
+            "estimate": 1.1869499013410907,
+            "fixed_reference_interval95": [
+              1.0016134761172857,
+              1.3738625609785202
+            ],
+            "joint_reference_interval95": [
+              1.0010146257822479,
+              1.3763484443964935
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|gt1.0_le1.5": {
+            "estimate": -0.03365752761259166,
+            "fixed_reference_interval95": [
+              -0.09287131736370181,
+              0.024402631332238075
+            ],
+            "joint_reference_interval95": [
+              -0.09561431258133729,
+              0.026661234145633483
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|gt1.5_le2.0": {
+            "estimate": 1.6094470121492572,
+            "fixed_reference_interval95": [
+              1.4680776259825377,
+              1.729481558325111
+            ],
+            "joint_reference_interval95": [
+              1.4693428294463884,
+              1.7299417495221563
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|gt1.5_le2.0": {
+            "estimate": 0.5330922198321473,
+            "fixed_reference_interval95": [
+              0.41758003098054974,
+              0.6429626757827807
+            ],
+            "joint_reference_interval95": [
+              0.41859391798462886,
+              0.6451123171847407
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|gt1.5_le2.0": {
+            "estimate": 1.2440904506301598,
+            "fixed_reference_interval95": [
+              1.0744142249950475,
+              1.4193468622762127
+            ],
+            "joint_reference_interval95": [
+              1.0777770024499918,
+              1.422072709642142
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|gt1.5_le2.0": {
+            "estimate": 0.014953575216592907,
+            "fixed_reference_interval95": [
+              -0.04179938299867518,
+              0.070762689425358
+            ],
+            "joint_reference_interval95": [
+              -0.04156879709110203,
+              0.07111714786213186
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|lower_resolution_minus_atomic": {
+            "estimate": 0.608476625122579,
+            "fixed_reference_interval95": [
+              0.27192889954525146,
+              0.9766560760320412
+            ],
+            "joint_reference_interval95": [
+              0.2760804120521807,
+              0.975252065885913
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|lower_resolution_minus_atomic": {
+            "estimate": 0.2590956005447603,
+            "fixed_reference_interval95": [
+              -0.20369769117385314,
+              0.739727792146323
+            ],
+            "joint_reference_interval95": [
+              -0.20610633335302753,
+              0.7412337580547221
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|lower_resolution_minus_atomic": {
+            "estimate": 0.6846885524654014,
+            "fixed_reference_interval95": [
+              0.1697022302689257,
+              1.1985962448723002
+            ],
+            "joint_reference_interval95": [
+              0.17517198856464186,
+              1.1978440207415457
+            ],
+            "valid_draws": 1000
+          }
+        },
+        "eligible_structures": 6570,
+        "eligible_groups": 6323,
+        "reference_supported_cells": 1938,
+        "structure_counts": {
+          "old": 897,
+          "new": 341,
+          "late": 132,
+          "REFMAC_pre": 147,
+          "REFMAC_post": 305,
+          "PHENIX_pre": 171,
+          "PHENIX_post": 572
+        }
+      }
+    },
+    "before_gly_placebo": {
+      "angle_CaCN": {
+        "contrasts": {
+          "new_minus_old|all": {
+            "estimate": 0.0507697605714731,
+            "fixed_reference_interval95": [
+              0.0014046485013988795,
+              0.09800031410414164
+            ],
+            "joint_reference_interval95": [
+              0.00037124340239023295,
+              0.09785041354618289
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|all": {
+            "estimate": -0.05078944932497083,
+            "fixed_reference_interval95": [
+              -0.11378136439232492,
+              0.005039289047876165
+            ],
+            "joint_reference_interval95": [
+              -0.1141830700344879,
+              0.006446451970296233
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|all": {
+            "estimate": 0.04000678302220877,
+            "fixed_reference_interval95": [
+              -0.05375762431903085,
+              0.132066176074402
+            ],
+            "joint_reference_interval95": [
+              -0.05591029611136582,
+              0.13140806424082205
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|all": {
+            "estimate": 0.012955106323608231,
+            "fixed_reference_interval95": [
+              -0.033033998583525334,
+              0.06122514184904899
+            ],
+            "joint_reference_interval95": [
+              -0.03187531268406287,
+              0.060023934547249996
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|le1.0": {
+            "estimate": 0.19727859359936267,
+            "fixed_reference_interval95": [
+              -0.03987994141279959,
+              0.43334032006689505
+            ],
+            "joint_reference_interval95": [
+              -0.04329047649256934,
+              0.4341540174098324
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|le1.0": {
+            "estimate": -0.11166535142210729,
+            "fixed_reference_interval95": [
+              -0.21622836044918428,
+              0.00025653596585481877
+            ],
+            "joint_reference_interval95": [
+              -0.22815494167501169,
+              0.005419887204986309
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|le1.0": {
+            "estimate": -0.4554035740202157,
+            "fixed_reference_interval95": [
+              -0.8517227215657807,
+              -0.08590970176598761
+            ],
+            "joint_reference_interval95": [
+              -0.8721176685586024,
+              -0.08502552133274731
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|le1.0": {
+            "estimate": 0.29359317035013344,
+            "fixed_reference_interval95": [
+              0.02044864211493608,
+              0.6380167827094511
+            ],
+            "joint_reference_interval95": [
+              0.014772464295459054,
+              0.6337398529382083
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|gt1.0_le1.5": {
+            "estimate": 0.059844571761630494,
+            "fixed_reference_interval95": [
+              -0.022037848534699738,
+              0.141710639570703
+            ],
+            "joint_reference_interval95": [
+              -0.023555745949791415,
+              0.1421710633112164
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|gt1.0_le1.5": {
+            "estimate": -0.02688283116795565,
+            "fixed_reference_interval95": [
+              -0.11191980378854577,
+              0.05904291482734706
+            ],
+            "joint_reference_interval95": [
+              -0.11017834236102668,
+              0.05906565214708544
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|gt1.0_le1.5": {
+            "estimate": -0.014842409259912676,
+            "fixed_reference_interval95": [
+              -0.16032109167389824,
+              0.1310839632063045
+            ],
+            "joint_reference_interval95": [
+              -0.15809718897277036,
+              0.13821946299472776
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|gt1.0_le1.5": {
+            "estimate": 0.04644265434695562,
+            "fixed_reference_interval95": [
+              -0.023138723889510285,
+              0.11597843134897048
+            ],
+            "joint_reference_interval95": [
+              -0.019046081118879305,
+              0.11561876487358702
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|gt1.5_le2.0": {
+            "estimate": 0.03193890668659399,
+            "fixed_reference_interval95": [
+              -0.02847544284363235,
+              0.08904934998561256
+            ],
+            "joint_reference_interval95": [
+              -0.028087878666747623,
+              0.09032666887794467
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|gt1.5_le2.0": {
+            "estimate": -0.08365942488262831,
+            "fixed_reference_interval95": [
+              -0.18153500863142097,
+              0.0010427092962544396
+            ],
+            "joint_reference_interval95": [
+              -0.17971912680140892,
+              -0.00037083653101328384
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|gt1.5_le2.0": {
+            "estimate": 0.12165700164993505,
+            "fixed_reference_interval95": [
+              0.004246965529299108,
+              0.24034658875075876
+            ],
+            "joint_reference_interval95": [
+              0.0025554143094809805,
+              0.2348062507799432
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|gt1.5_le2.0": {
+            "estimate": -0.03694756118090492,
+            "fixed_reference_interval95": [
+              -0.09958788055700066,
+              0.02203984866897868
+            ],
+            "joint_reference_interval95": [
+              -0.09559883532378388,
+              0.022536815854691822
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|lower_resolution_minus_atomic": {
+            "estimate": -0.16533968691276868,
+            "fixed_reference_interval95": [
+              -0.4053075389619307,
+              0.08197459285614252
+            ],
+            "joint_reference_interval95": [
+              -0.4052629942019133,
+              0.08189767521490722
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|lower_resolution_minus_atomic": {
+            "estimate": 0.028005926539478976,
+            "fixed_reference_interval95": [
+              -0.12127178470653786,
+              0.16085483837683007
+            ],
+            "joint_reference_interval95": [
+              -0.11846582516505541,
+              0.16730206004002443
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|lower_resolution_minus_atomic": {
+            "estimate": 0.5770605756701508,
+            "fixed_reference_interval95": [
+              0.16292267081896514,
+              1.0028128401999004
+            ],
+            "joint_reference_interval95": [
+              0.14845945183765957,
+              1.0060400567014562
+            ],
+            "valid_draws": 1000
+          }
+        },
+        "eligible_structures": 7339,
+        "eligible_groups": 7053,
+        "reference_supported_cells": 2272,
+        "structure_counts": {
+          "old": 988,
+          "new": 368,
+          "late": 152,
+          "REFMAC_pre": 162,
+          "REFMAC_post": 323,
+          "PHENIX_pre": 189,
+          "PHENIX_post": 640
+        }
+      },
+      "angle_O_C_N_next": {
+        "contrasts": {
+          "new_minus_old|all": {
+            "estimate": 0.19672075587443877,
+            "fixed_reference_interval95": [
+              0.15644662743967794,
+              0.23720279160344737
+            ],
+            "joint_reference_interval95": [
+              0.15681665918894105,
+              0.235991194077398
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|all": {
+            "estimate": 0.018171243164855286,
+            "fixed_reference_interval95": [
+              -0.03852442431032356,
+              0.0741507010446481
+            ],
+            "joint_reference_interval95": [
+              -0.03837817810207305,
+              0.07257383085238349
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|all": {
+            "estimate": 0.1817649914775233,
+            "fixed_reference_interval95": [
+              0.11807502471077207,
+              0.25124834638344745
+            ],
+            "joint_reference_interval95": [
+              0.12103715784381967,
+              0.2545838661678717
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|all": {
+            "estimate": -0.017045675109678575,
+            "fixed_reference_interval95": [
+              -0.04509464298504608,
+              0.01102367862006091
+            ],
+            "joint_reference_interval95": [
+              -0.04886639319728997,
+              0.009289972234548772
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|le1.0": {
+            "estimate": 0.029612147333082053,
+            "fixed_reference_interval95": [
+              -0.1861863948024073,
+              0.2283325672854341
+            ],
+            "joint_reference_interval95": [
+              -0.1995843131800605,
+              0.2258759968647123
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|le1.0": {
+            "estimate": -0.2926717101599764,
+            "fixed_reference_interval95": [
+              -0.4099268465597941,
+              -0.17409206934902807
+            ],
+            "joint_reference_interval95": [
+              -0.4085977877106593,
+              -0.17711401941557534
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|le1.0": {
+            "estimate": 0.2354102182860666,
+            "fixed_reference_interval95": [
+              -0.04378155342540507,
+              0.5348684133034557
+            ],
+            "joint_reference_interval95": [
+              -0.048046471564429656,
+              0.5346932293604796
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|le1.0": {
+            "estimate": -0.045904568377693133,
+            "fixed_reference_interval95": [
+              -0.28506650236805353,
+              0.1233290953813229
+            ],
+            "joint_reference_interval95": [
+              -0.28631804522851617,
+              0.12818929079502606
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|gt1.0_le1.5": {
+            "estimate": 0.2190679107932595,
+            "fixed_reference_interval95": [
+              0.15547524927743583,
+              0.28095244616292303
+            ],
+            "joint_reference_interval95": [
+              0.15346782696786335,
+              0.28204513705618106
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|gt1.0_le1.5": {
+            "estimate": 0.01867471620670351,
+            "fixed_reference_interval95": [
+              -0.05669819093244844,
+              0.09520636879130573
+            ],
+            "joint_reference_interval95": [
+              -0.05909136063319847,
+              0.09436208483987649
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|gt1.0_le1.5": {
+            "estimate": 0.28654225445527737,
+            "fixed_reference_interval95": [
+              0.18477625548518065,
+              0.3925368666576827
+            ],
+            "joint_reference_interval95": [
+              0.18185096768698042,
+              0.3903095304556604
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|gt1.0_le1.5": {
+            "estimate": -0.04875942117237954,
+            "fixed_reference_interval95": [
+              -0.08995292875292,
+              -0.008241768220666981
+            ],
+            "joint_reference_interval95": [
+              -0.09189708732568923,
+              -0.010934883141637835
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|gt1.5_le2.0": {
+            "estimate": 0.18574218723458158,
+            "fixed_reference_interval95": [
+              0.12601903683757587,
+              0.24849193991629942
+            ],
+            "joint_reference_interval95": [
+              0.12456230886894734,
+              0.2475371999954325
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|gt1.5_le2.0": {
+            "estimate": 0.032293577294312696,
+            "fixed_reference_interval95": [
+              -0.05698056354893107,
+              0.12669656172602037
+            ],
+            "joint_reference_interval95": [
+              -0.05778053570879755,
+              0.1255262255598847
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|gt1.5_le2.0": {
+            "estimate": 0.0834128978995919,
+            "fixed_reference_interval95": [
+              -0.012293286190814498,
+              0.1796660335778178
+            ],
+            "joint_reference_interval95": [
+              -0.010960906131718386,
+              0.1855313939157881
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|gt1.5_le2.0": {
+            "estimate": 0.012867687756608417,
+            "fixed_reference_interval95": [
+              -0.02423061884926696,
+              0.04807466167777582
+            ],
+            "joint_reference_interval95": [
+              -0.02573870237380025,
+              0.04690416114492131
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|lower_resolution_minus_atomic": {
+            "estimate": 0.15613003990149954,
+            "fixed_reference_interval95": [
+              -0.05171442323697434,
+              0.38403152013358494
+            ],
+            "joint_reference_interval95": [
+              -0.05463652727536584,
+              0.3926663731592095
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|lower_resolution_minus_atomic": {
+            "estimate": 0.3249652874542891,
+            "fixed_reference_interval95": [
+              0.17207998271040056,
+              0.4749090749605498
+            ],
+            "joint_reference_interval95": [
+              0.171919399266994,
+              0.4784954206912329
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|lower_resolution_minus_atomic": {
+            "estimate": -0.15199732038647468,
+            "fixed_reference_interval95": [
+              -0.46612653679494365,
+              0.15786331490062253
+            ],
+            "joint_reference_interval95": [
+              -0.45737194691793587,
+              0.16250596083116572
+            ],
+            "valid_draws": 1000
+          }
+        },
+        "eligible_structures": 7338,
+        "eligible_groups": 7052,
+        "reference_supported_cells": 2272,
+        "structure_counts": {
+          "old": 988,
+          "new": 368,
+          "late": 152,
+          "REFMAC_pre": 162,
+          "REFMAC_post": 323,
+          "PHENIX_pre": 189,
+          "PHENIX_post": 640
+        }
+      },
+      "bond_C_N_next": {
+        "contrasts": {
+          "new_minus_old|all": {
+            "estimate": 0.0013289028095001382,
+            "fixed_reference_interval95": [
+              0.0009518143064583683,
+              0.0017011027349826038
+            ],
+            "joint_reference_interval95": [
+              0.0009536760370688725,
+              0.0017041179094683578
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|all": {
+            "estimate": -0.0006082698029686452,
+            "fixed_reference_interval95": [
+              -0.0011263562860487316,
+              -0.00010846975455231085
+            ],
+            "joint_reference_interval95": [
+              -0.001124170073660638,
+              -0.00010248353260373594
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|all": {
+            "estimate": 0.0013450065061418796,
+            "fixed_reference_interval95": [
+              0.0005916828072171137,
+              0.00202111403506937
+            ],
+            "joint_reference_interval95": [
+              0.0005700289180829715,
+              0.0020263708030588794
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|all": {
+            "estimate": -0.0002153125517586501,
+            "fixed_reference_interval95": [
+              -0.0005616104309284063,
+              0.00013859423076270373
+            ],
+            "joint_reference_interval95": [
+              -0.0005442349331371619,
+              0.00013489933944540932
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|le1.0": {
+            "estimate": 0.0012746257665225543,
+            "fixed_reference_interval95": [
+              -0.0011368845650797795,
+              0.003580746992045183
+            ],
+            "joint_reference_interval95": [
+              -0.001139585874746904,
+              0.003498297074447063
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|le1.0": {
+            "estimate": 0.0014382846928440128,
+            "fixed_reference_interval95": [
+              -0.0008474821563066491,
+              0.003650448007826015
+            ],
+            "joint_reference_interval95": [
+              -0.0008362197146053697,
+              0.0036455634343070154
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|le1.0": {
+            "estimate": 0.0036965270516968554,
+            "fixed_reference_interval95": [
+              0.0002351095843869133,
+              0.007407160898569663
+            ],
+            "joint_reference_interval95": [
+              0.00011354854256274532,
+              0.007209569020619904
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|le1.0": {
+            "estimate": 0.0017412582691304222,
+            "fixed_reference_interval95": [
+              -0.00031916953749190657,
+              0.0038741245341836184
+            ],
+            "joint_reference_interval95": [
+              -0.0001955209691225381,
+              0.003920185291232737
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|gt1.0_le1.5": {
+            "estimate": 0.0012979694212870345,
+            "fixed_reference_interval95": [
+              0.0006835549706767677,
+              0.0018414131021782308
+            ],
+            "joint_reference_interval95": [
+              0.0006820117225036112,
+              0.001827470218812239
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|gt1.0_le1.5": {
+            "estimate": -0.0003107114777815299,
+            "fixed_reference_interval95": [
+              -0.0010118245423663475,
+              0.0004476774254264357
+            ],
+            "joint_reference_interval95": [
+              -0.0010287074358506605,
+              0.0004312787522707688
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|gt1.0_le1.5": {
+            "estimate": 0.0007534357133632734,
+            "fixed_reference_interval95": [
+              -0.00042361291233985755,
+              0.0018615386294830094
+            ],
+            "joint_reference_interval95": [
+              -0.0004333345472518399,
+              0.001869173502318809
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|gt1.0_le1.5": {
+            "estimate": -0.00018152399206751739,
+            "fixed_reference_interval95": [
+              -0.0007213489802656965,
+              0.0003692678895556308
+            ],
+            "joint_reference_interval95": [
+              -0.0007227550396098272,
+              0.0003533441231504234
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|gt1.5_le2.0": {
+            "estimate": 0.0013402061974889196,
+            "fixed_reference_interval95": [
+              0.0008477441346831794,
+              0.0018248778135285279
+            ],
+            "joint_reference_interval95": [
+              0.0008608797921122889,
+              0.0018217104622902049
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|gt1.5_le2.0": {
+            "estimate": -0.0011369493924723465,
+            "fixed_reference_interval95": [
+              -0.0020047866870905,
+              -0.0004482491941562564
+            ],
+            "joint_reference_interval95": [
+              -0.002012731481153967,
+              -0.00045934802340213363
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|gt1.5_le2.0": {
+            "estimate": 0.0017995086677490202,
+            "fixed_reference_interval95": [
+              0.0008481623166298017,
+              0.0027447099413193047
+            ],
+            "joint_reference_interval95": [
+              0.0008520618995119947,
+              0.002729269275179384
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|gt1.5_le2.0": {
+            "estimate": -0.00038442612513460395,
+            "fixed_reference_interval95": [
+              -0.000837916091062211,
+              7.733232494106769e-05
+            ],
+            "joint_reference_interval95": [
+              -0.0008005956428882787,
+              8.502133748603322e-05
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|lower_resolution_minus_atomic": {
+            "estimate": 6.558043096636522e-05,
+            "fixed_reference_interval95": [
+              -0.0022875844988638296,
+              0.002599781412622294
+            ],
+            "joint_reference_interval95": [
+              -0.002195638817341779,
+              0.002591755840895756
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|lower_resolution_minus_atomic": {
+            "estimate": -0.002575234085316359,
+            "fixed_reference_interval95": [
+              -0.00506198311909857,
+              -0.00014068389254055677
+            ],
+            "joint_reference_interval95": [
+              -0.005021644135891505,
+              -5.7342462095982146e-05
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|lower_resolution_minus_atomic": {
+            "estimate": -0.0018970183839478352,
+            "fixed_reference_interval95": [
+              -0.005586795374730711,
+              0.0016899445235125387
+            ],
+            "joint_reference_interval95": [
+              -0.005481175073416599,
+              0.0017301645456087062
+            ],
+            "valid_draws": 1000
+          }
+        },
+        "eligible_structures": 7339,
+        "eligible_groups": 7053,
+        "reference_supported_cells": 2272,
+        "structure_counts": {
+          "old": 988,
+          "new": 368,
+          "late": 152,
+          "REFMAC_pre": 162,
+          "REFMAC_post": 323,
+          "PHENIX_pre": 189,
+          "PHENIX_post": 640
+        }
+      },
+      "angle_CA_C_O": {
+        "contrasts": {
+          "new_minus_old|all": {
+            "estimate": -0.25245931060314925,
+            "fixed_reference_interval95": [
+              -0.2983301609852487,
+              -0.20847646903119482
+            ],
+            "joint_reference_interval95": [
+              -0.29956758141520884,
+              -0.2092756680512507
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|all": {
+            "estimate": 0.02640604393187307,
+            "fixed_reference_interval95": [
+              -0.03492702304198022,
+              0.08971161703864071
+            ],
+            "joint_reference_interval95": [
+              -0.032828314287917985,
+              0.08864667071844451
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|all": {
+            "estimate": -0.2175950635212926,
+            "fixed_reference_interval95": [
+              -0.29260962990605666,
+              -0.14283805227105129
+            ],
+            "joint_reference_interval95": [
+              -0.29452847379189473,
+              -0.1415859374536762
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|all": {
+            "estimate": 0.0031517501186162367,
+            "fixed_reference_interval95": [
+              -0.03456532754591066,
+              0.04168622147779332
+            ],
+            "joint_reference_interval95": [
+              -0.03345741069729786,
+              0.041383951140462456
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|le1.0": {
+            "estimate": -0.25651836826508073,
+            "fixed_reference_interval95": [
+              -0.5311541099764628,
+              -0.028839935107353644
+            ],
+            "joint_reference_interval95": [
+              -0.53018413314804,
+              -0.02705232641641064
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|le1.0": {
+            "estimate": 0.4040898266300456,
+            "fixed_reference_interval95": [
+              0.2953682117494052,
+              0.5104271066150252
+            ],
+            "joint_reference_interval95": [
+              0.29345765962261794,
+              0.5103240071807056
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|le1.0": {
+            "estimate": 0.2526814456060512,
+            "fixed_reference_interval95": [
+              -0.031705382840430986,
+              0.5166024683779569
+            ],
+            "joint_reference_interval95": [
+              -0.043730605128256,
+              0.5379190565139742
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|le1.0": {
+            "estimate": -0.25705614758348405,
+            "fixed_reference_interval95": [
+              -0.42057459935329755,
+              -0.07737112763634295
+            ],
+            "joint_reference_interval95": [
+              -0.4238505656441816,
+              -0.06256898718412392
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|gt1.0_le1.5": {
+            "estimate": -0.2804753538005752,
+            "fixed_reference_interval95": [
+              -0.3536282609922763,
+              -0.21270970704823278
+            ],
+            "joint_reference_interval95": [
+              -0.35373904322528404,
+              -0.21140079933782818
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|gt1.0_le1.5": {
+            "estimate": 0.002184447839902133,
+            "fixed_reference_interval95": [
+              -0.07297911224618663,
+              0.07482422991260633
+            ],
+            "joint_reference_interval95": [
+              -0.07314274380191887,
+              0.07565021566478315
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|gt1.0_le1.5": {
+            "estimate": -0.2583763410578468,
+            "fixed_reference_interval95": [
+              -0.38833621267863405,
+              -0.13120580051535327
+            ],
+            "joint_reference_interval95": [
+              -0.3897281527548233,
+              -0.13133023750757328
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|gt1.0_le1.5": {
+            "estimate": -0.0006386353441229231,
+            "fixed_reference_interval95": [
+              -0.0544722457468472,
+              0.054296321766447074
+            ],
+            "joint_reference_interval95": [
+              -0.05384263879794842,
+              0.05344349898275444
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|gt1.5_le2.0": {
+            "estimate": -0.22436552822674366,
+            "fixed_reference_interval95": [
+              -0.28195160133770425,
+              -0.1643805528365164
+            ],
+            "joint_reference_interval95": [
+              -0.28120963130173904,
+              -0.1670903818720087
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|gt1.5_le2.0": {
+            "estimate": 0.04546608596602203,
+            "fixed_reference_interval95": [
+              -0.05983716897700811,
+              0.15393843376323418
+            ],
+            "joint_reference_interval95": [
+              -0.05904421587980578,
+              0.1573611421472853
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|gt1.5_le2.0": {
+            "estimate": -0.21143459959140148,
+            "fixed_reference_interval95": [
+              -0.3087853543360892,
+              -0.1153425750865829
+            ],
+            "joint_reference_interval95": [
+              -0.30777929040336566,
+              -0.11340775020643568
+            ],
+            "valid_draws": 1000
+          },
+          "PHENIX_post_minus_pre|gt1.5_le2.0": {
+            "estimate": 0.025525003248606612,
+            "fixed_reference_interval95": [
+              -0.023353141973702397,
+              0.07781144661136362
+            ],
+            "joint_reference_interval95": [
+              -0.021929263748099677,
+              0.07826211150497142
+            ],
+            "valid_draws": 1000
+          },
+          "new_minus_old|lower_resolution_minus_atomic": {
+            "estimate": 0.03215284003833707,
+            "fixed_reference_interval95": [
+              -0.20566415060327084,
+              0.31434346528980767
+            ],
+            "joint_reference_interval95": [
+              -0.20165953920456778,
+              0.31348643629298667
+            ],
+            "valid_draws": 1000
+          },
+          "late_minus_old|lower_resolution_minus_atomic": {
+            "estimate": -0.3586237406640236,
+            "fixed_reference_interval95": [
+              -0.5036640206506582,
+              -0.19761152988167796
+            ],
+            "joint_reference_interval95": [
+              -0.5053129938555516,
+              -0.19472096842112036
+            ],
+            "valid_draws": 1000
+          },
+          "DiD|lower_resolution_minus_atomic": {
+            "estimate": -0.4641160451974527,
+            "fixed_reference_interval95": [
+              -0.7493203846858038,
+              -0.171767076664223
+            ],
+            "joint_reference_interval95": [
+              -0.7639299523633268,
+              -0.15266450332203227
+            ],
+            "valid_draws": 1000
+          }
+        },
+        "eligible_structures": 7338,
+        "eligible_groups": 7052,
+        "reference_supported_cells": 2272,
+        "structure_counts": {
+          "old": 988,
+          "new": 368,
+          "late": 152,
+          "REFMAC_pre": 162,
+          "REFMAC_post": 323,
+          "PHENIX_pre": 189,
+          "PHENIX_post": 640
+        }
+      }
+    }
+  },
+  "draws": 1000,
+  "seed": 20261110,
+  "hashes": {
+    "features": "e905f8b8202903978fc8d284e50511ab7aa6a9f22b29e86caffd5bce426bd52b",
+    "headers": "25f466e255d6742ff9cfd83eecd92d5769f7bce0ce7e254c02025cb8f71f40d4",
+    "groups": "33299405ec11d22d0366d58c88324a7f2124313a6b6cfe8700c0896a9efc4348",
+    "script": "69b6f37496db6fa87f96b96699e82b908c486c6e9eea00f13bf542f4b06b3d7c"
+  },
+  "interval_method": "Paired positive exponential sequence-group weights (Bayesian cluster-weight bootstrap). Same weights enter reference fitting and evaluation; fixed- versus joint-reference intervals use identical draws. Fixed original supported-cell mask and scored structure masks. These are sensitivity intervals, not replacements for the original frequentist cluster-bootstrap CIs.",
+  "limitations": [
+    "Reference and evaluation share structures: joint weights preserve this dependence",
+    "Existing filtering and original MAD thresholds are held fixed; uncertainty is conditional on these choices",
+    "Before-Gly uses a verified-next-row subset; missing neighbor/context rows are excluded and coverage is reported",
+    "Placebo near zero does not establish equivalence; its interval and power matter",
+    "Resolution and placebo additions are post-primary exploratory/falsification checks",
+    "No observational contrast is labeled transmission; no per-deposit dictionary identity inferred"
+  ]
+}

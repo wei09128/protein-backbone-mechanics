@@ -1,0 +1,61 @@
+{
+  "status": "PASS_REANALYSIS_19_STRICT_OBSERVATION_STRUCTURES",
+  "source_batch": "/mnt/c/Wei/PBM/pbm_transmission_batch.j1pKgh",
+  "policy": {
+    "status": "POST_RUN_AUDIT_CORRECTION_NO_NEW_REFINEMENT",
+    "source_batch_config_sha256": "e5850dbed398ac964e814d0b73684edac96c4cd59a09ae78e763f9ba5985e072",
+    "source_diagnostic_sha256": "b5c4ed299ed27715ae34932fcc9e8d764b746170c7e78510dc51a97436d6c980",
+    "recovery_arms": [
+      [
+        "9KWV",
+        "cac_plus"
+      ],
+      [
+        "9KWV",
+        "cac_minus"
+      ],
+      [
+        "9KWV",
+        "nca_plus"
+      ],
+      [
+        "9KWV",
+        "nca_minus"
+      ],
+      [
+        "4JP6",
+        "nca_minus"
+      ],
+      [
+        "2XRH",
+        "nca_minus"
+      ],
+      [
+        "9LTB",
+        "nca_minus"
+      ],
+      [
+        "1Y8A",
+        "nca_minus"
+      ],
+      [
+        "3UCE",
+        "nca_minus"
+      ]
+    ],
+    "retained_exclusions": [
+      "3Q46",
+      "7Q0O",
+      "6STL",
+      "4KWD",
+      "2GSV"
+    ],
+    "reason": "Nine failed bond arms have unchanged observations and flags; target deltas differ from intended shift by at most one 0.001 A printed unit. Source wrapper/protocol remain hash checked. Five structures retain strict filtered-support failures. No result values used to select the recovery rule.",
+    "expected_primary_structures": 19,
+    "expected_secondary_matrix_structures": 19
+  },
+  "original_source_untouched": true,
+  "new_refinements": 0,
+  "source_config_sha256": "e5850dbed398ac964e814d0b73684edac96c4cd59a09ae78e763f9ba5985e072",
+  "script_sha256": "b32586c74e6e1a4717710e9cbc07fe53cad515fdbca8fc3ab6b965ecf3b34a04"
+}

@@ -1,0 +1,744 @@
+{
+  "status": "PASS_MODEL_HASHES_STRUCTURE_AGGREGATES_AND_PAIRED_BOOTSTRAP",
+  "source_summary_sha256": "e40ea628087b5d46a0930e9a939cbdf3cd5456a121ffd5be0a224457698685ec",
+  "structure_table_sha256": "66e66df5537d8b0d1406e8a748d447522158d650216e0df6e5429eda6cde07df",
+  "target_sha256": "ef7b86b359c84492a0be791de52a1e64112a0153142b9f9f5a0417448d2731b1",
+  "checks": [
+    {
+      "term": "angle_CaCN",
+      "subset": "B30_primary",
+      "v2_minus_matched_unsplit": {
+        "estimate": -0.049371903104868706,
+        "ci95": [
+          -0.05652814562875722,
+          -0.042327695088396296
+        ],
+        "valid_draws": 10000,
+        "groups_left": 451,
+        "groups_right": null,
+        "groups_shared": null
+      },
+      "coverage": {
+        "all": {
+          "structures": 1218,
+          "groups": 451,
+          "junctions": 386705,
+          "fallback_stencils": 211098,
+          "group_weighted_mae": {
+            "v1": 0.7378432605367659,
+            "v2": 0.6884713574318967,
+            "cdl": 0.5702543440000111
+          }
+        },
+        "post_default": {
+          "structures": 769,
+          "groups": 322,
+          "junctions": 217360,
+          "fallback_stencils": 117353,
+          "group_weighted_mae": {
+            "v1": 0.6592085320745253,
+            "v2": 0.6117340754231295,
+            "cdl": 0.45180776757083163
+          }
+        },
+        "refmac": {
+          "structures": 393,
+          "groups": 140,
+          "junctions": 144094,
+          "fallback_stencils": 79860,
+          "group_weighted_mae": {
+            "v1": 0.9345424448508369,
+            "v2": 0.8794285576513922,
+            "cdl": 0.8537006571722592
+          }
+        },
+        "expanded": {
+          "structures": 427,
+          "groups": 148,
+          "junctions": 162521,
+          "fallback_stencils": 90217,
+          "group_weighted_mae": {
+            "v1": 0.9259587728083553,
+            "v2": 0.873678466964775,
+            "cdl": 0.8487670686057311
+          }
+        }
+      }
+    },
+    {
+      "term": "angle_CaCN",
+      "subset": "full",
+      "v2_minus_matched_unsplit": {
+        "estimate": -0.054723888606576336,
+        "ci95": [
+          -0.06134165408540075,
+          -0.048339878487225534
+        ],
+        "valid_draws": 10000,
+        "groups_left": 479,
+        "groups_right": null,
+        "groups_shared": null
+      },
+      "coverage": {
+        "all": {
+          "structures": 1295,
+          "groups": 479,
+          "junctions": 618881,
+          "fallback_stencils": 339866,
+          "group_weighted_mae": {
+            "v1": 0.7566214610902182,
+            "v2": 0.7018975724836428,
+            "cdl": 0.5705666065816323
+          }
+        },
+        "post_default": {
+          "structures": 821,
+          "groups": 342,
+          "junctions": 371194,
+          "fallback_stencils": 202256,
+          "group_weighted_mae": {
+            "v1": 0.6762498118427858,
+            "v2": 0.6216533514417296,
+            "cdl": 0.4429696039591285
+          }
+        },
+        "refmac": {
+          "structures": 412,
+          "groups": 146,
+          "junctions": 213955,
+          "fallback_stencils": 119137,
+          "group_weighted_mae": {
+            "v1": 0.9596309532435232,
+            "v2": 0.9020170525322292,
+            "cdl": 0.8766386575367159
+          }
+        },
+        "expanded": {
+          "structures": 451,
+          "groups": 156,
+          "junctions": 237363,
+          "fallback_stencils": 132234,
+          "group_weighted_mae": {
+            "v1": 0.9469756341026879,
+            "v2": 0.8925171778092943,
+            "cdl": 0.8673254345333643
+          }
+        }
+      }
+    },
+    {
+      "term": "angle_CaCN",
+      "subset": "B30_before_pro",
+      "v2_minus_matched_unsplit": {
+        "estimate": -1.065179999235116,
+        "ci95": [
+          -1.107264733324017,
+          -1.0234802356804484
+        ],
+        "valid_draws": 10000,
+        "groups_left": 383,
+        "groups_right": null,
+        "groups_shared": null
+      },
+      "coverage": {
+        "all": {
+          "structures": 1087,
+          "groups": 383,
+          "junctions": 16977,
+          "fallback_stencils": 15762,
+          "group_weighted_mae": {
+            "v1": 2.3301006383968117,
+            "v2": 1.264920639161694,
+            "cdl": 0.6628291345620337
+          }
+        },
+        "post_default": {
+          "structures": 664,
+          "groups": 263,
+          "junctions": 9465,
+          "fallback_stencils": 8741,
+          "group_weighted_mae": {
+            "v1": 2.242534857665749,
+            "v2": 1.1536347533383957,
+            "cdl": 0.4850796872742771
+          }
+        },
+        "refmac": {
+          "structures": 368,
+          "groups": 128,
+          "junctions": 6490,
+          "fallback_stencils": 6073,
+          "group_weighted_mae": {
+            "v1": 2.5801606915302,
+            "v2": 1.5382088984415674,
+            "cdl": 1.0465985153140014
+          }
+        },
+        "expanded": {
+          "structures": 401,
+          "groups": 135,
+          "junctions": 7180,
+          "fallback_stencils": 6711,
+          "group_weighted_mae": {
+            "v1": 2.556535272880391,
+            "v2": 1.5246874920878974,
+            "cdl": 1.0474496993148272
+          }
+        }
+      }
+    },
+    {
+      "term": "angle_CaCN",
+      "subset": "full_before_pro",
+      "v2_minus_matched_unsplit": {
+        "estimate": -1.058662248607246,
+        "ci95": [
+          -1.0903102432506449,
+          -1.025619631248221
+        ],
+        "valid_draws": 10000,
+        "groups_left": 442,
+        "groups_right": null,
+        "groups_shared": null
+      },
+      "coverage": {
+        "all": {
+          "structures": 1247,
+          "groups": 442,
+          "junctions": 27840,
+          "fallback_stencils": 25808,
+          "group_weighted_mae": {
+            "v1": 2.305405519294103,
+            "v2": 1.2467432706868573,
+            "cdl": 0.6496136180177284
+          }
+        },
+        "post_default": {
+          "structures": 784,
+          "groups": 309,
+          "junctions": 16418,
+          "fallback_stencils": 15163,
+          "group_weighted_mae": {
+            "v1": 2.1975277511088134,
+            "v2": 1.106973321335324,
+            "cdl": 0.4639771786394409
+          }
+        },
+        "refmac": {
+          "structures": 403,
+          "groups": 142,
+          "junctions": 9983,
+          "fallback_stencils": 9317,
+          "group_weighted_mae": {
+            "v1": 2.6016220167545248,
+            "v2": 1.5793453760174978,
+            "cdl": 1.0602904978488314
+          }
+        },
+        "expanded": {
+          "structures": 440,
+          "groups": 150,
+          "junctions": 10921,
+          "fallback_stencils": 10181,
+          "group_weighted_mae": {
+            "v1": 2.579394417685892,
+            "v2": 1.5622173409936428,
+            "cdl": 1.056921976483222
+          }
+        }
+      }
+    },
+    {
+      "term": "angle_O_C_N_next",
+      "subset": "B30_primary",
+      "v2_minus_matched_unsplit": {
+        "estimate": -0.026521005306430603,
+        "ci95": [
+          -0.03055229736908078,
+          -0.022880924756748064
+        ],
+        "valid_draws": 10000,
+        "groups_left": 451,
+        "groups_right": null,
+        "groups_shared": null
+      },
+      "coverage": {
+        "all": {
+          "structures": 1218,
+          "groups": 451,
+          "junctions": 386697,
+          "fallback_stencils": 211093,
+          "group_weighted_mae": {
+            "v1": 0.5969737690235914,
+            "v2": 0.5704527637171605,
+            "cdl": 0.49805958022290453
+          }
+        },
+        "post_default": {
+          "structures": 769,
+          "groups": 322,
+          "junctions": 217358,
+          "fallback_stencils": 117351,
+          "group_weighted_mae": {
+            "v1": 0.4752999978213775,
+            "v2": 0.4558906563840129,
+            "cdl": 0.3253875417078856
+          }
+        },
+        "refmac": {
+          "structures": 393,
+          "groups": 140,
+          "junctions": 144088,
+          "fallback_stencils": 79857,
+          "group_weighted_mae": {
+            "v1": 0.9223643360460335,
+            "v2": 0.8778976313975433,
+            "cdl": 0.9397760159843451
+          }
+        },
+        "expanded": {
+          "structures": 427,
+          "groups": 148,
+          "junctions": 162515,
+          "fallback_stencils": 90214,
+          "group_weighted_mae": {
+            "v1": 0.8919230224733231,
+            "v2": 0.8494734706829948,
+            "cdl": 0.9129347212752937
+          }
+        }
+      }
+    },
+    {
+      "term": "angle_O_C_N_next",
+      "subset": "full",
+      "v2_minus_matched_unsplit": {
+        "estimate": -0.029844949791487857,
+        "ci95": [
+          -0.03342807475306477,
+          -0.02650705013536829
+        ],
+        "valid_draws": 10000,
+        "groups_left": 479,
+        "groups_right": null,
+        "groups_shared": null
+      },
+      "coverage": {
+        "all": {
+          "structures": 1295,
+          "groups": 479,
+          "junctions": 618872,
+          "fallback_stencils": 339860,
+          "group_weighted_mae": {
+            "v1": 0.5936847963117606,
+            "v2": 0.5638398465202727,
+            "cdl": 0.49326358762800826
+          }
+        },
+        "post_default": {
+          "structures": 821,
+          "groups": 342,
+          "junctions": 371191,
+          "fallback_stencils": 202253,
+          "group_weighted_mae": {
+            "v1": 0.47061328926524376,
+            "v2": 0.4474907300244127,
+            "cdl": 0.3145049750688415
+          }
+        },
+        "refmac": {
+          "structures": 412,
+          "groups": 146,
+          "junctions": 213949,
+          "fallback_stencils": 119134,
+          "group_weighted_mae": {
+            "v1": 0.929121087490956,
+            "v2": 0.8815935819667903,
+            "cdl": 0.9500839929445242
+          }
+        },
+        "expanded": {
+          "structures": 451,
+          "groups": 156,
+          "junctions": 237357,
+          "fallback_stencils": 132231,
+          "group_weighted_mae": {
+            "v1": 0.8924433248875207,
+            "v2": 0.8472268893206416,
+            "cdl": 0.9203324736143429
+          }
+        }
+      }
+    },
+    {
+      "term": "angle_O_C_N_next",
+      "subset": "B30_before_pro",
+      "v2_minus_matched_unsplit": {
+        "estimate": -0.6372404818874625,
+        "ci95": [
+          -0.6608018942898282,
+          -0.6127649994103042
+        ],
+        "valid_draws": 10000,
+        "groups_left": 383,
+        "groups_right": null,
+        "groups_shared": null
+      },
+      "coverage": {
+        "all": {
+          "structures": 1087,
+          "groups": 383,
+          "junctions": 16977,
+          "fallback_stencils": 15762,
+          "group_weighted_mae": {
+            "v1": 1.7202553657265556,
+            "v2": 1.083014883839094,
+            "cdl": 0.5415182788127557
+          }
+        },
+        "post_default": {
+          "structures": 664,
+          "groups": 263,
+          "junctions": 9465,
+          "fallback_stencils": 8741,
+          "group_weighted_mae": {
+            "v1": 1.5438530290517212,
+            "v2": 0.8902788624714775,
+            "cdl": 0.3380517856218641
+          }
+        },
+        "refmac": {
+          "structures": 368,
+          "groups": 128,
+          "junctions": 6490,
+          "fallback_stencils": 6073,
+          "group_weighted_mae": {
+            "v1": 2.1776049453778175,
+            "v2": 1.557505863685119,
+            "cdl": 0.9985613101478854
+          }
+        },
+        "expanded": {
+          "structures": 401,
+          "groups": 135,
+          "junctions": 7180,
+          "fallback_stencils": 6711,
+          "group_weighted_mae": {
+            "v1": 2.1289563513918566,
+            "v2": 1.5115233979426987,
+            "cdl": 0.9747133517293346
+          }
+        }
+      }
+    },
+    {
+      "term": "angle_O_C_N_next",
+      "subset": "full_before_pro",
+      "v2_minus_matched_unsplit": {
+        "estimate": -0.6442450376402392,
+        "ci95": [
+          -0.6625499880591444,
+          -0.6253738178597962
+        ],
+        "valid_draws": 10000,
+        "groups_left": 442,
+        "groups_right": null,
+        "groups_shared": null
+      },
+      "coverage": {
+        "all": {
+          "structures": 1247,
+          "groups": 442,
+          "junctions": 27840,
+          "fallback_stencils": 25808,
+          "group_weighted_mae": {
+            "v1": 1.690164182428305,
+            "v2": 1.0459191447880645,
+            "cdl": 0.5056616236353227
+          }
+        },
+        "post_default": {
+          "structures": 784,
+          "groups": 309,
+          "junctions": 16418,
+          "fallback_stencils": 15163,
+          "group_weighted_mae": {
+            "v1": 1.5133382757804565,
+            "v2": 0.8448917405826418,
+            "cdl": 0.3037482823576475
+          }
+        },
+        "refmac": {
+          "structures": 403,
+          "groups": 142,
+          "junctions": 9983,
+          "fallback_stencils": 9317,
+          "group_weighted_mae": {
+            "v1": 2.169672573275466,
+            "v2": 1.5594137434057382,
+            "cdl": 0.9819948726372582
+          }
+        },
+        "expanded": {
+          "structures": 440,
+          "groups": 150,
+          "junctions": 10921,
+          "fallback_stencils": 10181,
+          "group_weighted_mae": {
+            "v1": 2.1196757964780835,
+            "v2": 1.5111021281730501,
+            "cdl": 0.9577314393882754
+          }
+        }
+      }
+    },
+    {
+      "term": "bond_C_N_next",
+      "subset": "B30_primary",
+      "v2_minus_matched_unsplit": {
+        "estimate": 3.813904244282259e-05,
+        "ci95": [
+          -1.1184826320834902e-05,
+          8.154076074781244e-05
+        ],
+        "valid_draws": 10000,
+        "groups_left": 444,
+        "groups_right": null,
+        "groups_shared": null
+      },
+      "coverage": {
+        "all": {
+          "structures": 1211,
+          "groups": 444,
+          "junctions": 381430,
+          "fallback_stencils": 208486,
+          "group_weighted_mae": {
+            "v1": 0.005929697164770669,
+            "v2": 0.005967836207213494,
+            "cdl": 0.005214264925247929
+          }
+        },
+        "post_default": {
+          "structures": 762,
+          "groups": 315,
+          "junctions": 213890,
+          "fallback_stencils": 115742,
+          "group_weighted_mae": {
+            "v1": 0.004743198750104069,
+            "v2": 0.00488372432107285,
+            "cdl": 0.003983956127287242
+          }
+        },
+        "refmac": {
+          "structures": 393,
+          "groups": 140,
+          "junctions": 142502,
+          "fallback_stencils": 78955,
+          "group_weighted_mae": {
+            "v1": 0.00848221678766804,
+            "v2": 0.008280477512078313,
+            "cdl": 0.007862040085907655
+          }
+        },
+        "expanded": {
+          "structures": 427,
+          "groups": 148,
+          "junctions": 160837,
+          "fallback_stencils": 89271,
+          "group_weighted_mae": {
+            "v1": 0.008689758661202135,
+            "v2": 0.008498474859354961,
+            "cdl": 0.008042204602430335
+          }
+        }
+      }
+    },
+    {
+      "term": "bond_C_N_next",
+      "subset": "full",
+      "v2_minus_matched_unsplit": {
+        "estimate": 5.2329678048140455e-05,
+        "ci95": [
+          5.9044800714551745e-06,
+          9.293922290830591e-05
+        ],
+        "valid_draws": 10000,
+        "groups_left": 472,
+        "groups_right": null,
+        "groups_shared": null
+      },
+      "coverage": {
+        "all": {
+          "structures": 1288,
+          "groups": 472,
+          "junctions": 610516,
+          "fallback_stencils": 335476,
+          "group_weighted_mae": {
+            "v1": 0.005869249675639591,
+            "v2": 0.005921579353687734,
+            "cdl": 0.005079819162695369
+          }
+        },
+        "post_default": {
+          "structures": 814,
+          "groups": 335,
+          "junctions": 365850,
+          "fallback_stencils": 199601,
+          "group_weighted_mae": {
+            "v1": 0.0045861889500984675,
+            "v2": 0.004747995704438795,
+            "cdl": 0.0037628256271228138
+          }
+        },
+        "refmac": {
+          "structures": 412,
+          "groups": 146,
+          "junctions": 211283,
+          "fallback_stencils": 117570,
+          "group_weighted_mae": {
+            "v1": 0.00850493096519853,
+            "v2": 0.0083013637339178,
+            "cdl": 0.00782539323007437
+          }
+        },
+        "expanded": {
+          "structures": 451,
+          "groups": 156,
+          "junctions": 234515,
+          "fallback_stencils": 130586,
+          "group_weighted_mae": {
+            "v1": 0.008785179311941975,
+            "v2": 0.008592069379478812,
+            "cdl": 0.008053486711780574
+          }
+        }
+      }
+    },
+    {
+      "term": "bond_C_N_next",
+      "subset": "B30_before_pro",
+      "v2_minus_matched_unsplit": {
+        "estimate": -0.0013658379723373373,
+        "ci95": [
+          -0.0018358722314775657,
+          -0.0009046981411690516
+        ],
+        "valid_draws": 10000,
+        "groups_left": 380,
+        "groups_right": null,
+        "groups_shared": null
+      },
+      "coverage": {
+        "all": {
+          "structures": 1084,
+          "groups": 380,
+          "junctions": 16642,
+          "fallback_stencils": 15447,
+          "group_weighted_mae": {
+            "v1": 0.009836121868931427,
+            "v2": 0.008470283896594096,
+            "cdl": 0.00830585457324005
+          }
+        },
+        "post_default": {
+          "structures": 662,
+          "groups": 261,
+          "junctions": 9212,
+          "fallback_stencils": 8499,
+          "group_weighted_mae": {
+            "v1": 0.005737271867952276,
+            "v2": 0.0068821600691909976,
+            "cdl": 0.004341005810286506
+          }
+        },
+        "refmac": {
+          "structures": 367,
+          "groups": 127,
+          "junctions": 6417,
+          "fallback_stencils": 6006,
+          "group_weighted_mae": {
+            "v1": 0.01856514056957606,
+            "v2": 0.011832549775566617,
+            "cdl": 0.016778114634295103
+          }
+        },
+        "expanded": {
+          "structures": 400,
+          "groups": 134,
+          "junctions": 7105,
+          "fallback_stencils": 6643,
+          "group_weighted_mae": {
+            "v1": 0.01835482150838223,
+            "v2": 0.011700003403733814,
+            "cdl": 0.016573830676443777
+          }
+        }
+      }
+    },
+    {
+      "term": "bond_C_N_next",
+      "subset": "full_before_pro",
+      "v2_minus_matched_unsplit": {
+        "estimate": -0.0011432347796663923,
+        "ci95": [
+          -0.00157053217737979,
+          -0.0007262749290137153
+        ],
+        "valid_draws": 10000,
+        "groups_left": 440,
+        "groups_right": null,
+        "groups_shared": null
+      },
+      "coverage": {
+        "all": {
+          "structures": 1245,
+          "groups": 440,
+          "junctions": 27342,
+          "fallback_stencils": 25352,
+          "group_weighted_mae": {
+            "v1": 0.009704521694352581,
+            "v2": 0.008561286914686187,
+            "cdl": 0.008241820422808646
+          }
+        },
+        "post_default": {
+          "structures": 782,
+          "groups": 307,
+          "junctions": 16061,
+          "fallback_stencils": 14825,
+          "group_weighted_mae": {
+            "v1": 0.005569510862873796,
+            "v2": 0.006968518062383883,
+            "cdl": 0.004191706157041518
+          }
+        },
+        "refmac": {
+          "structures": 403,
+          "groups": 142,
+          "junctions": 9864,
+          "fallback_stencils": 9216,
+          "group_weighted_mae": {
+            "v1": 0.018908665326847016,
+            "v2": 0.012097952978669627,
+            "cdl": 0.017222269624290822
+          }
+        },
+        "expanded": {
+          "structures": 440,
+          "groups": 150,
+          "junctions": 10799,
+          "fallback_stencils": 10078,
+          "group_weighted_mae": {
+            "v1": 0.018696443617542684,
+            "v2": 0.011951585572757759,
+            "cdl": 0.017016404758792257
+          }
+        }
+      }
+    }
+  ],
+  "limits": [
+    "Raw heldout junction predictions not independently reconstructed from this compact archive",
+    "Column v1 denotes matched clean unsplit, not released v1 tested in MD"
+  ]
+}

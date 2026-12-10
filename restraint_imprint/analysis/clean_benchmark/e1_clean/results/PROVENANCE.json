@@ -1,0 +1,12 @@
+{
+  "status": "CORRECTED_E1_SENSITIVITY_COMPLETED",
+  "feature_sha256": "e905f8b8202903978fc8d284e50511ab7aa6a9f22b29e86caffd5bce426bd52b",
+  "original_metadata_sha256": "bd85198d2a549d589beb51a4707b48cd3e465423bfc95f952279510cc14744d9",
+  "source_code_sha256": "69c3fc0e3822c7f9e1c9fcfee16fe9f64a67f368832b758eabb5ad01169f10a3",
+  "original_seed": 20261106,
+  "train_sample": 300000,
+  "retained_original_split_entries": 7924,
+  "corrected_context_entries_not_in_frozen_original_metadata": 348,
+  "split_policy": "Retain original per-entry train/val/test, program and resolution labels. New IDs excluded; entries losing valid full context attrit. Row samples naturally change with corrected data.",
+  "scope": "Exploratory corrected-feature sensitivity; not independent physical validation or sequence-group-heldout prediction"
+}

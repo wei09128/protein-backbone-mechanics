@@ -1,0 +1,192 @@
+{
+  "design": "Fixes the v1 design flaw: the PHENIX control went through its own CDL switch\n(late 2016) inside the \"pre\" window, which raises before-Pro Ca-C-N and cancelled\nREFMAC's shift. Same outcome as v1 (before-Pro minus non-Pro residual vs a reference\nsurface built from pre-commit deposits). Settings fixed before running:",
+  "documented_change": {
+    "angle_CaCN": 1.515,
+    "angle_O_C_N_next": -1.984,
+    "bond_C_N_next": 0.011
+  },
+  "test1_within_refmac_versions": {
+    "angle_CaCN": {
+      "new_minus_old": {
+        "estimate": 0.47158723361912136,
+        "ci95": [
+          0.4051341251516318,
+          0.531721337967404
+        ],
+        "boot_p_two_sided": 0.0,
+        "apparent_transmission": 0.311278702058826,
+        "n_old": 897,
+        "n_new": 341
+      },
+      "late_minus_old": {
+        "estimate": 1.1966172051239579,
+        "ci95": [
+          1.1150687240080475,
+          1.27104317082175
+        ],
+        "boot_p_two_sided": 0.0,
+        "apparent_transmission": 0.7898463400158138,
+        "n_old": 897,
+        "n_late": 132
+      }
+    },
+    "angle_O_C_N_next": {
+      "new_minus_old": {
+        "estimate": -1.908332959264824,
+        "ci95": [
+          -1.9821173771229734,
+          -1.8339342347424221
+        ],
+        "boot_p_two_sided": 0.0,
+        "apparent_transmission": 0.9618613705971895,
+        "n_old": 897,
+        "n_new": 341
+      },
+      "late_minus_old": {
+        "estimate": -1.6613388052438196,
+        "ci95": [
+          -1.744443381105495,
+          -1.5733811553952266
+        ],
+        "boot_p_two_sided": 0.0,
+        "apparent_transmission": 0.8373683494172478,
+        "n_old": 897,
+        "n_late": 132
+      }
+    },
+    "bond_C_N_next": {
+      "new_minus_old": {
+        "estimate": 0.004853947734857292,
+        "ci95": [
+          0.0041930581479189735,
+          0.005532288724805091
+        ],
+        "boot_p_two_sided": 0.0,
+        "apparent_transmission": 0.4412679758961175,
+        "n_old": 897,
+        "n_new": 341
+      },
+      "late_minus_old": {
+        "estimate": 0.00031879758050287364,
+        "ci95": [
+          -0.00044093312260400417,
+          0.0010475131191334053
+        ],
+        "boot_p_two_sided": 0.412,
+        "apparent_transmission": 0.028981598227533968,
+        "n_old": 897,
+        "n_late": 132
+      }
+    }
+  },
+  "test2_did_cdl_era_phenix_control": {
+    "angle_CaCN": {
+      "estimate": 0.2969651861701216,
+      "ci95": [
+        0.17870823573043368,
+        0.4044042042320419
+      ],
+      "boot_p_two_sided": 0.0,
+      "apparent_transmission": 0.19601662453473373,
+      "n": {
+        "PHENIX_pre": 171,
+        "PHENIX_post": 572,
+        "REFMAC_pre": 147,
+        "REFMAC_post": 305
+      },
+      "REFMAC_post_minus_pre": {
+        "estimate": 0.3339283983467396,
+        "ci95": [
+          0.2339896226185709,
+          0.42220212482617575
+        ],
+        "boot_p_two_sided": 0.0
+      },
+      "PHENIX_post_minus_pre": {
+        "estimate": 0.03696321217661802,
+        "ci95": [
+          -0.026460524879629164,
+          0.10371469012263909
+        ],
+        "boot_p_two_sided": 0.252
+      }
+    },
+    "angle_O_C_N_next": {
+      "estimate": -1.4797090372822213,
+      "ci95": [
+        -1.606496852823068,
+        -1.345785495637752
+      ],
+      "boot_p_two_sided": 0.0,
+      "apparent_transmission": 0.7458210873398292,
+      "n": {
+        "PHENIX_pre": 171,
+        "PHENIX_post": 572,
+        "REFMAC_pre": 147,
+        "REFMAC_post": 305
+      },
+      "REFMAC_post_minus_pre": {
+        "estimate": -1.5087205788732787,
+        "ci95": [
+          -1.636020938961748,
+          -1.3768856033914665
+        ],
+        "boot_p_two_sided": 0.0
+      },
+      "PHENIX_post_minus_pre": {
+        "estimate": -0.029011541591057344,
+        "ci95": [
+          -0.07535134106048043,
+          0.018515261706633562
+        ],
+        "boot_p_two_sided": 0.18
+      }
+    },
+    "bond_C_N_next": {
+      "estimate": 0.004443528239648886,
+      "ci95": [
+        0.003158190108104927,
+        0.0057118533489161055
+      ],
+      "boot_p_two_sided": 0.0,
+      "apparent_transmission": 0.40395711269535334,
+      "n": {
+        "PHENIX_pre": 171,
+        "PHENIX_post": 572,
+        "REFMAC_pre": 147,
+        "REFMAC_post": 305
+      },
+      "REFMAC_post_minus_pre": {
+        "estimate": 0.004064280495917408,
+        "ci95": [
+          0.0029499632405039426,
+          0.005130842120779121
+        ],
+        "boot_p_two_sided": 0.0
+      },
+      "PHENIX_post_minus_pre": {
+        "estimate": -0.00037924774373147667,
+        "ci95": [
+          -0.0010199887214683238,
+          0.0002055094497249595
+        ],
+        "boot_p_two_sided": 0.244
+      }
+    }
+  },
+  "settings": {
+    "min_cell": 5,
+    "min_prepro": 3,
+    "min_nonpro": 20,
+    "mad_cut": 8.0,
+    "n_boot": 1000,
+    "seed": 20261112
+  },
+  "hashes": {
+    "script": "7b237c63d449bdeb6ed6ecd32a263e5f9d3310a63e1f2112d0b645a8d7e14585",
+    "ptrans_module": "50c8064e6dbc2da3495b9d5d12c1fd0674ed8a78c2c5b4ac5f0b6b9d0942b521",
+    "features": "e905f8b8202903978fc8d284e50511ab7aa6a9f22b29e86caffd5bce426bd52b",
+    "headers": "25f466e255d6742ff9cfd83eecd92d5769f7bce0ce7e254c02025cb8f71f40d4"
+  },
+  "finished": "2026-11-09T14:42:52"
+}

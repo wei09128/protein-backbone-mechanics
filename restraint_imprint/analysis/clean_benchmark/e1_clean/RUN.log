@@ -1,0 +1,74 @@
+rows with full i-2..i+2 context: 1,356,014 in 8,272 entries (11s)
+entries by refinement group: {'REFMAC': 3567, 'PHENIX_post_default': 1865, 'other': 1558, 'PHENIX_pre_default': 934}
+entries by resolution tier: {'1.5-2.0': 4445, '1.0-1.5': 3158, '<=1.0': 321}
+tau_deg         conformation  42.23%  neighbors + 1.54%  i±2 + 0.06%   (28s)
+angle_N_CA_CB   conformation   5.65%  neighbors + 0.70%  i±2 + 0.12%   (43s)
+angle_C_CA_CB   conformation  13.41%  neighbors + 0.65%  i±2 + 0.04%   (58s)
+angle_CaCN      conformation  25.98%  neighbors + 9.44%  i±2 + 0.07%   (73s)
+angle_CNCa      conformation  22.91%  neighbors + 1.19%  i±2 + 0.18%   (89s)
+angle_CA_C_O    conformation  21.06%  neighbors + 2.02%  i±2 + 0.03%   (104s)
+bond_N_CA       conformation   2.86%  neighbors + 0.54%  i±2 +-0.01%   (120s)
+bond_CA_C       conformation   6.60%  neighbors + 0.50%  i±2 + 0.01%   (136s)
+bond_C_O        conformation   0.37%  neighbors + 0.13%  i±2 +-0.02%   (151s)
+bond_C_N_next   conformation   1.80%  neighbors + 5.71%  i±2 + 0.04%   (167s)
+bond_CA_CB      conformation   2.91%  neighbors + 0.06%  i±2 + 0.03%   (182s)
+
+Conformation gain (% of M0 MSE) by held-out stratum:
+stratum        program=PHENIX_post_default  program=PHENIX_pre_default  program=REFMAC  program=other  res_tier=1.0-1.5  res_tier=1.5-2.0  res_tier=<=1.0
+term                                                                                                                                                     
+angle_CA_C_O                         55.19                        7.67           14.78          11.97             25.06             14.86           35.05
+angle_CNCa                           42.25                       18.42           18.98          13.50             27.87             18.16           30.19
+angle_C_CA_CB                        23.82                        9.85           12.30           9.79             16.23             10.76           16.36
+angle_CaCN                           48.86                       10.16           22.05          15.16             29.12             21.31           36.98
+angle_N_CA_CB                        16.33                        3.22            3.03           4.30              7.23              3.82           10.41
+bond_CA_C                             0.18                       14.16            6.56           6.42              6.39              7.23            0.88
+bond_CA_CB                           11.41                        4.34            1.95           2.34              3.31              2.54            3.54
+bond_C_N_next                         4.45                        0.12            1.37           1.69              1.86              1.85            0.89
+bond_C_O                              0.51                        0.26            0.42           0.04              0.53              0.25            0.18
+bond_N_CA                             9.44                        3.52            2.32           2.23              2.63              3.01            3.21
+tau_deg                              67.72                       39.40           41.57          31.67             48.08             37.62           59.22
+
+Group-trained conformation surfaces vs REFMAC-trained (slope / correlation):
+              program=REFMAC program=PHENIX_pre_default program=PHENIX_post_default res_tier=<=1.0 res_tier=1.0-1.5 res_tier=1.5-2.0
+tau_deg          1.00 / 1.00                0.87 / 0.99                 1.02 / 0.99    1.07 / 0.99      1.01 / 1.00      0.99 / 1.00
+angle_N_CA_CB    1.00 / 1.00                0.80 / 0.94                 1.29 / 0.60    1.36 / 0.68      1.15 / 0.86      0.84 / 0.88
+angle_C_CA_CB    1.00 / 1.00                0.76 / 0.97                 1.11 / 0.98    1.25 / 0.97      1.08 / 1.00      0.86 / 0.98
+angle_CaCN       1.00 / 1.00                0.68 / 0.98                 1.53 / 0.98    1.51 / 0.99      1.17 / 1.00      0.92 / 1.00
+angle_CNCa       1.00 / 1.00                0.91 / 0.98                 1.49 / 0.97    1.49 / 0.95      1.23 / 0.99      0.97 / 0.99
+angle_CA_C_O     1.00 / 1.00                0.66 / 0.96                 1.67 / 0.98    1.71 / 0.98      1.24 / 1.00      0.90 / 0.99
+bond_N_CA        1.00 / 1.00                0.71 / 0.94                 0.79 / 0.77    0.81 / 0.73      0.80 / 0.95      0.87 / 0.98
+bond_CA_C        1.00 / 1.00                0.91 / 0.99                 0.35 / 0.67    0.44 / 0.73      0.74 / 0.98      0.81 / 0.99
+bond_C_O         1.00 / 1.00                0.73 / 0.87               -0.11 / -0.09    0.06 / 0.05      0.55 / 0.73      0.62 / 0.90
+bond_C_N_next    1.00 / 1.00                0.59 / 0.84                 0.67 / 0.44    0.55 / 0.34      0.87 / 0.87      0.81 / 0.91
+bond_CA_CB       1.00 / 1.00                0.88 / 0.95                 1.04 / 0.84    0.97 / 0.79      1.04 / 0.97      0.90 / 0.97
+
+Neighbor gain (% of M0 MSE) by stratum:
+stratum        program=PHENIX_post_default  program=PHENIX_pre_default  program=REFMAC  program=other  res_tier=1.0-1.5  res_tier=1.5-2.0  res_tier=<=1.0
+term                                                                                                                                                     
+angle_CA_C_O                          3.77                        3.17            1.51           1.65              2.06              2.00            1.95
+angle_CNCa                            0.66                        2.28            1.20           1.36              1.00              1.38            0.85
+angle_C_CA_CB                         0.34                        1.11            0.65           0.74              0.67              0.66            0.45
+angle_CaCN                           13.39                        8.97            8.37           7.93              9.69              9.18            9.50
+angle_N_CA_CB                         0.62                        1.10            0.59           0.93              0.69              0.76            0.07
+bond_CA_C                             0.06                        1.20            0.47           0.53              0.54              0.51            0.04
+bond_CA_CB                           -0.16                        0.09            0.09           0.07              0.08              0.04            0.15
+bond_C_N_next                         2.84                       14.34            6.27           4.45              5.03              6.91            2.13
+bond_C_O                             -0.44                        0.18            0.20           0.02              0.14              0.14           -0.01
+bond_N_CA                            -1.19                        1.87            0.55           0.92              0.49              0.62            0.06
+tau_deg                               0.25                        1.94            1.07           2.78              1.08              1.90            0.09
+
+Cross-group transfer (conformation gain %):
+               train_REFMAC->test_REFMAC  train_REFMAC->test_PHENIX_post_default  train_PHENIX_post_default->test_REFMAC  train_PHENIX_post_default->test_PHENIX_post_default
+tau_deg                            41.68                                   66.95                                   40.03                                                69.33
+angle_N_CA_CB                       3.75                                    8.03                                   -5.58                                                25.29
+angle_C_CA_CB                      12.61                                   23.70                                   11.88                                                25.07
+angle_CaCN                         22.06                                   46.42                                   16.89                                                57.25
+angle_CNCa                         19.10                                   38.98                                   14.42                                                47.37
+angle_CA_C_O                       15.10                                   49.89                                    7.55                                                65.58
+bond_N_CA                           2.49                                    5.16                                    1.41                                                14.66
+bond_CA_C                           7.06                                   -9.62                                    3.00                                                11.54
+bond_C_O                            0.64                                   -3.65                                   -1.12                                                 4.66
+bond_C_N_next                       1.57                                    1.82                                   -0.42                                                 7.40
+bond_CA_CB                          2.06                                    9.43                                    1.10                                                14.01
+
+Wrote /mnt/c/Wei/PBM/pbm_e1_clean.BOaajX/results/signal_vs_noise_summary.json and signal_vs_noise_strata.tsv  (182s)

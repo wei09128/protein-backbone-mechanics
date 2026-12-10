@@ -1,0 +1,100 @@
+Dihedral 25-27-29-30
+Dihedral 25-27-29-31
+Dihedral 25-27-29-32
+Dihedral 28-27-29-30
+Dihedral 28-27-29-31
+Dihedral 28-27-29-32
+Translation-X 1-32
+Translation-Y 1-32
+Translation-Z 1-32
+Rotation-A 1-32
+Rotation-B 1-32
+Rotation-C 1-32
+<class 'geometric.internal.Dihedral'> : 66
+<class 'geometric.internal.Distance'> : 31
+<class 'geometric.internal.Angle'> : 48
+<class 'geometric.internal.OutOfPlane'> : 6
+<class 'geometric.internal.TranslationX'> : 1
+<class 'geometric.internal.TranslationY'> : 1
+<class 'geometric.internal.TranslationZ'> : 1
+<class 'geometric.internal.RotationA'> : 1
+<class 'geometric.internal.RotationB'> : 1
+<class 'geometric.internal.RotationC'> : 1
+#===================================================================================#
+#| [91mNote: Detected the use of DFT for a system containing only one fragment.[0m        |#
+#|                                                                                 |#
+#| DFT calculations that use small to medium-sized grids can sometimes result in   |#
+#| energies and/or gradients that are not translationally/rotationally invariant,  |#
+#| which varies depending on the QC program used.                                  |#
+#|                                                                                 |#
+#| Spurious translation/rotation contributions to the energy and/or gradient       |#
+#| may cause convergence failure that is observable as 'movement' or 'tumbling'    |#
+#| of the molecule in the optimization output. If observed, rerun the calculation  |#
+#| using --coordsys dlc and --subfrctor 2. It will project out overall translation |#
+#| and rotation from the optimization space.                                       |#
+#===================================================================================#
+Dropping DLC 92 (almost redundant); after projection norm is 4.439e-07 of original - ov(ui, ui) = 8.826e-15
+Dropping DLC 92 (almost redundant); after projection norm is 0.000e+00 of original - ov(ui, ui) = -2.659e-14
+Constraint                         Current      Target       Diff.
+Dihedral 2-5-7-9                 180.00000   180.00000     0.00000
+Dihedral 5-7-9-15                -60.00000   -60.00000     0.00000
+Dihedral 7-9-15-17               -40.00000   -40.00000    -0.00000
+Dihedral 9-15-17-19              180.00000   180.00000    -0.00000
+Dihedral 15-17-19-25             -90.00000   -90.00000     0.00000
+Dihedral 17-19-25-27             -40.00000   -40.00000    -0.00000
+Dihedral 19-25-27-29             180.00000   180.00000    -0.00000
+> ===== Optimization Info: ====
+> Job type: Energy minimization
+> Maximum number of optimization cycles: 300
+> Initial / maximum trust radius (Angstrom): 0.010 / 0.030
+> Convergence Criteria:
+> Will converge when all 5 criteria are reached:
+>  |Delta-E| < 1.00e-06
+>  RMS-Ortho-Grad < 3.00e-04
+>  Max-Ortho-Grad < 4.50e-04
+>  RMS-Disp  < 1.20e-03
+>  Max-Disp  < 1.80e-03
+> 
+> Constraints are requested. The following criterion is added:
+>  Max Constraint Violation (in Angstroms/degrees) < 1.00e-02 
+> === End Optimization Info ===
+Step    0 : Gradient = 1.952e-02/5.923e-02 (rms/max) Energy = -742.4076614232
+Hessian Eigenvalues: 1.61295e-03 1.80751e-03 2.28607e-03 ... 2.51362e+00 4.99298e+00 6.48470e+00
+Step    1 : Displace = [0m1.015e-02[0m/[0m2.174e-02[0m (rms/max) Trust = 1.000e-02 (=) Grad_T = [0m1.786e-02[0m/[0m5.402e-02[0m (rms/max) E (change) = -742.4088468354 ([0m-1.185e-03[0m) Quality = [0m0.896[0m
+Hessian Eigenvalues: 1.57910e-03 1.80750e-03 2.28532e-03 ... 3.53289e+00 4.62441e+00 6.32774e+00
+Unknown Error:
+Traceback (most recent call last):
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/geometric/optimize.py", line 1399, in main
+    run_optimizer(**args)
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/geometric/optimize.py", line 1367, in run_optimizer
+    progress = Optimize(coords, M, IC, engine, dirname, params)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/geometric/optimize.py", line 1155, in Optimize
+    return optimizer.optimizeGeometry()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/geometric/optimize.py", line 1073, in optimizeGeometry
+    self.calcEnergyForce()
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/geometric/optimize.py", line 312, in calcEnergyForce
+    spcalc = self.engine.calc(self.X, self.dirname, read_data=(self.Iteration==0))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/geometric/engine.py", line 257, in calc
+    result = self.calc_new(coords, dirname)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/site-packages/geometric/engine.py", line 1424, in calc_new
+    subprocess.check_call('psi4%s input.dat run.out' % self.nt(), cwd=dirname, shell=True)
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/subprocess.py", line 408, in check_call
+    retcode = call(*popenargs, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/subprocess.py", line 391, in call
+    return p.wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/subprocess.py", line 2053, in _wait
+    (pid, sts) = self._try_wait(0)
+                 ^^^^^^^^^^^^^^^^^
+  File "/home/wei/miniconda3/envs/mechlib_qm_clean/lib/python3.12/subprocess.py", line 2011, in _try_wait
+    (pid, sts) = os.waitpid(self.pid, wait_flags)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

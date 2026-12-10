@@ -1,0 +1,1839 @@
+{
+ "tau_deg": {
+  "overall_mse": {
+   "M0": 5.149760133255974,
+   "M1": 2.9748827244537805,
+   "M2": 2.8957285763597884,
+   "M3": 2.892827949356062
+  },
+  "gain_conformation_pct": 42.232596325357605,
+  "gain_neighbors_pct": 1.5370453389242875,
+  "gain_second_neighbors_pct": 0.056325477860513014,
+  "strata": {
+   "res_tier=1.0-1.5": {
+    "entries": 648,
+    "mse": {
+     "M0": 4.697243711082258,
+     "M1": 2.438581342727932,
+     "M2": 2.3878459906673224,
+     "M3": 2.3846005697627115
+    },
+    "gain_conformation_pct": 48.084845225838286,
+    "gain_neighbors_pct": 1.080108999686541,
+    "gain_second_neighbors_pct": 0.06909202724469944,
+    "amplitude_sd_M1_minus_M0": 1.4624225084645122,
+    "residual_sd_M1": 1.602532422311598
+   },
+   "res_tier=1.5-2.0": {
+    "entries": 873,
+    "mse": {
+     "M0": 5.546427829628919,
+     "M1": 3.4598801587292725,
+     "M2": 3.354287606429484,
+     "M3": 3.351551377122082
+    },
+    "gain_conformation_pct": 37.619666837695895,
+    "gain_neighbors_pct": 1.903793856934633,
+    "gain_second_neighbors_pct": 0.049333181489987825,
+    "amplitude_sd_M1_minus_M0": 1.4380614332601551,
+    "residual_sd_M1": 1.9277890212648534
+   },
+   "res_tier=<=1.0": {
+    "entries": 62,
+    "mse": {
+     "M0": 4.293949530594451,
+     "M1": 1.7510203895480625,
+     "M2": 1.7471137743900103,
+     "M3": 1.7455019741424234
+    },
+    "gain_conformation_pct": 59.22121634006134,
+    "gain_neighbors_pct": 0.09097953132000161,
+    "gain_second_neighbors_pct": 0.03753654382993542,
+    "amplitude_sd_M1_minus_M0": 1.4983232557381514,
+    "residual_sd_M1": 1.3312854749795076
+   },
+   "program=PHENIX_post_default": {
+    "entries": 367,
+    "mse": {
+     "M0": 3.269976008873992,
+     "M1": 1.055497168775563,
+     "M2": 1.0472556206048333,
+     "M3": 1.0478886018443552
+    },
+    "gain_conformation_pct": 67.7215623016445,
+    "gain_neighbors_pct": 0.2520369613833221,
+    "gain_second_neighbors_pct": -0.019357366470091907,
+    "amplitude_sd_M1_minus_M0": 1.444660643798672,
+    "residual_sd_M1": 1.0485524363028313
+   },
+   "program=PHENIX_pre_default": {
+    "entries": 158,
+    "mse": {
+     "M0": 4.048847028413233,
+     "M1": 2.4536425846146974,
+     "M2": 2.375237774107124,
+     "M3": 2.3699444716560842
+    },
+    "gain_conformation_pct": 39.39898031721158,
+    "gain_neighbors_pct": 1.9364725305095245,
+    "gain_second_neighbors_pct": 0.1307360444564446,
+    "amplitude_sd_M1_minus_M0": 1.4447973142600814,
+    "residual_sd_M1": 1.6022779045442919
+   },
+   "program=REFMAC": {
+    "entries": 723,
+    "mse": {
+     "M0": 5.294778828274222,
+     "M1": 3.093801672033139,
+     "M2": 3.037412090689769,
+     "M3": 3.0357252895074875
+    },
+    "gain_conformation_pct": 41.56882143004392,
+    "gain_neighbors_pct": 1.065003528424052,
+    "gain_second_neighbors_pct": 0.03185782139328861,
+    "amplitude_sd_M1_minus_M0": 1.4518514264157134,
+    "residual_sd_M1": 1.7686201472423122
+   },
+   "program=other": {
+    "entries": 335,
+    "mse": {
+     "M0": 7.415361708525068,
+     "M1": 5.066799267524244,
+     "M2": 4.860474667874455,
+     "M3": 4.85221168990505
+    },
+    "gain_conformation_pct": 31.67158303688409,
+    "gain_neighbors_pct": 2.7823942750167925,
+    "gain_second_neighbors_pct": 0.11143054505224874,
+    "amplitude_sd_M1_minus_M0": 1.4587434943710655,
+    "residual_sd_M1": 2.348090859573255
+   }
+  },
+  "cross_group": {
+   "train_REFMAC->test_REFMAC": {
+    "gain_conformation_pct": 41.68284362832301,
+    "amplitude_sd": 1.449629966739955
+   },
+   "train_REFMAC->test_PHENIX_post_default": {
+    "gain_conformation_pct": 66.95491181477115,
+    "amplitude_sd": 1.4444790193292556
+   },
+   "train_PHENIX_post_default->test_REFMAC": {
+    "gain_conformation_pct": 40.0253320766739,
+    "amplitude_sd": 1.4977931175796633
+   },
+   "train_PHENIX_post_default->test_PHENIX_post_default": {
+    "gain_conformation_pct": 69.32972238575816,
+    "amplitude_sd": 1.4918554980292953
+   }
+  },
+  "group_surfaces": {
+   "program=REFMAC": {
+    "train_entries": 2160,
+    "amplitude_sd": 1.4496275149903093,
+    "corr_with_REFMAC": 1.0,
+    "slope_vs_REFMAC": 1.0000000000000002
+   },
+   "program=PHENIX_pre_default": {
+    "train_entries": 559,
+    "amplitude_sd": 1.2747571335994348,
+    "corr_with_REFMAC": 0.993496140820171,
+    "slope_vs_REFMAC": 0.8736494579591982
+   },
+   "program=PHENIX_post_default": {
+    "train_entries": 1121,
+    "amplitude_sd": 1.496836374882343,
+    "corr_with_REFMAC": 0.9856448689224979,
+    "slope_vs_REFMAC": 1.0177435770658603
+   },
+   "res_tier=<=1.0": {
+    "train_entries": 197,
+    "amplitude_sd": 1.5685865242535861,
+    "corr_with_REFMAC": 0.9878106451981501,
+    "slope_vs_REFMAC": 1.068872141670419
+   },
+   "res_tier=1.0-1.5": {
+    "train_entries": 1891,
+    "amplitude_sd": 1.4638232169504437,
+    "corr_with_REFMAC": 0.9970156390780016,
+    "slope_vs_REFMAC": 1.0067790691423384
+   },
+   "res_tier=1.5-2.0": {
+    "train_entries": 2665,
+    "amplitude_sd": 1.4349594927691671,
+    "corr_with_REFMAC": 0.9972659722965213,
+    "slope_vs_REFMAC": 0.9871751598010577
+   }
+  }
+ },
+ "angle_N_CA_CB": {
+  "overall_mse": {
+   "M0": 1.5350257887156142,
+   "M1": 1.4482850001122767,
+   "M2": 1.4375467271879672,
+   "M3": 1.4356921023081093
+  },
+  "gain_conformation_pct": 5.650770771474481,
+  "gain_neighbors_pct": 0.6995500012605281,
+  "gain_second_neighbors_pct": 0.12082043790350133,
+  "strata": {
+   "res_tier=1.0-1.5": {
+    "entries": 648,
+    "mse": {
+     "M0": 1.673964434611518,
+     "M1": 1.5529985333757264,
+     "M2": 1.541384532663317,
+     "M3": 1.5383902036198223
+    },
+    "gain_conformation_pct": 7.226312503100729,
+    "gain_neighbors_pct": 0.6938021186277206,
+    "gain_second_neighbors_pct": 0.17887650308351621,
+    "amplitude_sd_M1_minus_M0": 0.2740845600429081,
+    "residual_sd_M1": 1.2499861567550359
+   },
+   "res_tier=1.5-2.0": {
+    "entries": 873,
+    "mse": {
+     "M0": 1.4104074170134526,
+     "M1": 1.3565005496193152,
+     "M2": 1.345743474421768,
+     "M3": 1.3445829843994446
+    },
+    "gain_conformation_pct": 3.8220777020788486,
+    "gain_neighbors_pct": 0.7626927558510282,
+    "gain_second_neighbors_pct": 0.0822804821021702,
+    "amplitude_sd_M1_minus_M0": 0.2725368936188026,
+    "residual_sd_M1": 1.1945243443656801
+   },
+   "res_tier=<=1.0": {
+    "entries": 62,
+    "mse": {
+     "M0": 1.8375999170291941,
+     "M1": 1.6462439634290464,
+     "M2": 1.6449232064922443,
+     "M3": 1.6452064617318942
+    },
+    "gain_conformation_pct": 10.413363204190198,
+    "gain_neighbors_pct": 0.07187402026755378,
+    "gain_second_neighbors_pct": -0.015414412953817803,
+    "amplitude_sd_M1_minus_M0": 0.2916054365677684,
+    "residual_sd_M1": 1.2929394821444373
+   },
+   "program=PHENIX_post_default": {
+    "entries": 367,
+    "mse": {
+     "M0": 1.161815021025685,
+     "M1": 0.9721060171949705,
+     "M2": 0.9648753536772353,
+     "M3": 0.9631906256395826
+    },
+    "gain_conformation_pct": 16.32867542573462,
+    "gain_neighbors_pct": 0.6223592729375897,
+    "gain_second_neighbors_pct": 0.14500828506808341,
+    "amplitude_sd_M1_minus_M0": 0.2709321915936093,
+    "residual_sd_M1": 0.9886324915532819
+   },
+   "program=PHENIX_pre_default": {
+    "entries": 158,
+    "mse": {
+     "M0": 0.9031270209555826,
+     "M1": 0.8740494411219575,
+     "M2": 0.8640817184414553,
+     "M3": 0.8617620078995334
+    },
+    "gain_conformation_pct": 3.219655614207918,
+    "gain_neighbors_pct": 1.1036900069666278,
+    "gain_second_neighbors_pct": 0.25685318765764337,
+    "amplitude_sd_M1_minus_M0": 0.2693666118495758,
+    "residual_sd_M1": 0.943382375630527
+   },
+   "program=REFMAC": {
+    "entries": 723,
+    "mse": {
+     "M0": 1.8361898870700535,
+     "M1": 1.780630322215012,
+     "M2": 1.769827423071485,
+     "M3": 1.7673814540874586
+    },
+    "gain_conformation_pct": 3.025807148066591,
+    "gain_neighbors_pct": 0.5883323516591613,
+    "gain_second_neighbors_pct": 0.13320893450346422,
+    "amplitude_sd_M1_minus_M0": 0.2751231589914005,
+    "residual_sd_M1": 1.3523459108421132
+   },
+   "program=other": {
+    "entries": 335,
+    "mse": {
+     "M0": 1.591941352709733,
+     "M1": 1.5235125737565869,
+     "M2": 1.508707689386785,
+     "M3": 1.508162536688512
+    },
+    "gain_conformation_pct": 4.29844848471771,
+    "gain_neighbors_pct": 0.929989307998165,
+    "gain_second_neighbors_pct": 0.034244521467138064,
+    "amplitude_sd_M1_minus_M0": 0.2763426309368724,
+    "residual_sd_M1": 1.2431966053646155
+   }
+  },
+  "cross_group": {
+   "train_REFMAC->test_REFMAC": {
+    "gain_conformation_pct": 3.750536013948884,
+    "amplitude_sd": 0.24681156933639822
+   },
+   "train_REFMAC->test_PHENIX_post_default": {
+    "gain_conformation_pct": 8.028197215878219,
+    "amplitude_sd": 0.24463634814853893
+   },
+   "train_PHENIX_post_default->test_REFMAC": {
+    "gain_conformation_pct": -5.578018401532951,
+    "amplitude_sd": 0.5331489169912088
+   },
+   "train_PHENIX_post_default->test_PHENIX_post_default": {
+    "gain_conformation_pct": 25.293173874461193,
+    "amplitude_sd": 0.5262038850874983
+   }
+  },
+  "group_surfaces": {
+   "program=REFMAC": {
+    "train_entries": 2160,
+    "amplitude_sd": 0.2465643510936707,
+    "corr_with_REFMAC": 0.9999999999999999,
+    "slope_vs_REFMAC": 1.0000000000000004
+   },
+   "program=PHENIX_pre_default": {
+    "train_entries": 559,
+    "amplitude_sd": 0.20973373411951263,
+    "corr_with_REFMAC": 0.9388764256238945,
+    "slope_vs_REFMAC": 0.7986315043088767
+   },
+   "program=PHENIX_post_default": {
+    "train_entries": 1121,
+    "amplitude_sd": 0.5306196510368618,
+    "corr_with_REFMAC": 0.5983251401312459,
+    "slope_vs_REFMAC": 1.2876276544228002
+   },
+   "res_tier=<=1.0": {
+    "train_entries": 197,
+    "amplitude_sd": 0.49523608966954474,
+    "corr_with_REFMAC": 0.6780211624929915,
+    "slope_vs_REFMAC": 1.36183737728843
+   },
+   "res_tier=1.0-1.5": {
+    "train_entries": 1891,
+    "amplitude_sd": 0.33270411513347564,
+    "corr_with_REFMAC": 0.8557117795369857,
+    "slope_vs_REFMAC": 1.1546633937847197
+   },
+   "res_tier=1.5-2.0": {
+    "train_entries": 2667,
+    "amplitude_sd": 0.23546959840035445,
+    "corr_with_REFMAC": 0.8837655710862705,
+    "slope_vs_REFMAC": 0.8439984254848203
+   }
+  }
+ },
+ "angle_C_CA_CB": {
+  "overall_mse": {
+   "M0": 2.5694761200811627,
+   "M1": 2.2249634522008477,
+   "M2": 2.2082054126061985,
+   "M3": 2.207135834356861
+  },
+  "gain_conformation_pct": 13.40789529771667,
+  "gain_neighbors_pct": 0.6521967440631371,
+  "gain_second_neighbors_pct": 0.04162631600186755,
+  "strata": {
+   "res_tier=1.0-1.5": {
+    "entries": 648,
+    "mse": {
+     "M0": 2.7376637357140323,
+     "M1": 2.2933173550509536,
+     "M2": 2.2749977430998833,
+     "M3": 2.2735316039637032
+    },
+    "gain_conformation_pct": 16.230860454714872,
+    "gain_neighbors_pct": 0.6691695445310835,
+    "gain_second_neighbors_pct": 0.05355439081336644,
+    "amplitude_sd_M1_minus_M0": 0.56392046162126,
+    "residual_sd_M1": 1.517384212956362
+   },
+   "res_tier=1.5-2.0": {
+    "entries": 873,
+    "mse": {
+     "M0": 2.4108468263494798,
+     "M1": 2.1513521821431985,
+     "M2": 2.1355291005703383,
+     "M3": 2.1345551654586385
+    },
+    "gain_conformation_pct": 10.76363049572958,
+    "gain_neighbors_pct": 0.65632878040699,
+    "gain_second_neighbors_pct": 0.04039805022264649,
+    "amplitude_sd_M1_minus_M0": 0.5564315957187804,
+    "residual_sd_M1": 1.4907265414935444
+   },
+   "res_tier=<=1.0": {
+    "entries": 62,
+    "mse": {
+     "M0": 3.0452470635918023,
+     "M1": 2.5470490927405107,
+     "M2": 2.533447190790043,
+     "M3": 2.535175596339361
+    },
+    "gain_conformation_pct": 16.35985391161261,
+    "gain_neighbors_pct": 0.446660046506193,
+    "gain_second_neighbors_pct": -0.05675748184712024,
+    "amplitude_sd_M1_minus_M0": 0.5772913566759915,
+    "residual_sd_M1": 1.536277443365414
+   },
+   "program=PHENIX_post_default": {
+    "entries": 367,
+    "mse": {
+     "M0": 1.76783486889724,
+     "M1": 1.3467551155972577,
+     "M2": 1.340758217403204,
+     "M3": 1.3400077134607506
+    },
+    "gain_conformation_pct": 23.818952816710095,
+    "gain_neighbors_pct": 0.33922275771121674,
+    "gain_second_neighbors_pct": 0.04245328314637831,
+    "amplitude_sd_M1_minus_M0": 0.5549947932480322,
+    "residual_sd_M1": 1.1752100836541237
+   },
+   "program=PHENIX_pre_default": {
+    "entries": 158,
+    "mse": {
+     "M0": 1.7399521184737947,
+     "M1": 1.5686386123367198,
+     "M2": 1.5493974061506839,
+     "M3": 1.5481607510182949
+    },
+    "gain_conformation_pct": 9.845874740929263,
+    "gain_neighbors_pct": 1.1058468782987751,
+    "gain_second_neighbors_pct": 0.07107408987057391,
+    "amplitude_sd_M1_minus_M0": 0.5581663390468515,
+    "residual_sd_M1": 1.2474378774044004
+   },
+   "program=REFMAC": {
+    "entries": 723,
+    "mse": {
+     "M0": 3.077262188580271,
+     "M1": 2.698618850581041,
+     "M2": 2.6786219451812316,
+     "M3": 2.677430004290524
+    },
+    "gain_conformation_pct": 12.304552384401198,
+    "gain_neighbors_pct": 0.649827807133816,
+    "gain_second_neighbors_pct": 0.03873381004487711,
+    "amplitude_sd_M1_minus_M0": 0.5621624762722419,
+    "residual_sd_M1": 1.6620056039650393
+   },
+   "program=other": {
+    "entries": 335,
+    "mse": {
+     "M0": 2.743021803405367,
+     "M1": 2.4743632468371755,
+     "M2": 2.4539774502411884,
+     "M3": 2.4529012035339606
+    },
+    "gain_conformation_pct": 9.794255234670795,
+    "gain_neighbors_pct": 0.74318755216159,
+    "gain_second_neighbors_pct": 0.039235805777836384,
+    "amplitude_sd_M1_minus_M0": 0.5635455408007366,
+    "residual_sd_M1": 1.5235794400491969
+   }
+  },
+  "cross_group": {
+   "train_REFMAC->test_REFMAC": {
+    "gain_conformation_pct": 12.610436259947136,
+    "amplitude_sd": 0.580744565520508
+   },
+   "train_REFMAC->test_PHENIX_post_default": {
+    "gain_conformation_pct": 23.70131302552844,
+    "amplitude_sd": 0.5727116651839363
+   },
+   "train_PHENIX_post_default->test_REFMAC": {
+    "gain_conformation_pct": 11.878168164745949,
+    "amplitude_sd": 0.658184946371466
+   },
+   "train_PHENIX_post_default->test_PHENIX_post_default": {
+    "gain_conformation_pct": 25.068471080440666,
+    "amplitude_sd": 0.650245247758035
+   }
+  },
+  "group_surfaces": {
+   "program=REFMAC": {
+    "train_entries": 2160,
+    "amplitude_sd": 0.5788111237068684,
+    "corr_with_REFMAC": 1.0,
+    "slope_vs_REFMAC": 1.0000000000000004
+   },
+   "program=PHENIX_pre_default": {
+    "train_entries": 559,
+    "amplitude_sd": 0.4548232430889402,
+    "corr_with_REFMAC": 0.9701713605125173,
+    "slope_vs_REFMAC": 0.7623496965890743
+   },
+   "program=PHENIX_post_default": {
+    "train_entries": 1121,
+    "amplitude_sd": 0.6565940478166921,
+    "corr_with_REFMAC": 0.9773527629962315,
+    "slope_vs_REFMAC": 1.1086932861461665
+   },
+   "res_tier=<=1.0": {
+    "train_entries": 197,
+    "amplitude_sd": 0.7414867415363722,
+    "corr_with_REFMAC": 0.9727480590339379,
+    "slope_vs_REFMAC": 1.2461401640134817
+   },
+   "res_tier=1.0-1.5": {
+    "train_entries": 1891,
+    "amplitude_sd": 0.6289431086183617,
+    "corr_with_REFMAC": 0.9968709402878563,
+    "slope_vs_REFMAC": 1.0832119190464595
+   },
+   "res_tier=1.5-2.0": {
+    "train_entries": 2667,
+    "amplitude_sd": 0.5052979113172485,
+    "corr_with_REFMAC": 0.9827408384517714,
+    "slope_vs_REFMAC": 0.8579256214974309
+   }
+  }
+ },
+ "angle_CaCN": {
+  "overall_mse": {
+   "M0": 1.5886966024123514,
+   "M1": 1.175992476765764,
+   "M2": 1.0259640813673225,
+   "M3": 1.0248237802180564
+  },
+  "gain_conformation_pct": 25.977529316794552,
+  "gain_neighbors_pct": 9.443489409534282,
+  "gain_second_neighbors_pct": 0.07177589147824845,
+  "strata": {
+   "res_tier=1.0-1.5": {
+    "entries": 648,
+    "mse": {
+     "M0": 1.8638690634126591,
+     "M1": 1.321039702732919,
+     "M2": 1.1403921909062915,
+     "M3": 1.139219230768004
+    },
+    "gain_conformation_pct": 29.12379261694726,
+    "gain_neighbors_pct": 9.69207093849555,
+    "gain_second_neighbors_pct": 0.06293146666321382,
+    "amplitude_sd_M1_minus_M0": 0.6305148145585684,
+    "residual_sd_M1": 1.1588898101639642
+   },
+   "res_tier=1.5-2.0": {
+    "entries": 873,
+    "mse": {
+     "M0": 1.3293944513352882,
+     "M1": 1.0460485713510574,
+     "M2": 0.9240482151340965,
+     "M3": 0.9228789519750853
+    },
+    "gain_conformation_pct": 21.313905718474206,
+    "gain_neighbors_pct": 9.177137462430332,
+    "gain_second_neighbors_pct": 0.08795456892698608,
+    "amplitude_sd_M1_minus_M0": 0.6148415380256785,
+    "residual_sd_M1": 1.0429495225480716
+   },
+   "res_tier=<=1.0": {
+    "entries": 62,
+    "mse": {
+     "M0": 2.3638421372845486,
+     "M1": 1.4897090412870904,
+     "M2": 1.2650469239536863,
+     "M3": 1.2646557656978594
+    },
+    "gain_conformation_pct": 36.97933471148011,
+    "gain_neighbors_pct": 9.504108323895244,
+    "gain_second_neighbors_pct": 0.01654756253208426,
+    "amplitude_sd_M1_minus_M0": 0.6547434160017493,
+    "residual_sd_M1": 1.2125395911965249
+   },
+   "program=PHENIX_post_default": {
+    "entries": 367,
+    "mse": {
+     "M0": 1.5472370931839392,
+     "M1": 0.7913085948888858,
+     "M2": 0.5841902322348177,
+     "M3": 0.5830115345738212
+    },
+    "gain_conformation_pct": 48.856668549710555,
+    "gain_neighbors_pct": 13.386336429399796,
+    "gain_second_neighbors_pct": 0.0761808042341456,
+    "amplitude_sd_M1_minus_M0": 0.6250542549242231,
+    "residual_sd_M1": 0.8719226771213515
+   },
+   "program=PHENIX_pre_default": {
+    "entries": 158,
+    "mse": {
+     "M0": 0.8728228869359156,
+     "M1": 0.7841438842526649,
+     "M2": 0.7058844701737926,
+     "M3": 0.7053871501788452
+    },
+    "gain_conformation_pct": 10.160022612899436,
+    "gain_neighbors_pct": 8.966242206778684,
+    "gain_second_neighbors_pct": 0.05697834032437701,
+    "amplitude_sd_M1_minus_M0": 0.6184895824833748,
+    "residual_sd_M1": 0.8814479646030787
+   },
+   "program=REFMAC": {
+    "entries": 723,
+    "mse": {
+     "M0": 1.7593017582224308,
+     "M1": 1.3714179552981873,
+     "M2": 1.2240973128549644,
+     "M3": 1.222853245195917
+    },
+    "gain_conformation_pct": 22.047599345103528,
+    "gain_neighbors_pct": 8.373813176431613,
+    "gain_second_neighbors_pct": 0.07071371657720969,
+    "amplitude_sd_M1_minus_M0": 0.6222549907286662,
+    "residual_sd_M1": 1.204081626228921
+   },
+   "program=other": {
+    "entries": 335,
+    "mse": {
+     "M0": 1.6035508092225492,
+     "M1": 1.3604654358312622,
+     "M2": 1.2332872301274485,
+     "M3": 1.2321096862438368
+    },
+    "gain_conformation_pct": 15.15919370893787,
+    "gain_neighbors_pct": 7.931036857227722,
+    "gain_second_neighbors_pct": 0.07343352495220257,
+    "amplitude_sd_M1_minus_M0": 0.6257533191931299,
+    "residual_sd_M1": 1.149302894149989
+   }
+  },
+  "cross_group": {
+   "train_REFMAC->test_REFMAC": {
+    "gain_conformation_pct": 22.057086337517713,
+    "amplitude_sd": 0.58933513830342
+   },
+   "train_REFMAC->test_PHENIX_post_default": {
+    "gain_conformation_pct": 46.42453426150764,
+    "amplitude_sd": 0.5923548727648559
+   },
+   "train_PHENIX_post_default->test_REFMAC": {
+    "gain_conformation_pct": 16.889806735798306,
+    "amplitude_sd": 0.9163566526819911
+   },
+   "train_PHENIX_post_default->test_PHENIX_post_default": {
+    "gain_conformation_pct": 57.2454072733285,
+    "amplitude_sd": 0.920292214926312
+   }
+  },
+  "group_surfaces": {
+   "program=REFMAC": {
+    "train_entries": 2160,
+    "amplitude_sd": 0.5905903568180084,
+    "corr_with_REFMAC": 0.9999999999999998,
+    "slope_vs_REFMAC": 0.9999999999999994
+   },
+   "program=PHENIX_pre_default": {
+    "train_entries": 559,
+    "amplitude_sd": 0.4087577562256323,
+    "corr_with_REFMAC": 0.9823031033221018,
+    "slope_vs_REFMAC": 0.679868893577528
+   },
+   "program=PHENIX_post_default": {
+    "train_entries": 1121,
+    "amplitude_sd": 0.917788461521909,
+    "corr_with_REFMAC": 0.9838370890442414,
+    "slope_vs_REFMAC": 1.528901239104304
+   },
+   "res_tier=<=1.0": {
+    "train_entries": 197,
+    "amplitude_sd": 0.9055195188989317,
+    "corr_with_REFMAC": 0.9873051956323254,
+    "slope_vs_REFMAC": 1.513780432468004
+   },
+   "res_tier=1.0-1.5": {
+    "train_entries": 1891,
+    "amplitude_sd": 0.6945464331870118,
+    "corr_with_REFMAC": 0.9968422395461455,
+    "slope_vs_REFMAC": 1.1723070211596405
+   },
+   "res_tier=1.5-2.0": {
+    "train_entries": 2665,
+    "amplitude_sd": 0.5460618182104839,
+    "corr_with_REFMAC": 0.9963896252993328,
+    "slope_vs_REFMAC": 0.9212651784029707
+   }
+  }
+ },
+ "angle_CNCa": {
+  "overall_mse": {
+   "M0": 2.4667079465470483,
+   "M1": 1.9016511602946167,
+   "M2": 1.8722619382001284,
+   "M3": 1.8678003275597008
+  },
+  "gain_conformation_pct": 22.907324194719138,
+  "gain_neighbors_pct": 1.1914350110084138,
+  "gain_second_neighbors_pct": 0.1808730801176955,
+  "strata": {
+   "res_tier=1.0-1.5": {
+    "entries": 648,
+    "mse": {
+     "M0": 2.6122287887775317,
+     "M1": 1.884176200355215,
+     "M2": 1.8580511237492863,
+     "M3": 1.8533506221455005
+    },
+    "gain_conformation_pct": 27.870935024915262,
+    "gain_neighbors_pct": 1.000106756275152,
+    "gain_second_neighbors_pct": 0.1799421866866992,
+    "amplitude_sd_M1_minus_M0": 0.72619527884276,
+    "residual_sd_M1": 1.376386551190951
+   },
+   "res_tier=1.5-2.0": {
+    "entries": 873,
+    "mse": {
+     "M0": 2.3335401263459334,
+     "M1": 1.9098214805020972,
+     "M2": 1.8776292186536219,
+     "M3": 1.8731016785816843
+    },
+    "gain_conformation_pct": 18.157761294095803,
+    "gain_neighbors_pct": 1.379546101865618,
+    "gain_second_neighbors_pct": 0.19402023649909086,
+    "amplitude_sd_M1_minus_M0": 0.7268495720642818,
+    "residual_sd_M1": 1.4202579319253763
+   },
+   "res_tier=<=1.0": {
+    "entries": 62,
+    "mse": {
+     "M0": 2.8208692573570433,
+     "M1": 1.9692492973849625,
+     "M2": 1.945213098333121,
+     "M3": 1.9441766124985749
+    },
+    "gain_conformation_pct": 30.189983380158107,
+    "gain_neighbors_pct": 0.8520848312679913,
+    "gain_second_neighbors_pct": 0.03674349074644106,
+    "amplitude_sd_M1_minus_M0": 0.7206103211078142,
+    "residual_sd_M1": 1.3991931504612019
+   },
+   "program=PHENIX_post_default": {
+    "entries": 367,
+    "mse": {
+     "M0": 2.365428242023375,
+     "M1": 1.3660699057402677,
+     "M2": 1.3504313647309145,
+     "M3": 1.3481529419619576
+    },
+    "gain_conformation_pct": 42.24851629522532,
+    "gain_neighbors_pct": 0.6611293774008552,
+    "gain_second_neighbors_pct": 0.09632178767798953,
+    "amplitude_sd_M1_minus_M0": 0.7323063778609255,
+    "residual_sd_M1": 1.174534313385723
+   },
+   "program=PHENIX_pre_default": {
+    "entries": 158,
+    "mse": {
+     "M0": 1.7850668116814248,
+     "M1": 1.456183353788668,
+     "M2": 1.4154661535503754,
+     "M3": 1.4094533983238744
+    },
+    "gain_conformation_pct": 18.42415397230811,
+    "gain_neighbors_pct": 2.2809902672460405,
+    "gain_second_neighbors_pct": 0.33683642467350394,
+    "amplitude_sd_M1_minus_M0": 0.7309442342877746,
+    "residual_sd_M1": 1.1876064335079466
+   },
+   "program=REFMAC": {
+    "entries": 723,
+    "mse": {
+     "M0": 2.619363899162922,
+     "M1": 2.122103181557497,
+     "M2": 2.0907847170930585,
+     "M3": 2.0851893934354035
+    },
+    "gain_conformation_pct": 18.984025769169982,
+    "gain_neighbors_pct": 1.1956515272447323,
+    "gain_second_neighbors_pct": 0.21361383423826796,
+    "amplitude_sd_M1_minus_M0": 0.7209254086173139,
+    "residual_sd_M1": 1.4790965117872592
+   },
+   "program=other": {
+    "entries": 335,
+    "mse": {
+     "M0": 2.5696891320028077,
+     "M1": 2.2227121229105076,
+     "M2": 2.1877651778964693,
+     "M3": 2.1840902102626836
+    },
+    "gain_conformation_pct": 13.502684226316017,
+    "gain_neighbors_pct": 1.3599678100673889,
+    "gain_second_neighbors_pct": 0.14301214835747317,
+    "amplitude_sd_M1_minus_M0": 0.7293596898696428,
+    "residual_sd_M1": 1.48547497221164
+   }
+  },
+  "cross_group": {
+   "train_REFMAC->test_REFMAC": {
+    "gain_conformation_pct": 19.10327090720857,
+    "amplitude_sd": 0.6583446062789254
+   },
+   "train_REFMAC->test_PHENIX_post_default": {
+    "gain_conformation_pct": 38.977894770126866,
+    "amplitude_sd": 0.6690416709664748
+   },
+   "train_PHENIX_post_default->test_REFMAC": {
+    "gain_conformation_pct": 14.415805114729306,
+    "amplitude_sd": 1.008458037503864
+   },
+   "train_PHENIX_post_default->test_PHENIX_post_default": {
+    "gain_conformation_pct": 47.37139255321633,
+    "amplitude_sd": 1.0215300706527393
+   }
+  },
+  "group_surfaces": {
+   "program=REFMAC": {
+    "train_entries": 2160,
+    "amplitude_sd": 0.6633887809127309,
+    "corr_with_REFMAC": 1.0,
+    "slope_vs_REFMAC": 0.9999999999999998
+   },
+   "program=PHENIX_pre_default": {
+    "train_entries": 559,
+    "amplitude_sd": 0.6129023024622441,
+    "corr_with_REFMAC": 0.9802990262761873,
+    "slope_vs_REFMAC": 0.9056944398117726
+   },
+   "program=PHENIX_post_default": {
+    "train_entries": 1121,
+    "amplitude_sd": 1.014413497359979,
+    "corr_with_REFMAC": 0.9744825599507798,
+    "slope_vs_REFMAC": 1.490119052655514
+   },
+   "res_tier=<=1.0": {
+    "train_entries": 197,
+    "amplitude_sd": 1.0384737263151793,
+    "corr_with_REFMAC": 0.9536165031891732,
+    "slope_vs_REFMAC": 1.4927983590255947
+   },
+   "res_tier=1.0-1.5": {
+    "train_entries": 1891,
+    "amplitude_sd": 0.8214411426007859,
+    "corr_with_REFMAC": 0.9910757897172471,
+    "slope_vs_REFMAC": 1.227199573663591
+   },
+   "res_tier=1.5-2.0": {
+    "train_entries": 2665,
+    "amplitude_sd": 0.6474912657071186,
+    "corr_with_REFMAC": 0.9897470953864813,
+    "slope_vs_REFMAC": 0.9660286968374914
+   }
+  }
+ },
+ "angle_CA_C_O": {
+  "overall_mse": {
+   "M0": 1.0406292960103618,
+   "M1": 0.8214729717742874,
+   "M2": 0.8004142854060478,
+   "M3": 0.8000796770199925
+  },
+  "gain_conformation_pct": 21.05998025197748,
+  "gain_neighbors_pct": 2.0236491946724815,
+  "gain_second_neighbors_pct": 0.03215442687786156,
+  "strata": {
+   "res_tier=1.0-1.5": {
+    "entries": 648,
+    "mse": {
+     "M0": 1.2349550844520778,
+     "M1": 0.9255000170294969,
+     "M2": 0.9000746130484293,
+     "M3": 0.8996484189118145
+    },
+    "gain_conformation_pct": 25.05800181063907,
+    "gain_neighbors_pct": 2.058812041115513,
+    "gain_second_neighbors_pct": 0.034510901811778384,
+    "amplitude_sd_M1_minus_M0": 0.4664681934408882,
+    "residual_sd_M1": 0.9717000156351078
+   },
+   "res_tier=1.5-2.0": {
+    "entries": 873,
+    "mse": {
+     "M0": 0.8536699241747336,
+     "M1": 0.7268543717895484,
+     "M2": 0.7098141309647472,
+     "M3": 0.7095637425060766
+    },
+    "gain_conformation_pct": 14.855337970092057,
+    "gain_neighbors_pct": 1.9961158689378016,
+    "gain_second_neighbors_pct": 0.029330828178432636,
+    "amplitude_sd_M1_minus_M0": 0.451159600231052,
+    "residual_sd_M1": 0.8863638112076105
+   },
+   "res_tier=<=1.0": {
+    "entries": 62,
+    "mse": {
+     "M0": 1.6421199524986123,
+     "M1": 1.0665134953436606,
+     "M2": 1.034511745325277,
+     "M3": 1.0339484848385043
+    },
+    "gain_conformation_pct": 35.052643765707984,
+    "gain_neighbors_pct": 1.9488070874292973,
+    "gain_second_neighbors_pct": 0.0343008125512173,
+    "amplitude_sd_M1_minus_M0": 0.4890588541585226,
+    "residual_sd_M1": 1.0099733316066717
+   },
+   "program=PHENIX_post_default": {
+    "entries": 367,
+    "mse": {
+     "M0": 0.8041302357821071,
+     "M1": 0.36032445401607804,
+     "M2": 0.3299708081682138,
+     "M3": 0.32962626115178867
+    },
+    "gain_conformation_pct": 55.19078403193955,
+    "gain_neighbors_pct": 3.7747176386598533,
+    "gain_second_neighbors_pct": 0.04284716593077752,
+    "amplitude_sd_M1_minus_M0": 0.4606043668780329,
+    "residual_sd_M1": 0.6137299006397393
+   },
+   "program=PHENIX_pre_default": {
+    "entries": 158,
+    "mse": {
+     "M0": 0.5022745390279516,
+     "M1": 0.4637510112126441,
+     "M2": 0.44783246113435066,
+     "M3": 0.44791975962604463
+    },
+    "gain_conformation_pct": 7.669814976061061,
+    "gain_neighbors_pct": 3.169292655984617,
+    "gain_second_neighbors_pct": -0.017380632484960298,
+    "amplitude_sd_M1_minus_M0": 0.45469317753288796,
+    "residual_sd_M1": 0.6603382254843772
+   },
+   "program=REFMAC": {
+    "entries": 723,
+    "mse": {
+     "M0": 1.2619601030579697,
+     "M1": 1.07547248434192,
+     "M2": 1.0564754156740221,
+     "M3": 1.0559778676511187
+    },
+    "gain_conformation_pct": 14.77761604857036,
+    "gain_neighbors_pct": 1.505362065081491,
+    "gain_second_neighbors_pct": 0.03942660482671501,
+    "amplitude_sd_M1_minus_M0": 0.4591241113201112,
+    "residual_sd_M1": 1.0698706991947202
+   },
+   "program=other": {
+    "entries": 335,
+    "mse": {
+     "M0": 1.0759517832090777,
+     "M1": 0.9472041007283288,
+     "M2": 0.929454545696996,
+     "M3": 0.9292834941709484
+    },
+    "gain_conformation_pct": 11.965934207270212,
+    "gain_neighbors_pct": 1.6496608220113638,
+    "gain_second_neighbors_pct": 0.015897694368563028,
+    "amplitude_sd_M1_minus_M0": 0.46090446561576437,
+    "residual_sd_M1": 0.9592344943151907
+   }
+  },
+  "cross_group": {
+   "train_REFMAC->test_REFMAC": {
+    "gain_conformation_pct": 15.095035497362497,
+    "amplitude_sd": 0.4209711914953887
+   },
+   "train_REFMAC->test_PHENIX_post_default": {
+    "gain_conformation_pct": 49.88845864161635,
+    "amplitude_sd": 0.42225030008178666
+   },
+   "train_PHENIX_post_default->test_REFMAC": {
+    "gain_conformation_pct": 7.546796792610351,
+    "amplitude_sd": 0.7214697935912555
+   },
+   "train_PHENIX_post_default->test_PHENIX_post_default": {
+    "gain_conformation_pct": 65.58199065280438,
+    "amplitude_sd": 0.7245132438033458
+   }
+  },
+  "group_surfaces": {
+   "program=REFMAC": {
+    "train_entries": 2160,
+    "amplitude_sd": 0.42143157276504206,
+    "corr_with_REFMAC": 1.0,
+    "slope_vs_REFMAC": 1.0
+   },
+   "program=PHENIX_pre_default": {
+    "train_entries": 559,
+    "amplitude_sd": 0.29165916900455113,
+    "corr_with_REFMAC": 0.9593030954631273,
+    "slope_vs_REFMAC": 0.6639026635108289
+   },
+   "program=PHENIX_post_default": {
+    "train_entries": 1121,
+    "amplitude_sd": 0.7221561558310351,
+    "corr_with_REFMAC": 0.9753442081965523,
+    "slope_vs_REFMAC": 1.6713290354160975
+   },
+   "res_tier=<=1.0": {
+    "train_entries": 197,
+    "amplitude_sd": 0.7304894468626839,
+    "corr_with_REFMAC": 0.9842168711071548,
+    "slope_vs_REFMAC": 1.7059947195005813
+   },
+   "res_tier=1.0-1.5": {
+    "train_entries": 1891,
+    "amplitude_sd": 0.5264134995633519,
+    "corr_with_REFMAC": 0.9953213835641648,
+    "slope_vs_REFMAC": 1.2432637860390292
+   },
+   "res_tier=1.5-2.0": {
+    "train_entries": 2665,
+    "amplitude_sd": 0.38311365097328787,
+    "corr_with_REFMAC": 0.9910430957825068,
+    "slope_vs_REFMAC": 0.900934251807441
+   }
+  }
+ },
+ "bond_N_CA": {
+  "overall_mse": {
+   "M0": 0.00013528503233924051,
+   "M1": 0.00013141481389111393,
+   "M2": 0.00013068466317685132,
+   "M3": 0.0001306921823566291
+  },
+  "gain_conformation_pct": 2.860788352714167,
+  "gain_neighbors_pct": 0.5397128578360982,
+  "gain_second_neighbors_pct": -0.005558027852578147,
+  "strata": {
+   "res_tier=1.0-1.5": {
+    "entries": 648,
+    "mse": {
+     "M0": 0.0001369323288982128,
+     "M1": 0.00013332823077314028,
+     "M2": 0.0001326623866876389,
+     "M3": 0.00013263960675878608
+    },
+    "gain_conformation_pct": 2.6320286480715427,
+    "gain_neighbors_pct": 0.4862577675110753,
+    "gain_second_neighbors_pct": 0.016635902592268777,
+    "amplitude_sd_M1_minus_M0": 0.001881405880833179,
+    "residual_sd_M1": 0.011373732382762729
+   },
+   "res_tier=1.5-2.0": {
+    "entries": 873,
+    "mse": {
+     "M0": 0.00013293095226959525,
+     "M1": 0.00012893277534028002,
+     "M2": 0.00012810951197032866,
+     "M3": 0.00012813384060854772
+    },
+    "gain_conformation_pct": 3.0077095372089033,
+    "gain_neighbors_pct": 0.6193165368150807,
+    "gain_second_neighbors_pct": -0.01830171062772993,
+    "amplitude_sd_M1_minus_M0": 0.0018910444435880384,
+    "residual_sd_M1": 0.011744643038387171
+   },
+   "res_tier=<=1.0": {
+    "entries": 62,
+    "mse": {
+     "M0": 0.00015121509250998663,
+     "M1": 0.00014636522542861246,
+     "M2": 0.00014627405298820432,
+     "M3": 0.00014636155870303806
+    },
+    "gain_conformation_pct": 3.207263905257256,
+    "gain_neighbors_pct": 0.06029321471474091,
+    "gain_second_neighbors_pct": -0.05786837370612347,
+    "amplitude_sd_M1_minus_M0": 0.0019457887004011895,
+    "residual_sd_M1": 0.011218326584939988
+   },
+   "program=PHENIX_post_default": {
+    "entries": 367,
+    "mse": {
+     "M0": 4.143537404507501e-05,
+     "M1": 3.7524846822606925e-05,
+     "M2": 3.801652097742272e-05,
+     "M3": 3.795761407304871e-05
+    },
+    "gain_conformation_pct": 9.437653967390425,
+    "gain_neighbors_pct": -1.1866048422319788,
+    "gain_second_neighbors_pct": 0.14216573575497032,
+    "amplitude_sd_M1_minus_M0": 0.00186308979607121,
+    "residual_sd_M1": 0.005847088162312578
+   },
+   "program=PHENIX_pre_default": {
+    "entries": 158,
+    "mse": {
+     "M0": 5.6352883947222776e-05,
+     "M1": 5.4368720919114585e-05,
+     "M2": 5.33136057154713e-05,
+     "M3": 5.330750686201057e-05
+    },
+    "gain_conformation_pct": 3.5209609324812137,
+    "gain_neighbors_pct": 1.8723357701292669,
+    "gain_second_neighbors_pct": 0.010822611077794772,
+    "amplitude_sd_M1_minus_M0": 0.0018799234678279768,
+    "residual_sd_M1": 0.0070082121417769224
+   },
+   "program=REFMAC": {
+    "entries": 723,
+    "mse": {
+     "M0": 0.00021676092635702186,
+     "M1": 0.00021173345473067876,
+     "M2": 0.00021054152748801067,
+     "M3": 0.000210574623436764
+    },
+    "gain_conformation_pct": 2.3193624934331885,
+    "gain_neighbors_pct": 0.5498810429998309,
+    "gain_second_neighbors_pct": -0.015268410829187028,
+    "amplitude_sd_M1_minus_M0": 0.0019021953754846598,
+    "residual_sd_M1": 0.014579402831343595
+   },
+   "program=other": {
+    "entries": 335,
+    "mse": {
+     "M0": 9.948512984682738e-05,
+     "M1": 9.726712217980828e-05,
+     "M2": 9.634831203989641e-05,
+     "M3": 9.637982530375208e-05
+    },
+    "gain_conformation_pct": 2.2294866282368697,
+    "gain_neighbors_pct": 0.9235653019969089,
+    "gain_second_neighbors_pct": -0.03167635595810689,
+    "amplitude_sd_M1_minus_M0": 0.0018900358455490299,
+    "residual_sd_M1": 0.009482169111994133
+   }
+  },
+  "cross_group": {
+   "train_REFMAC->test_REFMAC": {
+    "gain_conformation_pct": 2.4853990191848236,
+    "amplitude_sd": 0.002190188676595105
+   },
+   "train_REFMAC->test_PHENIX_post_default": {
+    "gain_conformation_pct": 5.1647553115887455,
+    "amplitude_sd": 0.002148239989511088
+   },
+   "train_PHENIX_post_default->test_REFMAC": {
+    "gain_conformation_pct": 1.413386221974745,
+    "amplitude_sd": 0.0022525908175042835
+   },
+   "train_PHENIX_post_default->test_PHENIX_post_default": {
+    "gain_conformation_pct": 14.65532204829123,
+    "amplitude_sd": 0.002229991948558767
+   }
+  },
+  "group_surfaces": {
+   "program=REFMAC": {
+    "train_entries": 2160,
+    "amplitude_sd": 0.002177213190434966,
+    "corr_with_REFMAC": 1.0,
+    "slope_vs_REFMAC": 1.0000000000000009
+   },
+   "program=PHENIX_pre_default": {
+    "train_entries": 559,
+    "amplitude_sd": 0.0016513059225775023,
+    "corr_with_REFMAC": 0.9426616959554434,
+    "slope_vs_REFMAC": 0.7149611477446515
+   },
+   "program=PHENIX_post_default": {
+    "train_entries": 1121,
+    "amplitude_sd": 0.002242218890725208,
+    "corr_with_REFMAC": 0.7665825317711473,
+    "slope_vs_REFMAC": 0.7894706138969464
+   },
+   "res_tier=<=1.0": {
+    "train_entries": 197,
+    "amplitude_sd": 0.002415877089888656,
+    "corr_with_REFMAC": 0.7336181403857346,
+    "slope_vs_REFMAC": 0.814036616106729
+   },
+   "res_tier=1.0-1.5": {
+    "train_entries": 1891,
+    "amplitude_sd": 0.0018238393102643885,
+    "corr_with_REFMAC": 0.9500972494469236,
+    "slope_vs_REFMAC": 0.7958911510035384
+   },
+   "res_tier=1.5-2.0": {
+    "train_entries": 2665,
+    "amplitude_sd": 0.0019428508919107548,
+    "corr_with_REFMAC": 0.9789715835102997,
+    "slope_vs_REFMAC": 0.8735919029584276
+   }
+  }
+ },
+ "bond_CA_C": {
+  "overall_mse": {
+   "M0": 0.00012414948042688138,
+   "M1": 0.0001159509232161323,
+   "M2": 0.00011532589874975134,
+   "M3": 0.00011531473021687945
+  },
+  "gain_conformation_pct": 6.603778914385122,
+  "gain_neighbors_pct": 0.5034450923450098,
+  "gain_second_neighbors_pct": 0.008996036740132905,
+  "strata": {
+   "res_tier=1.0-1.5": {
+    "entries": 648,
+    "mse": {
+     "M0": 0.00012359657953120204,
+     "M1": 0.00011569640137655486,
+     "M2": 0.00011502446761882206,
+     "M3": 0.00011502076893722054
+    },
+    "gain_conformation_pct": 6.391906786265694,
+    "gain_neighbors_pct": 0.5436507711470885,
+    "gain_second_neighbors_pct": 0.0029925436573908968,
+    "amplitude_sd_M1_minus_M0": 0.002692418416094383,
+    "residual_sd_M1": 0.01051058800292987
+   },
+   "res_tier=1.5-2.0": {
+    "entries": 873,
+    "mse": {
+     "M0": 0.0001232302158610926,
+     "M1": 0.00011431695647609163,
+     "M2": 0.00011368670084379723,
+     "M3": 0.00011368095652791937
+    },
+    "gain_conformation_pct": 7.233014502748379,
+    "gain_neighbors_pct": 0.5114456936477607,
+    "gain_second_neighbors_pct": 0.004661450795752005,
+    "amplitude_sd_M1_minus_M0": 0.0027351218511870315,
+    "residual_sd_M1": 0.01073223088728397
+   },
+   "res_tier=<=1.0": {
+    "entries": 62,
+    "mse": {
+     "M0": 0.00014287202472258734,
+     "M1": 0.0001416183928306758,
+     "M2": 0.0001415573043100759,
+     "M3": 0.00014139168730851044
+    },
+    "gain_conformation_pct": 0.87745091759265,
+    "gain_neighbors_pct": 0.04275751023933535,
+    "gain_second_neighbors_pct": 0.11591982537310976,
+    "amplitude_sd_M1_minus_M0": 0.002700995416021823,
+    "residual_sd_M1": 0.01157011485861031
+   },
+   "program=PHENIX_post_default": {
+    "entries": 367,
+    "mse": {
+     "M0": 3.321928309698395e-05,
+     "M1": 3.3158126009603505e-05,
+     "M2": 3.313756984097313e-05,
+     "M3": 3.314055416370041e-05
+    },
+    "gain_conformation_pct": 0.18410116558473918,
+    "gain_neighbors_pct": 0.061880229535233235,
+    "gain_second_neighbors_pct": -0.008983705995604541,
+    "amplitude_sd_M1_minus_M0": 0.0026911919533079975,
+    "residual_sd_M1": 0.0052961597676863675
+   },
+   "program=PHENIX_pre_default": {
+    "entries": 158,
+    "mse": {
+     "M0": 7.590853913469927e-05,
+     "M1": 6.51565677171235e-05,
+     "M2": 6.424897766107583e-05,
+     "M3": 6.422814203424958e-05
+    },
+    "gain_conformation_pct": 14.164376682966397,
+    "gain_neighbors_pct": 1.1956363096873102,
+    "gain_second_neighbors_pct": 0.027448330667097506,
+    "amplitude_sd_M1_minus_M0": 0.002713859247879301,
+    "residual_sd_M1": 0.007920766603944765
+   },
+   "program=REFMAC": {
+    "entries": 723,
+    "mse": {
+     "M0": 0.00018521031904513322,
+     "M1": 0.00017305201257751917,
+     "M2": 0.00017217403627287385,
+     "M3": 0.00017216296319716337
+    },
+    "gain_conformation_pct": 6.564594527074508,
+    "gain_neighbors_pct": 0.47404286606264684,
+    "gain_second_neighbors_pct": 0.005978649444354012,
+    "amplitude_sd_M1_minus_M0": 0.0027355736944948304,
+    "residual_sd_M1": 0.013096823911468162
+   },
+   "program=other": {
+    "entries": 335,
+    "mse": {
+     "M0": 0.00011473594258580981,
+     "M1": 0.0001073729445157047,
+     "M2": 0.00010676490415964613,
+     "M3": 0.0001067425842456166
+    },
+    "gain_conformation_pct": 6.417342206953498,
+    "gain_neighbors_pct": 0.5299475843010809,
+    "gain_second_neighbors_pct": 0.019453288591620245,
+    "amplitude_sd_M1_minus_M0": 0.0026942695431988683,
+    "residual_sd_M1": 0.009886725433607121
+   }
+  },
+  "cross_group": {
+   "train_REFMAC->test_REFMAC": {
+    "gain_conformation_pct": 7.06223046272088,
+    "amplitude_sd": 0.003499735787681361
+   },
+   "train_REFMAC->test_PHENIX_post_default": {
+    "gain_conformation_pct": -9.619307569895872,
+    "amplitude_sd": 0.0034547852818351743
+   },
+   "train_PHENIX_post_default->test_REFMAC": {
+    "gain_conformation_pct": 2.9976080859910033,
+    "amplitude_sd": 0.0018081067711373086
+   },
+   "train_PHENIX_post_default->test_PHENIX_post_default": {
+    "gain_conformation_pct": 11.538313036938481,
+    "amplitude_sd": 0.0017853627609476035
+   }
+  },
+  "group_surfaces": {
+   "program=REFMAC": {
+    "train_entries": 2160,
+    "amplitude_sd": 0.0034782612162760416,
+    "corr_with_REFMAC": 1.0,
+    "slope_vs_REFMAC": 0.9999999999999998
+   },
+   "program=PHENIX_pre_default": {
+    "train_entries": 559,
+    "amplitude_sd": 0.0032125851564215376,
+    "corr_with_REFMAC": 0.9870446781507143,
+    "slope_vs_REFMAC": 0.9116523701307325
+   },
+   "program=PHENIX_post_default": {
+    "train_entries": 1121,
+    "amplitude_sd": 0.0017984015023579634,
+    "corr_with_REFMAC": 0.673286920034101,
+    "slope_vs_REFMAC": 0.3481165252458143
+   },
+   "res_tier=<=1.0": {
+    "train_entries": 197,
+    "amplitude_sd": 0.0020830074292638376,
+    "corr_with_REFMAC": 0.7306207103204558,
+    "slope_vs_REFMAC": 0.43754286206282234
+   },
+   "res_tier=1.0-1.5": {
+    "train_entries": 1891,
+    "amplitude_sd": 0.0026286527310218485,
+    "corr_with_REFMAC": 0.9778567883405507,
+    "slope_vs_REFMAC": 0.7390031275372865
+   },
+   "res_tier=1.5-2.0": {
+    "train_entries": 2665,
+    "amplitude_sd": 0.002841087328886098,
+    "corr_with_REFMAC": 0.9924805374558068,
+    "slope_vs_REFMAC": 0.8106705344432587
+   }
+  }
+ },
+ "bond_C_O": {
+  "overall_mse": {
+   "M0": 0.0001280541479451847,
+   "M1": 0.00012758385750704927,
+   "M2": 0.0001274134856997753,
+   "M3": 0.00012743828765935248
+  },
+  "gain_conformation_pct": 0.3672590428985897,
+  "gain_neighbors_pct": 0.1330466915815263,
+  "gain_second_neighbors_pct": -0.019368337515947943,
+  "strata": {
+   "res_tier=1.0-1.5": {
+    "entries": 648,
+    "mse": {
+     "M0": 0.00013566408039673644,
+     "M1": 0.0001349460248412251,
+     "M2": 0.00013475563052562194,
+     "M3": 0.00013478473536273703
+    },
+    "gain_conformation_pct": 0.5292893693094403,
+    "gain_neighbors_pct": 0.14034246577750434,
+    "gain_second_neighbors_pct": -0.021453605869712917,
+    "amplitude_sd_M1_minus_M0": 0.0007456763319381876,
+    "residual_sd_M1": 0.011592549413815902
+   },
+   "res_tier=1.5-2.0": {
+    "entries": 873,
+    "mse": {
+     "M0": 0.00012322741380965527,
+     "M1": 0.0001229221516050254,
+     "M2": 0.00012275409170142581,
+     "M3": 0.00012277590176328678
+    },
+    "gain_conformation_pct": 0.24772264157177992,
+    "gain_neighbors_pct": 0.13638191243645612,
+    "gain_second_neighbors_pct": -0.017699033994703857,
+    "amplitude_sd_M1_minus_M0": 0.0007559548078352018,
+    "residual_sd_M1": 0.011230937485975031
+   },
+   "res_tier=<=1.0": {
+    "entries": 62,
+    "mse": {
+     "M0": 0.00011648161039214735,
+     "M1": 0.00011627716105416072,
+     "M2": 0.00011628350365800836,
+     "M3": 0.00011630546145729026
+    },
+    "gain_conformation_pct": 0.1755207000472714,
+    "gain_neighbors_pct": -0.005445154669733371,
+    "gain_second_neighbors_pct": -0.018850872002861035,
+    "amplitude_sd_M1_minus_M0": 0.000750979458194444,
+    "residual_sd_M1": 0.010829199873957224
+   },
+   "program=PHENIX_post_default": {
+    "entries": 367,
+    "mse": {
+     "M0": 3.870293959619025e-05,
+     "M1": 3.850512699891865e-05,
+     "M2": 3.86741574546952e-05,
+     "M3": 3.869777686519895e-05
+    },
+    "gain_conformation_pct": 0.5111048394139881,
+    "gain_neighbors_pct": -0.4367380295660765,
+    "gain_second_neighbors_pct": -0.06102743292935384,
+    "amplitude_sd_M1_minus_M0": 0.0007433542689254909,
+    "residual_sd_M1": 0.006153235234897093
+   },
+   "program=PHENIX_pre_default": {
+    "entries": 158,
+    "mse": {
+     "M0": 6.561437624240552e-05,
+     "M1": 6.544568806450034e-05,
+     "M2": 6.532681065996158e-05,
+     "M3": 6.53474150422386e-05
+    },
+    "gain_conformation_pct": 0.25709027131794937,
+    "gain_neighbors_pct": 0.18117585100493014,
+    "gain_second_neighbors_pct": -0.03140223752321554,
+    "amplitude_sd_M1_minus_M0": 0.0007413713194318198,
+    "residual_sd_M1": 0.007459828567767243
+   },
+   "program=REFMAC": {
+    "entries": 723,
+    "mse": {
+     "M0": 0.00020828970353812978,
+     "M1": 0.0002074140953161845,
+     "M2": 0.0002069897618017078,
+     "M3": 0.00020701245168716818
+    },
+    "gain_conformation_pct": 0.4203799837782152,
+    "gain_neighbors_pct": 0.20372275118199767,
+    "gain_second_neighbors_pct": -0.010893426355197178,
+    "amplitude_sd_M1_minus_M0": 0.0007569130115605081,
+    "residual_sd_M1": 0.014528786982114466
+   },
+   "program=other": {
+    "entries": 335,
+    "mse": {
+     "M0": 8.222450824196318e-05,
+     "M1": 8.21882244694431e-05,
+     "M2": 8.216984540287302e-05,
+     "M3": 8.22024809215839e-05
+    },
+    "gain_conformation_pct": 0.04412768564491109,
+    "gain_neighbors_pct": 0.022352297341792008,
+    "gain_second_neighbors_pct": -0.03969074356131982,
+    "amplitude_sd_M1_minus_M0": 0.0007516119166221789,
+    "residual_sd_M1": 0.00867547506546848
+   }
+  },
+  "cross_group": {
+   "train_REFMAC->test_REFMAC": {
+    "gain_conformation_pct": 0.6354597521758727,
+    "amplitude_sd": 0.0010929489758442473
+   },
+   "train_REFMAC->test_PHENIX_post_default": {
+    "gain_conformation_pct": -3.647891819648795,
+    "amplitude_sd": 0.00108620051483571
+   },
+   "train_PHENIX_post_default->test_REFMAC": {
+    "gain_conformation_pct": -1.1194639699991122,
+    "amplitude_sd": 0.00132875335781032
+   },
+   "train_PHENIX_post_default->test_PHENIX_post_default": {
+    "gain_conformation_pct": 4.660594150912344,
+    "amplitude_sd": 0.001313459811675859
+   }
+  },
+  "group_surfaces": {
+   "program=REFMAC": {
+    "train_entries": 2160,
+    "amplitude_sd": 0.0010912897999975006,
+    "corr_with_REFMAC": 1.0,
+    "slope_vs_REFMAC": 0.9999999999999998
+   },
+   "program=PHENIX_pre_default": {
+    "train_entries": 559,
+    "amplitude_sd": 0.0009228403535814994,
+    "corr_with_REFMAC": 0.8660719266770003,
+    "slope_vs_REFMAC": 0.732386688708576
+   },
+   "program=PHENIX_post_default": {
+    "train_entries": 1121,
+    "amplitude_sd": 0.0013232789884888958,
+    "corr_with_REFMAC": -0.09110213982936481,
+    "slope_vs_REFMAC": -0.11046886669595167
+   },
+   "res_tier=<=1.0": {
+    "train_entries": 197,
+    "amplitude_sd": 0.0012512150597937092,
+    "corr_with_REFMAC": 0.0517493725951959,
+    "slope_vs_REFMAC": 0.059333088539939946
+   },
+   "res_tier=1.0-1.5": {
+    "train_entries": 1891,
+    "amplitude_sd": 0.0008168117055113059,
+    "corr_with_REFMAC": 0.7310891197062576,
+    "slope_vs_REFMAC": 0.5472076718296053
+   },
+   "res_tier=1.5-2.0": {
+    "train_entries": 2665,
+    "amplitude_sd": 0.000749921263190572,
+    "corr_with_REFMAC": 0.8986652545355391,
+    "slope_vs_REFMAC": 0.6175519856121735
+   }
+  }
+ },
+ "bond_C_N_next": {
+  "overall_mse": {
+   "M0": 7.969356866570977e-05,
+   "M1": 7.82613410506013e-05,
+   "M2": 7.370869217864801e-05,
+   "M3": 7.367412043690792e-05
+  },
+  "gain_conformation_pct": 1.7971683776845748,
+  "gain_neighbors_pct": 5.712692941447082,
+  "gain_second_neighbors_pct": 0.04338084279435897,
+  "strata": {
+   "res_tier=1.0-1.5": {
+    "entries": 648,
+    "mse": {
+     "M0": 9.268362005491881e-05,
+     "M1": 9.095776106144355e-05,
+     "M2": 8.629581163302075e-05,
+     "M3": 8.626587821037382e-05
+    },
+    "gain_conformation_pct": 1.862097091646414,
+    "gain_neighbors_pct": 5.029960445718898,
+    "gain_second_neighbors_pct": 0.03229634603092526,
+    "amplitude_sd_M1_minus_M0": 0.0010113007622764144,
+    "residual_sd_M1": 0.009463768777550544
+   },
+   "res_tier=1.5-2.0": {
+    "entries": 873,
+    "mse": {
+     "M0": 6.659730014715594e-05,
+     "M1": 6.536239089193953e-05,
+     "M2": 6.0761223377357576e-05,
+     "M3": 6.0726644914610357e-05
+    },
+    "gain_conformation_pct": 1.8542932708799005,
+    "gain_neighbors_pct": 6.908940008701617,
+    "gain_second_neighbors_pct": 0.05192171855437561,
+    "amplitude_sd_M1_minus_M0": 0.0010117650710082114,
+    "residual_sd_M1": 0.008244487236935057
+   },
+   "res_tier=<=1.0": {
+    "entries": 62,
+    "mse": {
+     "M0": 0.00012833048989942033,
+     "M1": 0.0001271888139777937,
+     "M2": 0.0001244617060027293,
+     "M3": 0.0001243787509814221
+    },
+    "gain_conformation_pct": 0.8896373126304031,
+    "gain_neighbors_pct": 2.1250662856518328,
+    "gain_second_neighbors_pct": 0.06464170858555451,
+    "amplitude_sd_M1_minus_M0": 0.001020046453788049,
+    "residual_sd_M1": 0.010897155000399542
+   },
+   "program=PHENIX_post_default": {
+    "entries": 367,
+    "mse": {
+     "M0": 4.4887000891790296e-05,
+     "M1": 4.28906554963104e-05,
+     "M2": 4.1616331516579206e-05,
+     "M3": 4.160478275284216e-05
+    },
+    "gain_conformation_pct": 4.447491157389893,
+    "gain_neighbors_pct": 2.8389599536917696,
+    "gain_second_neighbors_pct": 0.025728526093524055,
+    "amplitude_sd_M1_minus_M0": 0.0010091707714859801,
+    "residual_sd_M1": 0.00627409182386292
+   },
+   "program=PHENIX_pre_default": {
+    "entries": 158,
+    "mse": {
+     "M0": 3.3612849298199947e-05,
+     "M1": 3.357201942074187e-05,
+     "M2": 2.8752227222599177e-05,
+     "M3": 2.8765705909367716e-05
+    },
+    "gain_conformation_pct": 0.12147103952969496,
+    "gain_neighbors_pct": 14.339136070802567,
+    "gain_second_neighbors_pct": -0.040099804241412525,
+    "amplitude_sd_M1_minus_M0": 0.001015644874079888,
+    "residual_sd_M1": 0.005405228873224699
+   },
+   "program=REFMAC": {
+    "entries": 723,
+    "mse": {
+     "M0": 0.00010146068733452071,
+     "M1": 0.0001000702267594914,
+     "M2": 9.371202975042921e-05,
+     "M3": 9.36623596568192e-05
+    },
+    "gain_conformation_pct": 1.3704426921975188,
+    "gain_neighbors_pct": 6.266660690065023,
+    "gain_second_neighbors_pct": 0.04895501392203523,
+    "amplitude_sd_M1_minus_M0": 0.0010118818162068721,
+    "residual_sd_M1": 0.010103943825941188
+   },
+   "program=other": {
+    "entries": 335,
+    "mse": {
+     "M0": 9.258054548823126e-05,
+     "M1": 9.101993821004907e-05,
+     "M2": 8.689855713875894e-05,
+     "M3": 8.684868601722929e-05
+    },
+    "gain_conformation_pct": 1.6856751814889335,
+    "gain_neighbors_pct": 4.451670758209175,
+    "gain_second_neighbors_pct": 0.053867819925500195,
+    "amplitude_sd_M1_minus_M0": 0.0010127836080166207,
+    "residual_sd_M1": 0.009581651044884955
+   }
+  },
+  "cross_group": {
+   "train_REFMAC->test_REFMAC": {
+    "gain_conformation_pct": 1.5661190408801962,
+    "amplitude_sd": 0.001093487247425799
+   },
+   "train_REFMAC->test_PHENIX_post_default": {
+    "gain_conformation_pct": 1.8249544647134484,
+    "amplitude_sd": 0.0010878383502229696
+   },
+   "train_PHENIX_post_default->test_REFMAC": {
+    "gain_conformation_pct": -0.4205749445172235,
+    "amplitude_sd": 0.0016642372967714384
+   },
+   "train_PHENIX_post_default->test_PHENIX_post_default": {
+    "gain_conformation_pct": 7.400010247122646,
+    "amplitude_sd": 0.0016748740298225197
+   }
+  },
+  "group_surfaces": {
+   "program=REFMAC": {
+    "train_entries": 2160,
+    "amplitude_sd": 0.0010937941920987702,
+    "corr_with_REFMAC": 1.0,
+    "slope_vs_REFMAC": 1.0000000000000009
+   },
+   "program=PHENIX_pre_default": {
+    "train_entries": 559,
+    "amplitude_sd": 0.0007696076789868788,
+    "corr_with_REFMAC": 0.8441080354717723,
+    "slope_vs_REFMAC": 0.5939252838297606
+   },
+   "program=PHENIX_post_default": {
+    "train_entries": 1121,
+    "amplitude_sd": 0.0016670811383955216,
+    "corr_with_REFMAC": 0.4421950202886884,
+    "slope_vs_REFMAC": 0.6739613202747102
+   },
+   "res_tier=<=1.0": {
+    "train_entries": 197,
+    "amplitude_sd": 0.00177317826781893,
+    "corr_with_REFMAC": 0.34078346542440996,
+    "slope_vs_REFMAC": 0.5524529562212401
+   },
+   "res_tier=1.0-1.5": {
+    "train_entries": 1891,
+    "amplitude_sd": 0.0011016599773460806,
+    "corr_with_REFMAC": 0.8685371761718733,
+    "slope_vs_REFMAC": 0.8747830741263746
+   },
+   "res_tier=1.5-2.0": {
+    "train_entries": 2665,
+    "amplitude_sd": 0.0009730210126939643,
+    "corr_with_REFMAC": 0.9123028439870364,
+    "slope_vs_REFMAC": 0.8115693459996836
+   }
+  }
+ },
+ "bond_CA_CB": {
+  "overall_mse": {
+   "M0": 0.0001528312227784719,
+   "M1": 0.00014838792095129004,
+   "M2": 0.0001482912946064011,
+   "M3": 0.00014825260079546942
+  },
+  "gain_conformation_pct": 2.907325968085994,
+  "gain_neighbors_pct": 0.0632242176253552,
+  "gain_second_neighbors_pct": 0.025318001275011274,
+  "strata": {
+   "res_tier=1.0-1.5": {
+    "entries": 648,
+    "mse": {
+     "M0": 0.00015409376377668293,
+     "M1": 0.0001490004771356566,
+     "M2": 0.00014886978180688614,
+     "M3": 0.00014875387928934788
+    },
+    "gain_conformation_pct": 3.3053165268957065,
+    "gain_neighbors_pct": 0.08481545623083563,
+    "gain_second_neighbors_pct": 0.07521557959102994,
+    "amplitude_sd_M1_minus_M0": 0.002069824951852797,
+    "residual_sd_M1": 0.012065128707346561
+   },
+   "res_tier=1.5-2.0": {
+    "entries": 873,
+    "mse": {
+     "M0": 0.0001491789843719843,
+     "M1": 0.00014538246351482336,
+     "M2": 0.00014532512877367463,
+     "M3": 0.0001453461564953222
+    },
+    "gain_conformation_pct": 2.544943493980449,
+    "gain_neighbors_pct": 0.03843352425953175,
+    "gain_second_neighbors_pct": -0.01409563266307034,
+    "amplitude_sd_M1_minus_M0": 0.002061043595002194,
+    "residual_sd_M1": 0.012209587472147175
+   },
+   "res_tier=<=1.0": {
+    "entries": 62,
+    "mse": {
+     "M0": 0.0001910615060369067,
+     "M1": 0.00018430450054106198,
+     "M2": 0.0001840106988976256,
+     "M3": 0.0001839380428921673
+    },
+    "gain_conformation_pct": 3.5365603652990645,
+    "gain_neighbors_pct": 0.15377333170378032,
+    "gain_second_neighbors_pct": 0.03802754775955544,
+    "amplitude_sd_M1_minus_M0": 0.002210129431216294,
+    "residual_sd_M1": 0.013174417535063949
+   },
+   "program=PHENIX_post_default": {
+    "entries": 367,
+    "mse": {
+     "M0": 5.1334793727283166e-05,
+     "M1": 4.547665390355015e-05,
+     "M2": 4.556103086907075e-05,
+     "M3": 4.557098569964493e-05
+    },
+    "gain_conformation_pct": 11.411636043293493,
+    "gain_neighbors_pct": -0.16436603596548674,
+    "gain_second_neighbors_pct": -0.01939197540574512,
+    "amplitude_sd_M1_minus_M0": 0.0020522561318918704,
+    "residual_sd_M1": 0.006667930884317529
+   },
+   "program=PHENIX_pre_default": {
+    "entries": 158,
+    "mse": {
+     "M0": 9.362159953828535e-05,
+     "M1": 8.955585613225934e-05,
+     "M2": 8.947033912840005e-05,
+     "M3": 8.935786708413356e-05
+    },
+    "gain_conformation_pct": 4.342740805622935,
+    "gain_neighbors_pct": 0.09134324160347064,
+    "gain_second_neighbors_pct": 0.12013471765188427,
+    "amplitude_sd_M1_minus_M0": 0.002048786354503526,
+    "residual_sd_M1": 0.009236835228465898
+   },
+   "program=REFMAC": {
+    "entries": 723,
+    "mse": {
+     "M0": 0.00022501763898022712,
+     "M1": 0.0002206297815663727,
+     "M2": 0.00022043651873285402,
+     "M3": 0.00022036551361944126
+    },
+    "gain_conformation_pct": 1.950005978971271,
+    "gain_neighbors_pct": 0.08588785945605851,
+    "gain_second_neighbors_pct": 0.03155535438668634,
+    "amplitude_sd_M1_minus_M0": 0.0020682777310969034,
+    "residual_sd_M1": 0.014900264878176124
+   },
+   "program=other": {
+    "entries": 335,
+    "mse": {
+     "M0": 0.000136155195972104,
+     "M1": 0.00013296414788628287,
+     "M2": 0.00013287255046818896,
+     "M3": 0.00013288509242181866
+    },
+    "gain_conformation_pct": 2.3436843985556868,
+    "gain_neighbors_pct": 0.06727427289126785,
+    "gain_second_neighbors_pct": -0.009211513038602365,
+    "amplitude_sd_M1_minus_M0": 0.0021022042309181196,
+    "residual_sd_M1": 0.01119774084443772
+   }
+  },
+  "cross_group": {
+   "train_REFMAC->test_REFMAC": {
+    "gain_conformation_pct": 2.0609042919961267,
+    "amplitude_sd": 0.002132597380804904
+   },
+   "train_REFMAC->test_PHENIX_post_default": {
+    "gain_conformation_pct": 9.42788895016599,
+    "amplitude_sd": 0.0021160212176491748
+   },
+   "train_PHENIX_post_default->test_REFMAC": {
+    "gain_conformation_pct": 1.0972910652474623,
+    "amplitude_sd": 0.00265002008511461
+   },
+   "train_PHENIX_post_default->test_PHENIX_post_default": {
+    "gain_conformation_pct": 14.014752507043294,
+    "amplitude_sd": 0.0026162709686599604
+   }
+  },
+  "group_surfaces": {
+   "program=REFMAC": {
+    "train_entries": 2160,
+    "amplitude_sd": 0.0021364144628196087,
+    "corr_with_REFMAC": 1.0,
+    "slope_vs_REFMAC": 1.0000000000000002
+   },
+   "program=PHENIX_pre_default": {
+    "train_entries": 559,
+    "amplitude_sd": 0.0019695102822492624,
+    "corr_with_REFMAC": 0.9542015402700434,
+    "slope_vs_REFMAC": 0.8796559738786092
+   },
+   "program=PHENIX_post_default": {
+    "train_entries": 1121,
+    "amplitude_sd": 0.0026422363041931963,
+    "corr_with_REFMAC": 0.8388777428226407,
+    "slope_vs_REFMAC": 1.0374921465099525
+   },
+   "res_tier=<=1.0": {
+    "train_entries": 197,
+    "amplitude_sd": 0.0026219378501344134,
+    "corr_with_REFMAC": 0.7919073226594592,
+    "slope_vs_REFMAC": 0.9718768615426456
+   },
+   "res_tier=1.0-1.5": {
+    "train_entries": 1891,
+    "amplitude_sd": 0.0022791133389269223,
+    "corr_with_REFMAC": 0.9716269990522324,
+    "slope_vs_REFMAC": 1.0365254928478982
+   },
+   "res_tier=1.5-2.0": {
+    "train_entries": 2667,
+    "amplitude_sd": 0.001972225267394698,
+    "corr_with_REFMAC": 0.972979966010111,
+    "slope_vs_REFMAC": 0.8982038396713472
+   }
+  }
+ }
+}

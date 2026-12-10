@@ -1,0 +1,72 @@
+{
+  "status": "PASS_RAW_GEO_COORDINATE_TARGET_AND_RESPONSE_RECOMPUTATION",
+  "sites": 76,
+  "mean_response_matrix": [
+    [
+      0.3475837921021852,
+      -0.221710238971887,
+      -0.21243181732661454
+    ],
+    [
+      -0.1649277170394191,
+      0.5259473809126866,
+      -0.274135514206287
+    ],
+    [
+      -0.18233130334077588,
+      -0.3035070193077677,
+      0.48715831748562255
+    ]
+  ],
+  "singular_values": [
+    0.796594461163828,
+    0.5676184534060542,
+    0.000525484702727146
+  ],
+  "compensated_mae_deg": 0.031830800979298246,
+  "identity_baseline_mae_deg": 0.2905498809639868,
+  "source_report_sha256": "3e57f153280e05d55bc240158645094dd457f47963f6d18d0c54143ef55ddcb1",
+  "reflection_scope": "Independent Gemmi audit: all 9 arm raw F/SIGF, filtered F/SIGF and full free flags match returned stock endpoint. Original input MTZ not present here; absolute original-input parity remains anchored to the prior native audit.",
+  "limits": [
+    "One-cycle finite response under global edits",
+    "Compensated intervention withheld from matrix fit, not independent protein validation"
+  ],
+  "mtz_checks": [
+    {
+      "arm": "aco_minus",
+      "mtz_sha256": "c8b161faf06384acad796d9d651ba580d5745bdc69ffcc1c4860cee25184c9bf"
+    },
+    {
+      "arm": "aco_plus",
+      "mtz_sha256": "d47bc2676427450f6373c143eba5d8cb596d7e5ec5952715adb82006f471745b"
+    },
+    {
+      "arm": "cacn_minus",
+      "mtz_sha256": "9764fd4d11564b9976dc9aeac362f938f12967b61eab567d381d33265d1565d4"
+    },
+    {
+      "arm": "cacn_plus",
+      "mtz_sha256": "f6e7ecfd3a9586ad6651609df3422f45b418b9727b1129d3bac275c94a422de5"
+    },
+    {
+      "arm": "compensated_minus",
+      "mtz_sha256": "e9df902320e0b7c4d330a15b471dc5458fc055f27ae9cb24772101162d9f9c7a"
+    },
+    {
+      "arm": "compensated_plus",
+      "mtz_sha256": "1885ce4157b4549809d1daaf040195592f30969ff6c89a213e88a2a8f26bfc70"
+    },
+    {
+      "arm": "ocn_minus",
+      "mtz_sha256": "f7f8e3be691425f8b8bf00b3b71cf4d95b1ae263a8193f7318e6f1b60e5c50df"
+    },
+    {
+      "arm": "ocn_plus",
+      "mtz_sha256": "836325e9bc8ffbf2c830b62b8c1c4c19f5ecf1337b08593d0a422f2b71f3c3d4"
+    },
+    {
+      "arm": "stock",
+      "mtz_sha256": "b569d2ba2dd498e83ab089330b4f198a346c9a91914e55ccda1c5bb430013461"
+    }
+  ]
+}

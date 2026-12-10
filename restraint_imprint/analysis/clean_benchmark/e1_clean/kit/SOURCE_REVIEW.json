@@ -1,0 +1,18 @@
+{
+  "original_source_sha256": "5af3196265a7307ce40cf3c36bac04e7a22ec74c4f8716320198139929310a6f",
+  "original_metadata_sha256": "bd85198d2a549d589beb51a4707b48cd3e465423bfc95f952279510cc14744d9",
+  "unchanged_math_functions": [
+    "fourier",
+    "joint_fourier",
+    "design",
+    "fit_predict",
+    "eq_pdb_mse"
+  ],
+  "changes": [
+    "Drop unused bfactor_ca input requirement",
+    "Use original frozen metadata/splits rather than re-randomizing after row loss",
+    "Verify corrected feature hash and write provenance",
+    "Require a new output directory"
+  ],
+  "E6_status": "Returned mK1itM constraints fix four phi/psi torsions only; no central omega constraint. No omega-controlled completion established."
+}

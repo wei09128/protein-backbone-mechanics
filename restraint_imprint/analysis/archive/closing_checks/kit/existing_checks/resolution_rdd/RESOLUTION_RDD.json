@@ -1,0 +1,253 @@
+{
+  "status": "EXPLORATORY_RESOLUTION_INTERACTION_COMPLETED",
+  "cutoff_build": 2155,
+  "bandwidth": 700,
+  "sample": {
+    "n_structures": 871,
+    "n_groups": 852,
+    "bootstrap_draws_requested": 1000,
+    "bootstrap_draws_valid": 997,
+    "estimate": [
+      0.19143083548815557,
+      0.1079409192221372,
+      0.08288679395176346,
+      0.4819576817512995,
+      0.09293794702741287
+    ],
+    "ci95_low": [
+      -0.14741767861119187,
+      -0.2262000559915355,
+      -0.22310422827635862,
+      -0.23872310687528464,
+      -0.24967776421178145
+    ],
+    "ci95_high": [
+      0.5056310169339856,
+      0.5547977048526989,
+      0.2632924697822814,
+      1.2693519102179411,
+      1.0946552929680147
+    ]
+  },
+  "terms": {
+    "b_composite": {
+      "le1.0": {
+        "estimate": 0.19143083548815557,
+        "ci95": [
+          -0.14741767861119187,
+          0.5056310169339856
+        ],
+        "n_structures": 34,
+        "n_groups": 34,
+        "n_left": 13,
+        "n_right": 21
+      },
+      "gt1.0_le1.5": {
+        "estimate": 0.24177789850678993,
+        "ci95": [
+          0.12856307021047142,
+          0.3890240572738147
+        ],
+        "n_structures": 371,
+        "n_groups": 365,
+        "n_left": 163,
+        "n_right": 208
+      },
+      "gt1.5_le2.0": {
+        "estimate": 0.3100645883994104,
+        "ci95": [
+          0.19275368313003885,
+          0.464267526751645
+        ],
+        "n_structures": 466,
+        "n_groups": 462,
+        "n_left": 213,
+        "n_right": 253
+      },
+      "lower_resolution_minus_atomic": {
+        "estimate": 0.11863375291125486,
+        "ci95": [
+          -0.21685910139435435,
+          0.5054230539416675
+        ]
+      }
+    },
+    "b_tau_deg": {
+      "le1.0": {
+        "estimate": 0.1079409192221372,
+        "ci95": [
+          -0.2262000559915355,
+          0.5547977048526989
+        ],
+        "n_structures": 34,
+        "n_groups": 34,
+        "n_left": 13,
+        "n_right": 21
+      },
+      "gt1.0_le1.5": {
+        "estimate": 0.10580902732747972,
+        "ci95": [
+          -0.009727793689152334,
+          0.21573490391728437
+        ],
+        "n_structures": 371,
+        "n_groups": 365,
+        "n_left": 163,
+        "n_right": 208
+      },
+      "gt1.5_le2.0": {
+        "estimate": 0.16764856916643442,
+        "ci95": [
+          0.08240424263523652,
+          0.2842607049681838
+        ],
+        "n_structures": 466,
+        "n_groups": 462,
+        "n_left": 213,
+        "n_right": 253
+      },
+      "lower_resolution_minus_atomic": {
+        "estimate": 0.059707649944297225,
+        "ci95": [
+          -0.35662344003877466,
+          0.41572492344317613
+        ]
+      }
+    },
+    "b_angle_CaCN": {
+      "le1.0": {
+        "estimate": 0.08288679395176346,
+        "ci95": [
+          -0.22310422827635862,
+          0.2632924697822814
+        ],
+        "n_structures": 34,
+        "n_groups": 34,
+        "n_left": 13,
+        "n_right": 21
+      },
+      "gt1.0_le1.5": {
+        "estimate": 0.28673713396897504,
+        "ci95": [
+          0.14688338721676863,
+          0.46471408560928795
+        ],
+        "n_structures": 371,
+        "n_groups": 365,
+        "n_left": 163,
+        "n_right": 208
+      },
+      "gt1.5_le2.0": {
+        "estimate": 0.33674622483244837,
+        "ci95": [
+          0.21107435688734982,
+          0.5080470760582962
+        ],
+        "n_structures": 466,
+        "n_groups": 462,
+        "n_left": 213,
+        "n_right": 253
+      },
+      "lower_resolution_minus_atomic": {
+        "estimate": 0.2538594308806849,
+        "ci95": [
+          0.015794814758503733,
+          0.6086852985645901
+        ]
+      }
+    },
+    "b_angle_CA_C_O": {
+      "le1.0": {
+        "estimate": 0.4819576817512995,
+        "ci95": [
+          -0.23872310687528464,
+          1.2693519102179411
+        ],
+        "n_structures": 34,
+        "n_groups": 34,
+        "n_left": 13,
+        "n_right": 21
+      },
+      "gt1.0_le1.5": {
+        "estimate": 0.32932542193988334,
+        "ci95": [
+          0.18366806208241412,
+          0.518759975796028
+        ],
+        "n_structures": 371,
+        "n_groups": 365,
+        "n_left": 163,
+        "n_right": 208
+      },
+      "gt1.5_le2.0": {
+        "estimate": 0.4059948161727781,
+        "ci95": [
+          0.2646588601544906,
+          0.5969535484875733
+        ],
+        "n_structures": 466,
+        "n_groups": 462,
+        "n_left": 213,
+        "n_right": 253
+      },
+      "lower_resolution_minus_atomic": {
+        "estimate": -0.07596286557852139,
+        "ci95": [
+          -0.8775968291317963,
+          0.7112006734737802
+        ]
+      }
+    },
+    "b_angle_CNCa": {
+      "le1.0": {
+        "estimate": 0.09293794702741287,
+        "ci95": [
+          -0.24967776421178145,
+          1.0946552929680147
+        ],
+        "n_structures": 34,
+        "n_groups": 34,
+        "n_left": 13,
+        "n_right": 21
+      },
+      "gt1.0_le1.5": {
+        "estimate": 0.24524001079082375,
+        "ci95": [
+          0.10252693820643158,
+          0.41807357220510055
+        ],
+        "n_structures": 371,
+        "n_groups": 365,
+        "n_left": 163,
+        "n_right": 208
+      },
+      "gt1.5_le2.0": {
+        "estimate": 0.3298687434259816,
+        "ci95": [
+          0.1753764635859909,
+          0.5229250931347491
+        ],
+        "n_structures": 466,
+        "n_groups": 462,
+        "n_left": 213,
+        "n_right": 253
+      },
+      "lower_resolution_minus_atomic": {
+        "estimate": 0.23693079639856873,
+        "ci95": [
+          -0.8043557020100907,
+          0.6150356063317503
+        ]
+      }
+    }
+  },
+  "source_sha256": "77580b7efed8b3afa352d1a7da99b6a8c89e10cfb38b87b88ee2ce943580ad93",
+  "script_sha256": "a03c4265894362dec34fdca819025a0167e4a841113bf116d3668aa330adc662",
+  "scope": [
+    "Common complete-composite mask",
+    "Structure-weighted regression with sequence-group bootstrap; all band parameters fitted jointly",
+    "Interactions compare effects directly; significance differences are not effect differences",
+    "Archive effects do not independently estimate controlled transmission",
+    "Small atomic-resolution sample and observational confounding remain"
+  ]
+}

@@ -1,0 +1,852 @@
+PBM arm=compensated_plus changed_rows=10368 shifts={12: 1.0, 14: -1.0}
+Starting phenix.refine
+on Fri Nov  6 17:32:05 2026 by wei
+===============================================================================
+
+Processing files:
+-------------------------------------------------------------------------------
+
+  Found model, /mnt/c/Wei/PBM/pdb_cache/4yca.pdb
+  Found miller_array, /mnt/c/Wei/PBM/pbm_restraint_4yca_pair_smoke_v3/conversion/4yca_common_flags.mtz
+  Found phil, /mnt/c/Wei/PBM/pbm_signed_4yca.2OuFay/protocol.phil
+
+Processing PHIL parameters:
+-------------------------------------------------------------------------------
+
+  Adding PHIL files:
+  ------------------
+    /mnt/c/Wei/PBM/pbm_signed_4yca.2OuFay/protocol.phil
+
+No user-defined map coefficients or files defined; will use default map
+outputs instead.
+Final processed PHIL parameters:
+-------------------------------------------------------------------------------
+  data_manager {
+    model {
+      file = "/mnt/c/Wei/PBM/pdb_cache/4yca.pdb"
+    }
+    default_model = "/mnt/c/Wei/PBM/pdb_cache/4yca.pdb"
+    phil_files = "/mnt/c/Wei/PBM/pbm_signed_4yca.2OuFay/protocol.phil"
+    default_phil = "/mnt/c/Wei/PBM/pbm_signed_4yca.2OuFay/protocol.phil"
+    miller_array {
+      file = "/mnt/c/Wei/PBM/pbm_restraint_4yca_pair_smoke_v3/conversion/4yca_common_flags.mtz"
+    }
+    fmodel {
+      xray_data {
+        r_free_flags {
+          test_flag_value = 0
+        }
+      }
+    }
+    default_miller_array = "/mnt/c/Wei/PBM/pbm_restraint_4yca_pair_smoke_v3/conversion/4yca_common_flags.mtz"
+  }
+  refinement {
+    output {
+      write_final_geo_file = True
+    }
+    electron_density_maps {
+      map_coefficients {
+        map_type = 2mFo-DFc
+        mtz_label_amplitudes = 2FOFCWT
+        mtz_label_phases = PH2FOFCWT
+        fill_missing_f_obs = True
+      }
+      map_coefficients {
+        map_type = 2mFo-DFc
+        mtz_label_amplitudes = 2FOFCWT_no_fill
+        mtz_label_phases = PH2FOFCWT_no_fill
+      }
+      map_coefficients {
+        map_type = mFo-DFc
+        mtz_label_amplitudes = FOFCWT
+        mtz_label_phases = PHFOFCWT
+      }
+      map_coefficients {
+        map_type = anomalous
+        mtz_label_amplitudes = ANOM
+        mtz_label_phases = PANOM
+      }
+      map {
+        map_type = 2mFo-DFc
+        fill_missing_f_obs = True
+      }
+      map {
+        map_type = 2mFo-DFc
+      }
+      map {
+        map_type = mFo-DFc
+      }
+    }
+    refine {
+      strategy = *individual_sites individual_sites_real_space rigid_body \
+                 individual_adp group_adp tls occupancies group_anomalous den
+    }
+    main {
+      apply_overall_isotropic_scale_to_adp = False
+      nqh_flips = False
+      number_of_macro_cycles = 1
+    }
+    target_weights {
+      fix_wxc = 1.0
+    }
+  }
+
+
+Starting job
+===============================================================================
+
+  Symmetric amino acids flipped. Time to flip 34 residue(s): 0.00s
+
+  Monomer Library directory:
+    "/home/wei/phenix-2.2.1-6174/lib/python3.11/site-packages/chem_data/mon_lib"
+  Total number of atoms: 5151
+  Number of models: 1
+  Model: ""
+    Number of chains: 6
+    Chain: "A"
+      Number of atoms: 2310
+      Number of conformers: 2
+      Conformer: "A"
+        Number of residues, atoms: 284, 2269
+          Classifications: {'peptide': 284}
+          Link IDs: {'PTRANS': 10, 'TRANS': 273}
+          Chain breaks: 1
+      Conformer: "B"
+        Number of residues, atoms: 284, 2269
+          Classifications: {'peptide': 284}
+          Link IDs: {'PTRANS': 10, 'TRANS': 273}
+          Chain breaks: 1
+          bond proxies already assigned to first conformer: 2264
+    Chain: "B"
+      Number of atoms: 2334
+      Number of conformers: 2
+      Conformer: "A"
+        Number of residues, atoms: 286, 2282
+          Classifications: {'peptide': 286}
+          Link IDs: {'PTRANS': 10, 'TRANS': 275}
+      Conformer: "B"
+        Number of residues, atoms: 286, 2282
+          Classifications: {'peptide': 286}
+          Link IDs: {'PTRANS': 10, 'TRANS': 275}
+          bond proxies already assigned to first conformer: 2264
+    Chain: "A"
+      Number of atoms: 48
+      Number of conformers: 1
+      Conformer: ""
+        Number of residues, atoms: 1, 48
+          Unusual residues: {'NDP': 1}
+          Classifications: {'undetermined': 1}
+    Chain: "B"
+      Number of atoms: 48
+      Number of conformers: 1
+      Conformer: ""
+        Number of residues, atoms: 1, 48
+          Unusual residues: {'NDP': 1}
+          Classifications: {'undetermined': 1}
+    Chain: "A"
+      Number of atoms: 195
+      Number of conformers: 1
+      Conformer: ""
+        Number of residues, atoms: 195, 195
+          Classifications: {'water': 195}
+          Link IDs: {None: 194}
+    Chain: "B"
+      Number of atoms: 216
+      Number of conformers: 1
+      Conformer: ""
+        Number of residues, atoms: 216, 216
+          Classifications: {'water': 216}
+          Link IDs: {None: 215}
+  Time building chain proxies: 1.43, per 1000 atoms: 0.28
+  Number of scatterers: 5151
+  At special positions: 0
+  Unit cell: (42.18, 85.21, 177.06, 90, 90, 90)
+  Space group: P 21 21 21 (No. 19)
+  Number of sites at special positions: 0
+  Number of scattering types: 5
+    Type Number    sf(0)
+     S      17     16.00
+     P       6     15.00
+     O    1309      8.00
+     N     805      7.00
+     C    3014      6.00
+    sf(0) = scattering factor at diffraction angle 0.
+
+  Number of disulfides: simple=0, symmetry=0
+
+  Automatic linking
+    Parameters for automatic linking
+      Linking & cutoffs
+        Metal                : Auto  - 3.00
+        Amino acid           : True  - 1.90
+        Carbohydrate         : True  - 1.99
+        Ligands              : True  - 1.99
+        Small molecules      : False - 1.98
+        Amino acid - RNA/DNA : False
+      
+  Number of custom bonds: simple=0, symmetry=0
+  Time building additional restraints: 0.36
+  Conformation dependent library (CDL) restraints added in 261.1 milliseconds
+  
+  Adding C-beta torsion restraints...
+  Number of C-beta restraints generated:  1110
+
+  Time building geometry restraints manager: 0.74 seconds
+
+  NOTE: a complete listing of the restraints can be obtained by requesting
+        output of .geo file.
+
+  Histogram of bond lengths:
+        1.16 -     1.30: 772
+        1.30 -     1.43: 1249
+        1.43 -     1.56: 2796
+        1.56 -     1.69: 18
+        1.69 -     1.83: 25
+  Bond restraints: 4860
+  Sorted by residual:
+  bond pdb=" C   ILE A 179 "
+       pdb=" O   ILE A 179 "
+    ideal  model  delta    sigma   weight residual
+    1.237  1.163  0.074 1.12e-02 7.97e+03 4.34e+01
+  bond pdb=" O2B NDP B 800 "
+       pdb=" P2B NDP B 800 "
+    ideal  model  delta    sigma   weight residual
+    1.833  1.612  0.221 3.80e-02 6.93e+02 3.38e+01
+  bond pdb=" O2B NDP A 800 "
+       pdb=" P2B NDP A 800 "
+    ideal  model  delta    sigma   weight residual
+    1.833  1.614  0.219 3.80e-02 6.93e+02 3.31e+01
+  bond pdb=" O5D NDP A 800 "
+       pdb=" PN  NDP A 800 "
+    ideal  model  delta    sigma   weight residual
+    1.757  1.608  0.149 3.50e-02 8.16e+02 1.81e+01
+  bond pdb=" O5D NDP B 800 "
+       pdb=" PN  NDP B 800 "
+    ideal  model  delta    sigma   weight residual
+    1.757  1.610  0.147 3.50e-02 8.16e+02 1.77e+01
+  ... (remaining 4855 not shown)
+
+  Histogram of bond angle deviations from ideal:
+        0.00 -     3.93: 6596
+        3.93 -     7.86: 58
+        7.86 -    11.78: 11
+       11.78 -    15.71: 1
+       15.71 -    19.64: 5
+  Bond angle restraints: 6671
+  Sorted by residual:
+  angle pdb=" C5B NDP A 800 "
+        pdb=" O5B NDP A 800 "
+        pdb=" PA  NDP A 800 "
+      ideal   model   delta    sigma   weight residual
+     103.84  123.13  -19.29 1.91e+00 2.73e-01 1.01e+02
+  angle pdb=" C5B NDP B 800 "
+        pdb=" O5B NDP B 800 "
+        pdb=" PA  NDP B 800 "
+      ideal   model   delta    sigma   weight residual
+     103.84  120.67  -16.83 1.91e+00 2.73e-01 7.73e+01
+  angle pdb=" PA  NDP A 800 "
+        pdb=" O3  NDP A 800 "
+        pdb=" PN  NDP A 800 "
+      ideal   model   delta    sigma   weight residual
+     107.74  123.81  -16.07 1.95e+00 2.62e-01 6.77e+01
+  angle pdb=" PA  NDP B 800 "
+        pdb=" O3  NDP B 800 "
+        pdb=" PN  NDP B 800 "
+      ideal   model   delta    sigma   weight residual
+     107.74  123.37  -15.63 1.95e+00 2.62e-01 6.40e+01
+  angle pdb=" C5D NDP A 800 "
+        pdb=" O5D NDP A 800 "
+        pdb=" PN  NDP A 800 "
+      ideal   model   delta    sigma   weight residual
+     104.93  124.57  -19.64 2.66e+00 1.41e-01 5.45e+01
+  ... (remaining 6666 not shown)
+
+  Histogram of dihedral angle deviations from ideal:
+        0.00 -    29.99: 2800
+       29.99 -    59.99: 75
+       59.99 -    89.98: 18
+       89.98 -   119.98: 2
+      119.98 -   149.97: 1
+  Dihedral angle restraints: 2896
+    sinusoidal: 1150
+      harmonic: 1746
+  Sorted by residual:
+  dihedral pdb=" CB BGLU A 287 "
+           pdb=" CG BGLU A 287 "
+           pdb=" CD BGLU A 287 "
+           pdb=" OE1BGLU A 287 "
+      ideal   model   delta sinusoidal    sigma   weight residual
+       0.00  149.97 -149.97     1      3.00e+01 1.11e-03 1.99e+01
+  dihedral pdb=" CA  ALA B  95 "
+           pdb=" C   ALA B  95 "
+           pdb=" N   GLN B  96 "
+           pdb=" CA  GLN B  96 "
+      ideal   model   delta  harmonic     sigma   weight residual
+    -180.00 -160.11  -19.89     0      5.00e+00 4.00e-02 1.58e+01
+  dihedral pdb=" CA BASP B 269 "
+           pdb=" CB BASP B 269 "
+           pdb=" CG BASP B 269 "
+           pdb=" OD1BASP B 269 "
+      ideal   model   delta sinusoidal    sigma   weight residual
+      70.00  136.33  -66.33     1      2.00e+01 2.50e-03 1.44e+01
+  ... (remaining 2893 not shown)
+
+  Histogram of chiral volume deviations from ideal:
+       0.000 -    0.067: 626
+       0.067 -    0.134: 121
+       0.134 -    0.201: 27
+       0.201 -    0.268: 2
+       0.268 -    0.335: 1
+  Chirality restraints: 777
+  Sorted by residual:
+  chirality pdb=" CB  ILE A 179 "
+            pdb=" CA  ILE A 179 "
+            pdb=" CG1 ILE A 179 "
+            pdb=" CG2 ILE A 179 "
+    both_signs  ideal   model   delta    sigma   weight residual
+      False      2.64    2.31    0.34 2.00e-01 2.50e+01 2.81e+00
+  chirality pdb=" CA BARG A 208 "
+            pdb=" N   ARG A 208 "
+            pdb=" C   ARG A 208 "
+            pdb=" CB BARG A 208 "
+    both_signs  ideal   model   delta    sigma   weight residual
+      False      2.51    2.27    0.24 2.00e-01 2.50e+01 1.40e+00
+  chirality pdb=" CA  ILE A 117 "
+            pdb=" N   ILE A 117 "
+            pdb=" C   ILE A 117 "
+            pdb=" CB  ILE A 117 "
+    both_signs  ideal   model   delta    sigma   weight residual
+      False      2.43    2.65   -0.22 2.00e-01 2.50e+01 1.18e+00
+  ... (remaining 774 not shown)
+
+  Planarity restraints: 854
+  Sorted by residual:
+                                 delta    sigma   weight rms_deltas residual
+  plane pdb=" C   ARG A 208 "   -0.060 2.00e-02 2.50e+03   3.46e-02 1.20e+01
+        pdb=" O   ARG A 208 "    0.023 2.00e-02 2.50e+03
+        pdb=" CA AARG A 208 "    0.017 2.00e-02 2.50e+03
+        pdb=" N   VAL A 209 "    0.020 2.00e-02 2.50e+03
+                                 delta    sigma   weight rms_deltas residual
+  plane pdb=" C   ARG A 208 "   -0.056 2.00e-02 2.50e+03   3.25e-02 1.06e+01
+        pdb=" O   ARG A 208 "    0.022 2.00e-02 2.50e+03
+        pdb=" CA BARG A 208 "    0.016 2.00e-02 2.50e+03
+        pdb=" N   VAL A 209 "    0.018 2.00e-02 2.50e+03
+                                 delta    sigma   weight rms_deltas residual
+  plane pdb=" C   GLY B   9 "   -0.027 5.00e-02 4.00e+02   4.07e-02 2.65e+00
+        pdb=" N   PRO B  10 "    0.070 5.00e-02 4.00e+02
+        pdb=" CA BPRO B  10 "   -0.021 5.00e-02 4.00e+02
+        pdb=" CD BPRO B  10 "   -0.022 5.00e-02 4.00e+02
+  ... (remaining 851 not shown)
+
+  Histogram of nonbonded interaction distances:
+        2.21 -     2.75: 733
+        2.75 -     3.28: 5612
+        3.28 -     3.82: 10366
+        3.82 -     4.36: 13294
+        4.36 -     4.90: 20182
+  Nonbonded interactions: 50187
+  Sorted by model distance:
+  nonbonded pdb=" NH1 ARG B 200 "
+            pdb=" OD1 ASP B 223 "
+     model   vdw
+     2.207 3.120
+  nonbonded pdb=" O   HOH B 990 "
+            pdb=" O   HOH B1104 "
+     model   vdw
+     2.215 3.040
+  nonbonded pdb=" O   HOH A1075 "
+            pdb=" O   HOH A1088 "
+     model   vdw
+     2.242 3.040
+  nonbonded pdb=" O   HOH A1086 "
+            pdb=" O   HOH A1090 "
+     model   vdw
+     2.258 3.040
+  nonbonded pdb=" O   HOH A 989 "
+            pdb=" O   HOH A 995 "
+     model   vdw
+     2.258 3.040
+  ... (remaining 50182 not shown)
+
+  NOTE: a complete listing of the restraints can be obtained by requesting
+        output of .geo file.
+
+============================== Scattering factors =============================
+
+
+                ----------X-ray scattering dictionary----------                
+
+Number of scattering types: 5
+  Type Number    sf(0)   Gaussians
+   S      17     15.96       2
+   P       6     14.95       2
+   O    1309      7.97       2
+   N     805      6.97       2
+   C    3014      5.97       2
+  sf(0) = scattering factor at diffraction angle 0.
+
+========================== Anomalous scatterer groups =========================
+
+All atoms refined with f_prime=0 and f_double_prime=0.
+
+====================== Modifying start model if requested =====================
+
+*******************************************************************************
+Automatic adjustment:
+  hydrogens.refine=riding
+*******************************************************************************
+
+n_use            =  5151
+n_use_u_iso      =  507
+n_use_u_aniso    =  4644
+n_grad_site      =  0
+n_grad_u_iso     =  0
+n_grad_u_aniso   =  0
+n_grad_occupancy =  0
+n_grad_fp        =  0
+n_grad_fdp       =  0
+total number of scatterers =  5151
+
+================== Extract refinement strategy and selections =================
+
+Refinement flags and selection counts:
+  individual_sites       =  True (5151 atoms)
+  torsion_angles         = False (0 atoms)
+  rigid_body             = False (0 atoms in 0 groups)
+  individual_adp         = False (iso = 0 aniso = 0)
+  group_adp              = False (0 atoms in 0 groups)
+  tls                    = False (0 atoms in 0 groups)
+  occupancies            = False (0 atoms)
+  group_anomalous        = False
+
+============================ Non-default parameters ===========================
+
+A complete record of all parameters was written to the .eff file above.
+Below are only the non-defaults.
+
+#phil __ON__
+refinement {
+  output {
+    write_final_geo_file = True
+  }
+  electron_density_maps {
+    map_coefficients {
+      map_type = "2mFo-DFc"
+      mtz_label_amplitudes = "2FOFCWT"
+      mtz_label_phases = "PH2FOFCWT"
+      fill_missing_f_obs = True
+    }
+    map_coefficients {
+      map_type = "2mFo-DFc"
+      mtz_label_amplitudes = "2FOFCWT_no_fill"
+      mtz_label_phases = "PH2FOFCWT_no_fill"
+    }
+    map_coefficients {
+      map_type = "mFo-DFc"
+      mtz_label_amplitudes = "FOFCWT"
+      mtz_label_phases = "PHFOFCWT"
+    }
+    map_coefficients {
+      map_type = "anomalous"
+      mtz_label_amplitudes = "ANOM"
+      mtz_label_phases = "PANOM"
+    }
+    map {
+      map_type = "2mFo-DFc"
+      fill_missing_f_obs = True
+    }
+    map {
+      map_type = "2mFo-DFc"
+    }
+    map {
+      map_type = "mFo-DFc"
+    }
+  }
+  refine {
+    strategy = *individual_sites individual_sites_real_space rigid_body \
+               individual_adp group_adp tls occupancies group_anomalous den
+  }
+  main {
+    apply_overall_isotropic_scale_to_adp = False
+    nqh_flips = False
+    number_of_macro_cycles = 1
+  }
+  hydrogens {
+    refine = individual *riding Auto
+  }
+  target_weights {
+    fix_wxc = 1
+  }
+}
+output {
+  prefix = "4yca_refine"
+  serial = 1
+  target_output_format = None *pdb mmcif
+}
+#phil __OFF__
+
+
+   ----------structure factors based statistics (before refinement)----------  
+
+
+                         ----------X-ray data----------                        
+
+|--(resolution: 1.80 - 44.26 A, n_refl.=59844 (all), 3.49  % free)------------|
+|                                                                             |
+| r_work= 0.3228 r_free= 0.2988 coordinate error (max.-lik. estimate): 0.04 A |
+|                                                                             |
+| normalized target function (ml) (work): 5.354279                            |
+| target function (ml) not normalized (work): 309252.431906                   |
+| target function (ml) not normalized (free): 11324.911927                    |
+|-----------------------------------------------------------------------------|
+
+|-----------------------------------------------------------------------------|
+| Bin     Resolution   Compl.  No. Refl.    R-factors          Targets        |
+|number     range              work test   work   test        work        test|
+|  1:   44.26 -    4.45 1.00   4136  150 0.3665 0.4055      7.0129      6.8265|
+|  2:    4.45 -    3.53 1.00   3927  141 0.2721 0.2399      6.2888      6.4183|
+|  3:    3.53 -    3.08 1.00   3912  142 0.3083 0.2689      5.8817      5.9769|
+|  4:    3.08 -    2.80 1.00   3864  139 0.3069 0.2898      5.6683      5.7848|
+|  5:    2.80 -    2.60 1.00   3882  141 0.3022 0.2757      5.4767      5.6329|
+|  6:    2.60 -    2.45 1.00   3833  138 0.3083 0.2638      5.3183      5.3748|
+|  7:    2.45 -    2.32 1.00   3838  138 0.3151 0.2504      5.2191      5.2937|
+|  8:    2.32 -    2.22 1.00   3798  137 0.3308 0.2888      5.1269      5.3074|
+|  9:    2.22 -    2.14 1.00   3836  139 0.3455 0.3213      5.0742      5.2601|
+| 10:    2.14 -    2.06 1.00   3826  138 0.3564 0.2971       5.017      5.0591|
+| 11:    2.06 -    2.00 1.00   3793  137 0.3551 0.3305      4.9342      5.0928|
+| 12:    2.00 -    1.94 1.00   3803  138 0.3518 0.3096      4.8756      4.9557|
+| 13:    1.94 -    1.89 1.00   3806  136 0.3420 0.3101      4.7896      4.8751|
+| 14:    1.89 -    1.85 1.00   3779  137 0.3460 0.3138       4.716      4.7273|
+| 15:    1.85 -    1.80 0.97   3725  135 0.3615 0.3496       4.704      4.6516|
+|-----------------------------------------------------------------------------|
+
+|-----------------------------------------------------------------------------|
+|R-free likelihood based estimates for figures of merit, absolute phase error,|
+|and distribution parameters alpha and beta (Acta Cryst. (1995). A51, 880-887)|
+|                                                                             |
+| Bin     Resolution      No. Refl.   FOM  Phase Scale    Alpha        Beta   |
+|  #        range        work  test        error factor                       |
+|  1:   44.26 -    4.45  4136   150  0.65  38.57   0.68     0.63     130509.54|
+|  2:    4.45 -    3.53  3927   141  0.83  23.85   1.30     0.95      62966.06|
+|  3:    3.53 -    3.08  3912   142  0.87  19.62   1.37     1.11      24348.81|
+|  4:    3.08 -    2.80  3864   139  0.86  21.03   1.36     1.11      15733.68|
+|  5:    2.80 -    2.60  3882   141  0.86  20.74   1.35     1.09      10630.26|
+|  6:    2.60 -    2.45  3833   138  0.87  20.38   1.37     1.10       7665.98|
+|  7:    2.45 -    2.32  3838   138  0.87  20.41   1.37     1.12       6125.26|
+|  8:    2.32 -    2.22  3798   137  0.87  20.35   1.41     1.14       5259.53|
+|  9:    2.22 -    2.14  3836   139  0.86  21.24   1.44     1.15       4701.20|
+| 10:    2.14 -    2.06  3826   138  0.84  22.95   1.45     1.16       4061.79|
+| 11:    2.06 -    2.00  3793   137  0.84  23.61   1.44     1.13       3583.75|
+| 12:    2.00 -    1.94  3803   138  0.83  24.81   1.40     1.11       3096.79|
+| 13:    1.94 -    1.89  3806   136  0.80  27.58   1.33     1.05       2752.57|
+| 14:    1.89 -    1.85  3779   137  0.77  30.14   1.31     0.97       2493.10|
+| 15:    1.85 -    1.80  3725   135  0.74  33.41   1.21     0.84       2368.24|
+|alpha:            min =        0.63 max =            1.16 mean =         1.04|
+|beta:             min =     2368.24 max =       130509.54 mean =     19822.39|
+|figures of merit: min =        0.00 max =            1.00 mean =         0.82|
+|phase err.(work): min =        0.00 max =           89.99 mean =        24.62|
+|phase err.(test): min =        0.00 max =           89.98 mean =        24.98|
+|-----------------------------------------------------------------------------|
+
+        ----------Initial model statistics (before refinement)----------       
+
+
+  Geometry Restraints Library: GeoStd + Monomer Library + CDL v1.2
+  Deviations from Ideal Values - rmsd, rmsZ for bonds and angles.
+    Bond      :  0.011   0.221   4860  Z= 0.527
+    Angle     :  1.422  19.638   6671  Z= 0.928
+    Chirality :  0.056   0.335    777
+    Planarity :  0.004   0.041    854
+    Dihedral  : 15.397 149.971   1786
+    Min Nonbonded Distance : 2.207
+  
+  Molprobity Statistics.
+    All-atom Clashscore : 3.28
+    Ramachandran Plot:
+      Outliers :  0.00 %
+      Allowed  :  3.37 %
+      Favored  : 96.63 %
+    Rotamer:
+      Outliers :  0.39 %
+      Allowed  :  4.48 %
+      Favored  : 95.13 %
+    Cbeta Deviations :  0.00 %
+    Peptide Plane:
+      Cis-proline     : 0.00 %
+      Cis-general     : 0.00 %
+      Twisted Proline : 0.00 %
+      Twisted General : 0.00 %
+  
+  Rama-Z values with (uncertainties):
+  Interpretation: poor |Rama-Z| > 3; suspicious 2 < |Rama-Z| < 3; good |Rama-Z| < 2.
+  Scores below are scaled independently, so they are not related in a simple way.
+    whole: -0.45 (0.32), residues: 582
+    helix: -0.41 (0.27), residues: 289
+    sheet: -0.22 (0.50), residues: 99
+    loop :  0.23 (0.41), residues: 194
+  
+  Max deviation from planes:
+     Type  MaxDev  MeanDev LineInFile
+   ARG   0.005   0.001   ARG A 143 
+   TYR   0.020   0.003   TYR B 283 
+   PHE   0.009   0.002   PHE A 279 
+   TRP   0.020   0.004   TRP B 167 
+   HIS   0.004   0.001   HIS A 191 
+  
+  
+  
+  Details of bonding type rmsd/Z
+    covalent geometry    : bond        0.01136 /  0.53 ( 4860)
+    covalent geometry    : angle       1.42177 /  0.93 ( 6671)
+
+ Individual atomic B
+                min    max   mean <Bi,j>   iso aniso
+   Overall:   12.65  90.58  30.15   4.37   507  4644
+   Protein:   12.65  90.58  29.42   4.37     0  4644
+   Water:     16.01  67.54  39.19    N/A   411     0
+   Other:     17.56  85.00  26.94    N/A    96     0
+   Chain  A:  12.84  90.58  31.08    N/A   243  2310
+   Chain  B:  12.65  80.79  29.23    N/A   264  2334
+   Histogram:
+       Values      Number of atoms
+    12.65 - 20.44      1112
+    20.44 - 28.23      1667
+    28.23 - 36.03      1101
+    36.03 - 43.82       635
+    43.82 - 51.61       301
+    51.61 - 59.41       158
+    59.41 - 67.20       102
+    67.20 - 74.99        49
+    74.99 - 82.79        21
+    82.79 - 90.58         5
+
+|-Occupancies statistics------------------------------------------------------|
+| occupancies: max = 1.00   min = 0.50   number of occupancies < 0.1 = 0      |
+|-----------------------------------------------------------------------------|
+
+=================== Write initial parameters into .eff file ===================
+
+
+
+*********************** REFINEMENT MACRO_CYCLE 1 OF 1 *************************
+
+|--(resolution: 1.80 - 44.26 A, n_refl.=59844 (all), 3.49  % free)------------|
+|                                                                             |
+| r_work= 0.3228 r_free= 0.2988 coordinate error (max.-lik. estimate): 0.04 A |
+|                                                                             |
+| normalized target function (ml) (work): 5.354279                            |
+| target function (ml) not normalized (work): 309252.431906                   |
+| target function (ml) not normalized (free): 11324.911927                    |
+|-----------------------------------------------------------------------------|
+
+=========================== Bulk-solvent and scaling ==========================
+
+
+============================= updating all scales =============================
+
+                   start: r(all,work,free)=0.3216 0.3228 0.2988 n_refl.: 59844
+       re-set all scales: r(all,work,free)=0.3216 0.3228 0.2988 n_refl.: 59844
+         remove outliers: r(all,work,free)=0.3216 0.3228 0.2988 n_refl.: 59844
+bulk-solvent and scaling: r(all,work,free)=0.1764 0.1751 0.2112 n_refl.: 59844
+         remove outliers: r(all,work,free)=0.1764 0.1751 0.2112 n_refl.: 59844
+
+bulk-solvent scaling B-values (mode: fast):
+  b_isotropic: -1.5134
+
+ ======================== Statistics in resolution bins ======================== 
+
+Total model structure factor:
+  F_model = k_total * (F_calc + k_mask * F_mask)
+
+    k_total = k_isotropic * k_anisotropic
+   Resolution    Compl Nwork Nfree R_work    <Fobs>  <Fmodel> kiso   kani kmask
+ 44.265-16.326   93.46    96     4 0.2989   733.951   703.103 1.316 1.012 0.340
+ 16.294-12.917  100.00    96     4 0.2116   711.931   676.116 1.120 1.013 0.332
+ 12.894-10.219  100.00   187     6 0.1530   773.989   753.520 1.120 1.014 0.330
+ 10.200-8.075   100.00   362    13 0.1221   812.869   808.001 1.147 1.013 0.330
+  8.066-6.390   100.00   719    27 0.1727   534.538   522.733 1.149 1.013 0.330
+  6.388-5.057   100.00  1386    49 0.1687   535.508   524.404 1.178 1.011 0.300
+  5.056-4.001   100.00  2764   100 0.1310   707.305   698.191 1.287 1.009 0.300
+  4.001-3.166   100.00  5460   197 0.1516   559.865   548.062 1.359 1.005 0.140
+  3.166-2.506   100.00 10894   394 0.1765   322.446   315.255 1.361 0.999 0.030
+  2.506-1.983    99.97 21754   785 0.1817   192.936   186.852 1.446 0.988 0.000
+  1.983-1.803    99.21 14040   507 0.2664   107.865    99.654 1.334 0.977 0.000
+
+  Approximation of k_total with k_overall*exp(-b_overall*s**2/4)
+    k_overall=1.3028   b_overall=-0.7998 
+
+============================ Set refinement target ============================
+
+  using refinement target ml 
+
+
+============================= Setup riding H model ============================
+
+  Before: r_work=0.1751 r_free=0.2112
+  After: r_work=0.1751 r_free=0.2112
+
+==================== Compute data/restraints target weights ===================
+
+|-----------------------------------------------------------------------------|
+| XYZ refinement: T = Eexperimental * wxc * wxc_scale + Echem * wc            |
+| wxc = 1.000000              wxc_scale = 1.000            wc = 1.000         |
+|                                                                             |
+| ADP refinement: T = Eexperimental * wxu * wxu_scale + Eadp  * wu            |
+| wxu = 1.000000              wxu_scale = 1.000            wu = 0.000         |
+|-----------------------------------------------------------------------------|
+
+
+====================== XYZ individual (reciprocal space) ======================
+
+Weight selection criteria:
+  R_free deviation:  0.0000
+  R_free-R_work gap: 5.0000
+  Bond RMSD:         0.0200
+  Angle RMSD:        2.5000
+
+ R-FACTORS             RMSD           CLASH  RAMA  ROTA CBET WEIGHT
+ work   free   delta   bonds   angl
+ 0.1764 0.2089 0.0325  0.005   0.7    2.5   0.0   0.4    0   1.000
+
+Number of minimizer iterations: 25 (28 function evaluations)
+
+                         ----------X-ray data----------                        
+
+|--(resolution: 1.80 - 44.26 A, n_refl.=59844 (all), 3.49  % free)------------|
+|                                                                             |
+| r_work= 0.1764 r_free= 0.2089 coordinate error (max.-lik. estimate): 0.19 A |
+|                                                                             |
+| normalized target function (ml) (work): 5.374042                            |
+| target function (ml) not normalized (work): 310393.941707                   |
+| target function (ml) not normalized (free): 11454.531853                    |
+|-----------------------------------------------------------------------------|
+
+|-----------------------------------------------------------------------------|
+| Bin     Resolution   Compl.  No. Refl.    R-factors          Targets        |
+|number     range              work test   work   test        work        test|
+|  1:   44.26 -    4.45 1.00   4136  150 0.1560 0.1692      6.2071      6.2722|
+|  2:    4.45 -    3.53 1.00   3927  141 0.1414 0.1669      6.1385      6.3691|
+|  3:    3.53 -    3.08 1.00   3912  142 0.1665 0.2010      6.0011      6.0967|
+|  4:    3.08 -    2.80 1.00   3864  139 0.1824 0.2229      5.8097      5.9089|
+|  5:    2.80 -    2.60 1.00   3882  141 0.1768 0.2431      5.5947      5.7457|
+|  6:    2.60 -    2.45 1.00   3833  138 0.1760 0.2041      5.4393      5.5012|
+|  7:    2.45 -    2.32 1.00   3838  138 0.1759 0.1909       5.316      5.4085|
+|  8:    2.32 -    2.22 1.00   3798  137 0.1670 0.2177      5.2187      5.4394|
+|  9:    2.22 -    2.14 1.00   3836  139 0.1744 0.2460      5.1541      5.3857|
+| 10:    2.14 -    2.06 1.00   3826  138 0.1910 0.2145      5.0863      5.1555|
+| 11:    2.06 -    2.00 1.00   3793  137 0.2023 0.2717      5.0123      5.2121|
+| 12:    2.00 -    1.94 1.00   3803  138 0.2317 0.2580      4.9847      5.1009|
+| 13:    1.94 -    1.89 1.00   3806  136 0.2441 0.2687       4.876      4.9768|
+| 14:    1.89 -    1.85 1.00   3779  137 0.2539 0.2664      4.8053      4.8293|
+| 15:    1.85 -    1.80 0.97   3725  135 0.3275 0.3618      4.8277      4.8235|
+|-----------------------------------------------------------------------------|
+
+|-----------------------------------------------------------------------------|
+|R-free likelihood based estimates for figures of merit, absolute phase error,|
+|and distribution parameters alpha and beta (Acta Cryst. (1995). A51, 880-887)|
+|                                                                             |
+| Bin     Resolution      No. Refl.   FOM  Phase Scale    Alpha        Beta   |
+|  #        range        work  test        error factor                       |
+|  1:   44.26 -    4.45  4136   150  0.90  14.28   1.00     0.99      32337.56|
+|  2:    4.45 -    3.53  3927   141  0.93  12.34   1.00     1.00      30446.04|
+|  3:    3.53 -    3.08  3912   142  0.90  16.48   1.00     1.01      25987.77|
+|  4:    3.08 -    2.80  3864   139  0.87  19.85   1.02     0.98      19500.17|
+|  5:    2.80 -    2.60  3882   141  0.87  19.33   0.98     0.96      13338.81|
+|  6:    2.60 -    2.45  3833   138  0.88  18.91   0.99     0.96       9518.18|
+|  7:    2.45 -    2.32  3838   138  0.88  19.19   1.02     0.98       7668.51|
+|  8:    2.32 -    2.22  3798   137  0.88  19.12   1.02     0.99       6665.79|
+|  9:    2.22 -    2.14  3836   139  0.87  19.66   1.01     0.98       5808.00|
+| 10:    2.14 -    2.06  3826   138  0.86  21.20   0.99     0.95       4955.28|
+| 11:    2.06 -    2.00  3793   137  0.86  21.19   0.95     0.94       4371.19|
+| 12:    2.00 -    1.94  3803   138  0.84  23.62   1.03     0.96       3816.34|
+| 13:    1.94 -    1.89  3806   136  0.81  26.09   1.05     0.97       3420.76|
+| 14:    1.89 -    1.85  3779   137  0.79  28.51   1.00     0.90       3205.81|
+| 15:    1.85 -    1.80  3725   135  0.74  32.94   0.90     0.77       3331.96|
+|alpha:            min =        0.77 max =            1.01 mean =         0.96|
+|beta:             min =     3205.81 max =        32337.56 mean =     11828.89|
+|figures of merit: min =        0.00 max =            1.00 mean =         0.86|
+|phase err.(work): min =        0.00 max =           90.00 mean =        20.76|
+|phase err.(test): min =        0.00 max =           89.65 mean =        21.07|
+|-----------------------------------------------------------------------------|
+
+==================================== Final ====================================
+
+
+============================= updating all scales =============================
+
+                   start: r(all,work,free)=0.1775 0.1764 0.2089 n_refl.: 59844
+       re-set all scales: r(all,work,free)=0.3215 0.3227 0.2956 n_refl.: 59844
+         remove outliers: r(all,work,free)=0.3215 0.3227 0.2956 n_refl.: 59844
+bulk-solvent and scaling: r(all,work,free)=0.1777 0.1765 0.2092 n_refl.: 59844
+         remove outliers: r(all,work,free)=0.1777 0.1765 0.2092 n_refl.: 59844
+
+bulk-solvent scaling B-values (mode: fast):
+  b_isotropic: -1.2935
+
+ ======================== Statistics in resolution bins ======================== 
+
+Total model structure factor:
+  F_model = k_total * (F_calc + k_mask * F_mask)
+
+    k_total = k_isotropic * k_anisotropic
+   Resolution    Compl Nwork Nfree R_work    <Fobs>  <Fmodel> kiso   kani kmask
+ 44.265-16.326   93.46    96     4 0.3036   733.951   699.480 1.331 1.007 0.340
+ 16.294-12.917  100.00    96     4 0.2146   711.931   636.826 1.060 1.008 0.331
+ 12.894-10.219  100.00   187     6 0.1554   773.989   751.015 1.124 1.009 0.330
+ 10.200-8.075   100.00   362    13 0.1269   812.869   807.633 1.158 1.009 0.330
+  8.066-6.390   100.00   719    27 0.1734   534.538   525.399 1.161 1.009 0.314
+  6.388-5.057   100.00  1386    49 0.1697   535.508   525.723 1.182 1.008 0.295
+  5.056-4.001   100.00  2764   100 0.1321   707.305   697.925 1.284 1.007 0.290
+  4.001-3.166   100.00  5460   197 0.1546   559.865   548.076 1.362 1.005 0.150
+  3.166-2.506   100.00 10894   394 0.1795   322.446   315.709 1.360 1.002 0.010
+  2.506-1.983    99.97 21754   785 0.1819   192.936   186.447 1.430 0.996 0.000
+  1.983-1.803    99.21 14040   507 0.2630   107.865    99.892 1.321 0.990 0.000
+
+  Approximation of k_total with k_overall*exp(-b_overall*s**2/4)
+    k_overall=1.3001   b_overall=-0.8466 
+
+================= overall refinement statistics: step by step =================
+
+****************** REFINEMENT STATISTICS STEP BY STEP ******************
+leading digit, like 1_, means number of macro-cycle                     
+0    : statistics at the very beginning when nothing is done yet        
+1_bss: bulk solvent correction and/or (anisotropic) scaling             
+1_xyz: refinement of coordinates                                        
+------------------------------------------------------------------------
+ stage r-work r-free bonds angles b_min b_max b_ave n_water shift
+      0    : 0.3228 0.2988 0.011  1.422  12.6  90.6  30.2 411      0.000
+      1_bss: 0.1751 0.2112 0.011  1.422  12.6  90.6  30.2 411      0.000
+1_settarget: 0.1751 0.2112 0.011  1.422  12.6  90.6  30.2 411      0.000
+    1_setrh: 0.1751 0.2112 0.011  1.422  12.6  90.6  30.2 411      0.000
+   1_weight: 0.1751 0.2112 0.011  1.422  12.6  90.6  30.2 411      0.000
+   1_xyzrec: 0.1764 0.2089 0.005  0.709  12.6  90.6  30.2 411      0.036
+        end: 0.1765 0.2092 0.005  0.709  12.6  90.6  30.2 411      0.036
+------------------------------------------------------------------------
+
+============================== Exporting results ==============================
+
+
+Writing refined structure to CIF file:
+  /mnt/c/Wei/PBM/pbm_signed_4yca.2OuFay/compensated_plus/4yca_refine_001.cif
+Writing default parameters for subsequent refinement:
+  /mnt/c/Wei/PBM/pbm_signed_4yca.2OuFay/compensated_plus/4yca_refine_002.def
+
+Timing summary:
+  Write initial files (write_before_run_outputs): 2.4200
+  Refinement macro-cycles (run)                 : 63.5600
+  Write final files (write_after_run_outputs)   : 36.6500
+  Total                                         : 102.6300
+Total CPU time: 2.08 minutes
+
+=========================== phenix.refine: finished ===========================
+
+# Date 2026-11-06 Time 17:34:29 CST -0600 (1794008069.31 s)
+
+Start R-work = 0.1751, R-free = 0.2112
+Final R-work = 0.1765, R-free = 0.2092
+
+===============================================================================
+Job complete
+usr+sys time: 124.52 seconds
+wall clock time: 2 minutes 26.60 seconds (146.60 seconds total)
+PBM discrete CDL calls=1128

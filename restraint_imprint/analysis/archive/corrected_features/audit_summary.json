@@ -1,0 +1,37 @@
+{
+  "status": "conservative_blank_only_sensitivity_audit",
+  "input_rows": 1698562,
+  "counts": {
+    "mapped": 1698236,
+    "audited_rows": 1698236,
+    "local_geometry_has_altloc": 108262,
+    "original_primary_eligible": 1658475,
+    "blank_primary_eligible": 1555072,
+    "original_primary_removed_by_blank_policy": 103403,
+    "missing_pdb": 326
+  },
+  "feature_sha256": "01931165cacb759f06643be2a237d4615b209b14676d51903eeec65963bbf6ab",
+  "pdb_dir": "/mnt/c/Wei/PBM/pdb_cache",
+  "outputs": {
+    "blank_only_geometry.csv.gz": "e905f8b8202903978fc8d284e50511ab7aa6a9f22b29e86caffd5bce426bd52b",
+    "row_audit.tsv.gz": "c6ed81e651953dd6a66e33e971f4d4316882fdefe6f054fa50921419107ddf5a",
+    "source_ledger.tsv": "8423abfa77cadfc36b15072a52670b385e9e3e3ec3f303a01ad1199821e306b1"
+  },
+  "code": {
+    "audit_features.py": "7ce9fdc4bd5b5b88b9a01dea686a2b954c0524d2ba578121828e9cda0557ef3b",
+    "geometry_core.py": "5cef405be60ec86d402bbf4a8e3e7903ff0d4f56f50508a043b97721e60f1e85",
+    "pdb_loader.py": "787a99a920feac97b6b129399b4555c064656c04f9ba4136c63ecd02cece6ab2",
+    "regression_check.py": "109e05cf2c4293b9a386b9e42c00e085055549030160a95fd56c9184ca9aac43"
+  },
+  "policies": {
+    "primary": "Blank-altloc records only; preserve input residue positions",
+    "comparison": "Original independent occupancy selection; geometry tolerance 0.0011 in native units",
+    "term_boundaries": "Corrected geometry respects explicit TER records and 2.5-A chain breaks"
+  },
+  "limitations": [
+    "Blank-only excludes valid alternate conformers as well as incompatible selections",
+    "Removal count is not a count of erroneous junctions",
+    "Output contains geometry only; environment/force descriptors require full collector rerun",
+    "Homology, program and resolution stratification remain downstream checks"
+  ]
+}
