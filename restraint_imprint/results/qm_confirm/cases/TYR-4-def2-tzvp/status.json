@@ -1,0 +1,32 @@
+{
+  "case_id": "TYR-4-def2-tzvp",
+  "residue": "TYR",
+  "order": 4,
+  "basis": "def2-tzvp",
+  "phi": -145.0,
+  "psi": 135.0,
+  "status": "FAIL",
+  "method": "! wB97X-D3 def2-TZVP RIJONX def2/J VeryTightSCF DEFGRID3 CPCM(water) VeryTightOpt Opt",
+  "qc5_sha": "3a87b1e9236406e39155dc9280544fb57d24a45bc8dbddb19d61c09d8acb0616",
+  "orca": "Program Version 6.1.1  -  RELEASE   -",
+  "xtb": "connectivity changed; tleap start used",
+  "xtb_seconds": 3.1,
+  "opt_seconds": 163562.4,
+  "opt_restarts": 0,
+  "opt_cycles": 139,
+  "opt_end": "CONVERGED",
+  "stationarity_1": {
+    "max_angle_change": 0.00032,
+    "max_bond_change": 4e-06,
+    "cycles": 1
+  },
+  "stationarity_seconds": 1567.3,
+  "final_energy": -1049.626205254322,
+  "residual_gradient": {
+    "rms": 6.08501665651823e-07,
+    "max": 2.3488001809318536e-06
+  },
+  "gradient_seconds": 1302.2,
+  "failure": "CONNECTIVITY_CHANGED",
+  "seconds_total": 166435.0
+}

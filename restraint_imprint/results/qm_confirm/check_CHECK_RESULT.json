@@ -1,0 +1,46 @@
+{
+ "verdict": "AGREE",
+ "tol_angle_deg": 0.02,
+ "tol_bond_A": 0.0005,
+ "cases": [
+  {
+   "case": "ALA-2-def2-tzvp",
+   "ws_status": "PASS",
+   "cluster_status": "PASS",
+   "max_angle_diff": 0.0,
+   "max_bond_diff": 0.0,
+   "angle_diffs": {
+    "angle_CaCN": 0.0,
+    "angle_O_C_N": 0.0,
+    "angle_CA_C_O": 0.0,
+    "angle_CNCa": 0.0,
+    "angle_N_CA_CB": 0.0,
+    "angle_C_CA_CB": 0.0
+   },
+   "chi1_diff": null,
+   "ws_hours": 10.21,
+   "cluster_hours": 9.33,
+   "agree": true
+  },
+  {
+   "case": "CYS-4-def2-tzvp",
+   "ws_status": "PASS",
+   "cluster_status": "PASS",
+   "max_angle_diff": 0.0,
+   "max_bond_diff": 0.0,
+   "angle_diffs": {
+    "angle_CaCN": 0.0,
+    "angle_O_C_N": 0.0,
+    "angle_CA_C_O": 0.0,
+    "angle_CNCa": 0.0,
+    "angle_N_CA_CB": 0.0,
+    "angle_C_CA_CB": 0.0
+   },
+   "chi1_diff": 0.0,
+   "ws_hours": 12.58,
+   "cluster_hours": 9.47,
+   "agree": true
+  }
+ ],
+ "time": "2026-12-07T20:51:16"
+}

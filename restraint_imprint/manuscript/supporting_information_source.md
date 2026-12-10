@@ -6,7 +6,7 @@ Wei Chen and Xiaohong Lu. This file contains detailed methods, supplementary met
 
 ### Structural cohorts and geometry extraction
 
-Analysis-specific manifests were used rather than treating all PBM cohorts as one dataset. PISCES-derived chain selections and PDB coordinates supplied the historical structural source; retained chain keys, training dates and junction coverage were fixed in the relevant manifests. [Wang2003,Berman2000] The corrected archive analysis read 1,698,236 exported rows and retained 1,588,519 after duplicate-key, trans-peptide and defined-torsion requirements. Term-specific robust outlier guards were applied separately. Structure-level slopes were available for 7,905 entries. These counts are specific to this export and analysis, not revised totals for the earlier atlas paper.
+Analysis-specific manifests were used rather than treating all cohorts as one dataset. PISCES-derived chain selections and PDB coordinates supplied the historical structural source; retained chain keys, training dates and junction coverage were fixed in the relevant manifests. [Wang2003,Berman2000] The corrected archive analysis retained 1,588,519 exported rows after duplicate-key, trans-peptide and defined-torsion requirements. Term-specific robust outlier guards were applied separately. Structure-level slopes were available for 7,905 entries. These counts are specific to this export and analysis.
 
 The primary correction used junction geometry requiring blank alternate-location identifiers for the contributing atoms. It avoids combinations assembled from independently selected alternate conformers, but also excludes valid alternate conformations. Standard-residue identity, peptide connectivity and torsion availability were checked as required by each analysis. For source-ordinal neighbor reconstruction, the next residue had to be the exact consecutive exported ordinal in the same entry and chain, have a finite C–N link no longer than 1.8 Å, and agree with the existing next-Pro flag. Missing context was excluded without gap filling. Exact feature and manifest hashes are listed in Table S1.
 
@@ -98,7 +98,7 @@ Input, code, model and output identities were retained in manifests. Plot recons
 
 ## Table S1 Analysis sources and model identities
 
-Analysis-specific populations are retained. Counts from different exports, model fits and scoring subsets must not be combined into a revised atlas total.
+Analysis-specific populations are retained. Counts from different exports, model fits and scoring subsets must not be combined into a single total.
 
 | Analysis | Population or identity | Scope |
 | --- | --- | --- |
@@ -334,6 +334,171 @@ Specification SHA-256 92e2b8a4…; predictions frozen before refinement (SHA-256
 | Small edits (largest edit < 1°, 95% of sites): matrix / copy | 0.060 / 0.098° |
 | Large edits: matrix / copy | 0.164 / 0.231° |
 | Largest R-free change | 0.0013 |
+
+## Table S11 REFMAC controlled response
+
+REFMAC5 5.8.0431 (CCP4 9.0.017); TRANS and PTRANS link targets edited by ±1° (isolated Cα–C–N, isolated O–C–N, or compensated: Cα–C–N up and O–C–N down); 10 cycles at the automatic matrix weight of each structure's unedited run, fixed across arms. Response per degree of edit, (plus − minus)/2, averaged over junctions. PHENIX values are the Figure 1 measurements on the same structures (one macrocycle, fixed weights). 1Y8A and 2OPC failed the unedited-run gate (R-free 0.225 → 0.203 and 0.292 → 0.223) and were replaced by 2XRH and 3BMZ. Intervals: 95%, resampling structures. Specification SHA-256 532843f7… (with Amendment 1, made before any edited refinement).
+
+| Structure (band) | Junctions | REFMAC weight | Isolated Cα–C–N, REFMAC / PHENIX | Compensated Cα–C–N, REFMAC / PHENIX |
+| --- | --- | --- | --- | --- |
+| 2WFI (≤1.0 Å) | 160 | 9.97 | 0.023 / 0.293 | 0.038 / 0.478 |
+| 4JP6 (≤1.0 Å) | 120 | 3.18 | 0.055 / 0.425 | 0.082 / 0.684 |
+| 2XRH (1.0–1.5 Å) | 89 | 0.43 | 0.166 / 0.546 | 0.238 / 0.882 |
+| 3BMZ (1.0–1.5 Å) | 298 | 1.13 | 0.096 / 0.446 | 0.145 / 0.767 |
+| 1MG7 (1.5–2.0 Å) | 697 | 0.52 | 0.141 / 0.568 | 0.210 / 0.909 |
+| 3B4Q (1.5–2.0 Å) | 145 | 0.37 | 0.135 / 0.538 | 0.200 / 0.845 |
+
+| Endpoint | Result |
+| --- | --- |
+| Compensated minus isolated Cα–C–N, REFMAC | +0.050 (0.032 to 0.067); positive in 6/6 |
+| Angle-sum response per degree (largest of six), Cα–C–N / O–C–N / compensated edit | 0.0004 / 0.0003 / 0.0001 |
+| REFMAC minus PHENIX, isolated Cα–C–N | −0.367 (−0.402 to −0.324); 6/6 |
+| REFMAC minus PHENIX, compensated Cα–C–N | −0.609 (−0.663 to −0.535); 6/6 |
+| Response to a Cα–C–N edit, Cα–C–N / Cα–C–O / O–C–N, REFMAC (PHENIX) | +0.103 / −0.054 / −0.048 (+0.48 / −0.24 / −0.23) |
+| Response to an O–C–N edit, Cα–C–N / Cα–C–O / O–C–N, REFMAC (PHENIX) | −0.046 / −0.066 / +0.112 (−0.28 / −0.28 / +0.56) |
+| Largest R-free change, edited minus unedited | 0.0002 |
+
+Exploratory, not registered: the REFMAC response fell as REFMAC's automatic X-ray weight rose (Spearman ρ −0.83, six structures); weight and resolution are confounded here.
+
+## Table S12 De-imprinted library (v3): build, pattern strength and stability
+
+Specification v1.1 SHA-256 c15031f5… (amended before any build or real-data read); code 2cda53d0…; run pbm_mechlib_v3.s37m8h; frozen 13 Nov 2026. Values are given for Cα–C–N / O–C–N / Cα–C–O. Slopes and amplitudes are over cells supported in both libraries; amplitude on CDL is the slope of the library pattern on CDL's, centred within residue type × next-Pro class over own-supported cells. Standard errors come from 200 sequence-group bootstrap draws (seed 20261117), the same draws for v2 and v3. All values describe deposited-geometry surfaces and establish no physical accuracy.
+
+| Quantity | Value |
+| --- | --- |
+| Frozen target file | SHA-256 8404d010e9117b078524a781c9b73073b7116200b980b237dc7b0570831cd7f3 (v2 layout) |
+| Identity gate | Uncorrected refit of the full v2 training set reproduced v2 exactly (1,119,095 / 1,119,089 / 1,119,089 rows) |
+| Structures used for the three corrected terms | PHENIX post-default 524; REFMAC 2,897 placed (old era 2,820, new 77; 7 unplaced dropped); PHENIX pre-default (810) and other or unlabelled (1,688) excluded for these terms only |
+| Corrected training rows | 680,197 / 679,869 / 679,994 (about 61% of v2's); Cα–C–N: REFMAC old era 556,876, PHENIX post-default 104,491, REFMAC new era 18,830 |
+| Rows removed by the outlier guard | 243 / 1,012 / 709 |
+| Slope of v3 pattern on v2 pattern (r) | 1.64 (0.984) / 1.52 (0.942) / 1.74 (0.978) |
+| Mean (95th percentile) of the absolute v3 − v2 difference | 0.41 (0.92) / 0.18 (0.46) / 0.34 (0.84)° |
+| Composition-only control (uncorrected PHENIX post-default + REFMAC): slope on v2; mean absolute difference | 1.08 / 1.05 / 1.09; 0.11 / 0.08 / 0.09° |
+| Amplitude on CDL (r): v3 | 0.95 (0.87) / 0.85 (0.73) / 0.95 (0.86) |
+| Amplitude on CDL (r): v2; composition-only control | 0.59 (0.89) / 0.57 (0.78) / 0.55 (0.89); 0.64 / 0.61 / 0.61 |
+| Amplitude on CDL across transmission-interval libraries | 0.93–0.98 / 0.82–0.87 / 0.91–0.98 |
+| Level minus CDL: v3; composition-only control | −0.27 / +0.35 / −0.06°; −0.21 / +0.33 / −0.10° |
+| Root-mean-square pattern difference from CDL: v3; v2 | 0.57 / 0.34 / 0.47°; 0.54 / 0.26 / 0.44° |
+| Median cell standard error: v2; v3 (ratio) | 0.12 / 0.10 / 0.10°; 0.24 / 0.20 / 0.23° (2.1 / 2.0 / 2.3) |
+| Supported cells with absolute v3 − v2 above 2 SE of the difference | 51% / 27% / 42% |
+| Dominance | No supported cell has one structure contributing more than half of its rows; median 42 structures per cell |
+| Cells using their own training mean | v2 5,882; v3 4,856 / 4,853 / 4,854 (Cα–C–N examples: Gly 567 → 453, Pro 126 → 110); per-cell map in V3_SUPPORT_MAP.tsv.gz |
+| Libraries at the lower / upper ends of the transmission intervals: mean absolute difference from v3 | 0.025 / 0.039; 0.021 / 0.028; 0.035 / 0.059° (95th percentile ≤ 0.18°) |
+| Angle-sum pattern (root-mean-square over cells) | v2 0.044°, v3 0.090°; excess 0.046° (limit fixed in advance 0.1°) |
+| Sum-preserving variant beyond bootstrap error | 0.00% / 0.02% / 0.00% of supported cells (limit 5%); mean absolute difference about 0.02° |
+| Sensitivity libraries, slope on v2 | Band-specific transmission 1.64 / 1.57 / 1.73; all strata (pre-default PHENIX corrected, others uncorrected) 1.47 / 1.36 / 1.54 |
+| Held-out B30 agreement (diagnostic; expected to be worse than v2) | v3 better than v2 for Cα–C–N only on PHENIX deposits refined with CDL; marginally worse on REFMAC; O–C–N indistinguishable (Table S13); decides nothing |
+
+The amplitude of v3 on CDL is not independent confirmation of CDL. The transmissions were estimated with CDL as the PHENIX post-default library, and under the fitted model the de-imprinted pattern's amplitude on CDL is close to one partly by construction (Table S3 and Figure 5). The table shows that the correction, applied to training rows that are 82% pre-2018 REFMAC, behaved as the model implies. For O–C–N and Cα–C–O the correction rests on the coupled model, not on a registered success of its own. v3 cells are about twice as noisy as v2 cells, which also inflates the root-mean-square difference from CDL.
+
+## Table S13 Referees, failure diagnosis and the roadmap to environment-resolved geometry
+
+The referees and the rule for combining them were fixed on 16 Nov 2026, before any library was scored against water-phase QM or MD. All have now reported, and MechLib continues to denote v2 (Tables S14, S15). v3 replaces v2 only if the primary referee supports it and no other confirmatory referee contradicts it; v2 stays if v2 is supported; a mixed or inconclusive result is reported as such, with environment dependence discussed, and no winner is forced.
+
+| Referee | Specification and decision rule | Status |
+| --- | --- | --- |
+| Confirmatory QM (primary) | ACE–X–Ala–NME (following Ala fixed in β), implicit water (CPCM, ORCA 6.1.1, ωB97X-D3; amendment QC5 replaced ddX/Psi4 after a failed gradient check); points chosen from library predictions only, at least 15° in φ and ψ from the four pilot points; Gly without mirror duplicates; tighter grid, SCF and solvent thresholds and a stationarity rule; basis set from the pilot basis-set arm | Frozen 17 Nov 2026 (spec 31edca32…); method amendment QC5 before any production calculation. Completed 10 Dec 2026, 151 of 160 cases passing: Cα–C–N v2 supported; O–C–N pattern not reproduced (r = 0.12); Cα–C–O inconclusive, between the libraries (Table S14) |
+| MD/NMR, M4 (independent solution referee) | GB3 and ubiquitin; AMBER, v2 and v3 arms; 8 paired seeds × 100 ns (amendment A2); ³J(HN,Hα); primary contrast AMBER − v3; outcome SUPPORTED, DIRECTIONAL, MIXED or NOT SUPPORTED by protein-wise t intervals | Locked 13 Nov 2026; v3 arm registered before any v3 frame; scored only when all arms are complete. Scored 30 Nov 2026: MIXED in every contrast; does not contradict v3 by the rule fixed before scoring (Table S15) |
+| Atomic-resolution deposits (independent crystal referee) | ≤1.0 Å, flat-library stratum primary; amplitude in CDL units as a lower bound on the in-crystal pattern; v2 refuted if the lower bound exceeds its amplitude; consistent with v3 if the interval reaches 0.9 × v3's; held-out-only analysis (21 structures) descriptive | Run 17 Nov 2026 on v2 and v3 (spec 82f68380…); v2 too weak for all three angles; consistent with v3 for all three (below) |
+| Crystallography Open Database | Referee only: never used to train, select or calibrate a library (role rule amended to v1.1 on 16 Nov 2026, before the probe ran and before any carbonyl angle was computed); a count threshold fixed in advance decides whether the referee is adequately powered; its specification is frozen before any angle is computed | Underpowered: the probe found 212 / 189 / 118 junctions in the α, β and ppII regions against a minimum of 150 in each; reported descriptively, decides nothing; not run as a referee (decision DEC3). |
+| Deposited structures (held-out B30) | Diagnostic only; v3 is expected to agree less well than v2 | Run under its frozen specification (c4a82ddf…; below); decides nothing |
+
+Atomic-resolution referee results. Primary stratum: flat-library deposits at 1.0 Å or better (REFMAC 101, SHELXL 91, PHENIX before build 2155 32 structures; 223 sequence components; about 36,600 junctions per angle). Amplitudes in CDL units, as the through-origin slope of centred values on CDL's centred prediction; 95% intervals from 10,000 sequence-group draws (seed 20261118). 203 of the 224 structures were v2/v3 training structures; the held-out-only analysis is descriptive. PHENIX post-default deposits, which can be pulled toward CDL, are secondary. Values for Cα–C–N / O–C–N / Cα–C–O.
+
+| Quantity | Value |
+| --- | --- |
+| Floor A_flat (95% interval) | 0.949 (0.924–0.975) / 0.880 (0.842–0.920) / 0.974 (0.947–1.001) |
+| v2 amplitude on the same junctions | 0.576 / 0.602 / 0.528 (too weak: lower bound above v2 for all three; Holm p < 0.0001) |
+| v3 amplitude on the same junctions | 0.937 / 0.899 / 0.904 (consistent: interval reaches 0.9 × v3 for all three) |
+| Shape agreement r(deposit, library), v2 / v3 | 0.645 / 0.639; 0.360 / 0.348; 0.597 / 0.590 |
+| Held-out structures only (21 groups) | 1.011 (0.935–1.084) / 0.834 (0.712–0.954) / 1.045 (0.958–1.126) |
+| PHENIX post-default (60 structures; secondary) | 1.034 (1.018–1.050) / 0.955 (0.926–0.985) / 1.056 (1.040–1.070) |
+| Other programs (27 structures; secondary) | 0.875 (0.802–0.943) / 0.845 (0.749–0.949) / 0.890 (0.799–0.978) |
+| Paired shape difference r(v2) − r(v3) | +0.006 (0.004–0.008) / +0.012 (0.009–0.015) / +0.007 (0.005–0.009); rule for "worse shape": more than 0.05 |
+| Transmission-corrected floor A_flat / (1 − T), T at ≤1.5 Å (model-dependent, likely overcorrected; never decisive) | 1.38 (1.34–1.41) / 1.26 (1.20–1.31) / 1.48 (1.44–1.52) |
+
+Roadmap. The deposit-average library (v2) and the de-imprinted library (v3) differ in the strength of the φ/ψ pattern of the three carbonyl angles, not in its shape (Table S12). An intrinsic-calibrated library, placing itself on that axis with a strength factor learned from the water-phase QM pilot (whose geometries later proved unreliable; amendment QC5), was specified but not built: no library is allowed to learn from QM or from the Crystallography Open Database, so that both remain independent referees. The next question is whether one geometry surface is enough. CDL depends only on φ/ψ and residue type and flat dictionaries on nothing, so no library can write a difference between two structural environments at the same φ/ψ; within a program and resolution band, a difference between, for example, hydrogen-bonded helix residues and loop residues in the same φ/ψ cell would come from the data. Two caveats limit that logic: secondary-structure hydrogen-bond restraints, added in some low-resolution refinements, and restraint coupling to neighbouring residues; both are reduced by restricting to good resolution. Before any such analysis, 30.4% of sequence groups (2,515 of 8,284; 2,649 structures) were reserved by a rule on their identifiers alone (SHA-256 of the group label, modulo 10, in {0, 1, 2}); environment terms will be explored on the remaining groups and tested on the reserve. Re-refinement of structures at 0.8 Å or better with geometry restraints removed is a separate experiment: it removes restraint transmission but not every source of model bias, and needs its own stability checks. The atomic-resolution referee, run on v2 and v3, reads no environment variable; its aggregate amplitudes include reserved structures.
+
+| If v3 fails because | Diagnosed by | Evidence now | Roadmap |
+| --- | --- | --- | --- |
+| Correction too strong for isolated residues | Confirmatory QM amplitude; pilot water screen (exploratory; its geometries used the faulty pre-QC5 solvent gradient and are not used) | Transmission uncertainty moves v3 by ≤0.06° on average (Table S12). Pilot water screen (11 cases, three residues; exploratory): Cα–C–N pattern absent (r ≈ 0); O–C–N about 0.8 of CDL's amplitude (between v2 and v3); Cα–C–O about 0.5 (v2-like) Confirmatory QM (Table S14): too strong for Cα–C–N in an isolated peptide (v2 strength); Cα–C–O between v2 and v3; O–C–N not reproduced | Environment-resolved geometry (next study; reserve split fixed) |
+| Geometry differs between proteins and isolated residues | Disagreement between the atomic-resolution and QM referees | Supported for Cα–C–N: crystal floor at v3 strength, confirmatory QM in water at v2 strength (Table S14). Undecided for O–C–N (QM did not reproduce the pattern) and Cα–C–O (QM between the libraries) | E: environment-specific geometry (deferred) |
+| One transmission per program misses era or resolution | Band-specific and all-strata variants; archive transmission by band | Band-specific variant equals v3 (slopes 1.64 / 1.57 / 1.73); archive transmission lower at ≤1.5 Å than at 1.5–2.0 Å in all six term × program estimates (Figure 5B) | A: program-, era- and resolution-specific transmission (deferred) |
+| Scalar correction misses coupled redistribution | Angle-sum pattern; sum-preserving variant | Both within limits fixed in advance (Table S12) | C: coupled-angle model (not needed) |
+| Noise amplified in sparse cells | Bootstrap cell errors; support map; split-half calibration; shrinkage sensitivity (below) | Cell error about 2×; own-cell support 5,882 → about 4,855 cells; O–C–N cell corrections mostly within noise (median shrinkage factor 0.23) | D: per-cell uncertainty (deferred); adaptive shrinkage deferred |
+| Missing next-residue context | Next-residue terms in context prediction (Table S4) | Only the next-Pro split is modelled | B: next-residue classes, e.g. next-Gly (deferred) |
+| Excluded training strata bias the pattern | All-strata variant | Weaker (1.36–1.54 × v2) but same direction | A (deferred) |
+| Bond-length offsets of the vacuum QM test (not a v3 term; bonds are copied from v2) | Water-phase pilot shifts | Pilot (partial): implicit water lengthens C=O and shortens the peptide C–N, the directions in which the bonds failed in vacuum (Table S6) | E (deferred) |
+
+Cell-level uncertainty of the de-imprinting correction (uncertainty-aware sensitivity analysis; exploratory, computed after v3 was frozen; changes no library). For cells supported by their own training data in both v2 and v3, d_k is the v3 − v2 difference centred within residue type × next-Pro class, and s_k its standard error from the 200 bootstrap draws shared by v2 and v3, which include their covariance. The across-cell spread of the correction is τ² = var(d) − mean(s²), and B_k = τ²/(τ² + s_k²) is the share of a cell's correction that shrinkage toward v2 would keep. The estimate treats cells as exchangeable although neighbouring cells share information; junction shares are not shares of independent structures; and v2 is one choice of shrinkage target, whereas the correction itself is structured (about 1.5–1.7 times v2's pattern). The result says the cell-level O–C–N correction is less well resolved than the other two; it does not say that O–C–N carries no physical pattern. An adaptive library (calibration factor × B_k) was not built: with at most 12 pilot QM cases at well-supported points, and deposits that favour v2 by construction, no available independent test could distinguish it from the simpler one, and the confirmatory QM is not used to choose between library variants.
+
+| Quantity, Cα–C–N / O–C–N / Cα–C–O | Value |
+| --- | --- |
+| Cells | 4,856 / 4,853 / 4,854 |
+| Standard deviation of d; median s | 0.49 / 0.23 / 0.43°; 0.17 / 0.14 / 0.17° |
+| τ | 0.37 / 0.08 / 0.36° |
+| Median B; cells with B < 0.5 | 0.82 / 0.23 / 0.82; 15% / 81% / 11% |
+| Junction-weighted mean B; junctions in cells with B > 0.8 | 0.94 / 0.67 / 0.94; 93% / 42% / 93% |
+
+**Held-out agreement of v3 (diagnostic only; spec SHA-256 c4a82ddf…, registered before scoring).** Frozen clean-benchmark scorer (score.py 28a51b8d…), held-out B30 subset (1,218 structures, 451 sequence components), mean absolute error difference v3 − v2 (negative favours v3), sequence-component bootstrap (10,000 draws, seed 20261106). The gate reproduced the v2 benchmark exactly. The specification expected v3 to agree less well than v2; overall it agreed slightly better for Cα–C–N, entirely through PHENIX post-default deposits (CDL-refined), where agreement with a CDL-like pattern is inherited.
+
+| Angle | All held-out | PHENIX post-default (CDL) | REFMAC | REFMAC, BUSTER, SHELXL |
+| --- | --- | --- | --- | --- |
+| Cα–C–N, v3 − v2 (°) | −0.044 (−0.052, −0.036) | −0.068 (−0.077, −0.059) | +0.008 (−0.002, +0.019) | +0.011 (+0.001, +0.021) |
+| O–C–N, v3 − v2 (°) | 0.000 (−0.004, +0.005) | +0.001 (−0.005, +0.007) | −0.005 (−0.010, +0.001) | −0.001 (−0.007, +0.005) |
+| Cα–C–N, v3 − CDL (°) | +0.074 (+0.065, +0.083) | +0.092 (+0.080, +0.102) | +0.034 (+0.024, +0.045) | +0.036 (+0.026, +0.046) |
+| O–C–N, v3 − CDL (°) | +0.072 (+0.061, +0.083) | +0.132 (+0.124, +0.139) | −0.067 (−0.083, −0.050) | −0.064 (−0.080, −0.049) |
+| Structures / components | 1,218 / 451 | 769 / 322 | 393 / 140 | 427 / 148 |
+
+## Table S14 Confirmatory water-phase QM referee (molecule B)
+
+ACE–X–Ala–NME with X = each of the 20 residues at k = 8 points (160 cases) and the following Ala fixed at φ −120°, ψ 130°; ORCA 6.1.1, ωB97X-D3/def2-TZVP, RI for Coulomb with exact exchange, DEFGRID3, VeryTightSCF, CPCM water (amendment QC5); design from the frozen feasibility rule (def2-TZVP, k = 8, 20 residues). Specification v1.0 (SHA-256 31edca32…) and points (b8e2cedd…) were frozen on 17 Nov 2026 before any calculation. 151 of 160 cases passed every quality rule (at least 90% required for a complete panel). All nine failures were changes of covalent connectivity during optimisation and were not rescued; case (φ, ψ of X): His-2 (-155°, 165°); Leu-3 (-155°, 135°); Phe-2 (-145°, 155°); Phe-5 (-155°, 145°); Trp-2 (-155°, 165°); Trp-5 (-125°, 145°); Tyr-2 (-155°, 155°); Tyr-4 (-145°, 135°); Tyr-7 (-145°, 145°). All nine lie in the extended region (φ −125° to −155°, ψ 135–165°) and have bulky or aromatic side chains; a post hoc check of whether excluding them changes any category is reported below the table. For each carbonyl angle, QM values and v3 predictions are centred within residue; the slope is the through-origin slope of QM on v3 (1 = v3's strength; ρ = v2's strength relative to v3's at these points), with interval slope ± t(G − 1) × a residue-clustered bootstrap standard error (G = 20); the gate requires r ≥ 0.3; p values are Holm-adjusted over the three angles. Cases ran on a workstation (75) and, from 7 Dec 2026, on a computing cluster (85) with the same software versions, under a split registered before any cluster calculation; four cases computed on both machines gave angles identical to within 0.0011°.
+
+| Quantity | Cα–C–N | O–C–N | Cα–C–O |
+| --- | --- | --- | --- |
+| ρ (v2 strength in v3 units) | 0.601 | 0.632 | 0.564 |
+| Correlation r of QM with v3 (gate ≥ 0.3) | 0.853 | 0.123 (gate not passed) | 0.907 |
+| Slope on v3 (95% interval) | 0.602 (0.510–0.694) | 0.038 (−0.015 to 0.092); not tested | 0.876 (0.776–0.976) |
+| Holm p, slope = 1 (v3 strength) | 7.5 × 10⁻⁸ | – | 0.035 |
+| Holm p, slope = ρ (v2 strength) | 1.0 | – | 8.8 × 10⁻⁶ |
+| Outcome (scorer's category) | v2 supported | Pattern not reproduced by QM | Inconclusive; excludes both, between them |
+| Slope on v2 (descriptive) | 1.00 | 0.06 | 1.55 |
+| Centred MSE, v3 / v2 / flat (deg²; descriptive) | 0.365 / 0.161 / 0.618 | 0.248 / 0.111 / 0.024 | 0.131 / 0.181 / 0.674 |
+| CDL: slope on CDL, r (descriptive) | 0.623, 0.874 | 0.031, 0.094 | 0.887, 0.922 |
+| Mean signed offset QM − library, v2 / v3 (deg; descriptive) | +1.31 / +1.25 | −1.04 / −0.98 | −0.25 / −0.26 |
+
+Post hoc check of the quality-control exclusions (not registered; decides nothing; qm_failure_sensitivity.py, reusing the frozen scorer). (A) All 151 passing cases reproduce the registered result exactly. (B) The 15 residues with all eight cases passing (His, Leu, Phe, Trp and Tyr dropped; 120 cases): Cα–C–N 0.59 (0.48–0.70), v2 supported; O–C–N not reproduced (r = 0.13); Cα–C–O 0.87 (0.75–1.00), inconclusive. (C) All 20 residues without the extended region where the failures lie (φ ≤ −125°, ψ ≥ 135°; 123 cases): Cα–C–N 0.72 (0.61–0.82), inconclusive (excludes v3's strength; v2's not excluded after Holm adjustment, p = 0.078); O–C–N not reproduced (r = 0.16); Cα–C–O 0.91 (0.80–1.02), v3 supported. Every version places Cα–C–N in water below v3's strength; whether it sits at v2's depends on the extended region, where all nine failures lie.
+
+## Table S15 MD/NMR referee M4
+
+GB3 (50 non-Gly couplings) and ubiquitin (63); AMBER ff14SB with fixed backbone equilibria, or with the v2 or v3 φ/ψ surfaces at AMBER's force constants (O–C–N unchanged); 8 paired seeds × 100 ns per arm (amendment A2), first 20% of each lineage discarded; ³J(HN,Hα) = 6.7cos²(φ − 60°) − 1.3cos(φ − 60°) + 1.5 Hz. Entries are paired ΔMSE = MSE(A) − MSE(B), Hz², mean and seed-paired 95% t interval (df 7); positive favours B. Outcome categories as frozen in the M4 protocol; DEC7 (v2 better than v3 in both proteins with both intervals excluding zero) not met.
+
+| Contrast (A − B) | GB3 | Ubiquitin | Outcome |
+| --- | --- | --- | --- |
+| AMBER − v3 (primary) | −0.399 (−1.053, +0.256) | +0.050 (−0.114, +0.213) | MIXED |
+| AMBER − v2 | −0.184 (−0.742, +0.375) | +0.041 (−0.137, +0.218) | MIXED |
+| v2 − v3 | −0.215 (−0.777, +0.347) | +0.009 (−0.116, +0.134) | MIXED |
+
+## Table S16 Frozen identities and reproduction parameters
+
+SHA-256 prefixes of the frozen files (full checksums in the repository's SHA256SUMS files) and parameters moved here from Methods.
+
+| Item | Identity or value |
+| --- | --- |
+| CCP4 Monomer Library, 2018 dictionaries | commits a683db684eacb84ead595e3cd97c3f055f19b595 and 2bc9cc946452592783051b781b496a044d0155a8 (https://github.com/MonomerLibrary/monomers) |
+| REFMAC link era by version | ≥ 5.8.0222 post-2018; ≤ 5.8.0189 pre-2018; deposits before 16 April 2018 pre-2018; others unplaced and excluded |
+| MechLib v2 target arrays; χ1 model | ef7b86b3…; 6210897c… |
+| v3 target file; build specification; build code | 8404d010…; c15031f5…; 2cda53d0… |
+| v3 robust outlier rule | more than 8 × 1.4826 × MAD from the median, separately for next-Pro and other junctions |
+| v3 cell standard errors | 200 sequence-group bootstrap draws, seed 20261117 |
+| Held-out B30 diagnostic specification | c4a82ddf… |
+| Atomic-resolution referee specification; bootstrap | 82f68380…; 10,000 sequence-group draws, seed 20261118 |
+| MD/NMR referee M4 protocol | e3818bc6…; amendment A2 (production 150 → 100 ns, made for throughput before any library frame or score) |
+| Confirmatory QM specification; points; ρ table | 31edca32…; b8e2cedd…; 93313644… |
+| Method amendment QC5; frozen design | 3a87b1e9…; ec069f40… (def2-TZVP, eight points, 20 residues) |
+| QM point rules | Gly mirror pairs excluded; the first k of each residue's ordered list used |
+| Workstation/cluster split (QC11) | specification 4c54647b…; cluster case list bafc367f… |
+| Referee outcome text, written before any outcome | a0692f0c… |
 
 ## Figure S1 REFMAC dictionary era and the extraction correction
 

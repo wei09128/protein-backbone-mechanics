@@ -1,0 +1,57 @@
+{
+  "case_id": "PRO-4-def2-tzvp",
+  "residue": "PRO",
+  "order": 4,
+  "basis": "def2-tzvp",
+  "phi": -75.0,
+  "psi": 165.0,
+  "status": "PASS",
+  "method": "! wB97X-D3 def2-TZVP RIJONX def2/J VeryTightSCF DEFGRID3 CPCM(water) VeryTightOpt Opt",
+  "qc5_sha": "3a87b1e9236406e39155dc9280544fb57d24a45bc8dbddb19d61c09d8acb0616",
+  "orca": "Program Version 6.1.1  -  RELEASE   -",
+  "xtb": "used",
+  "xtb_seconds": 1.4,
+  "opt_seconds": 43506.1,
+  "opt_restarts": 0,
+  "opt_cycles": 38,
+  "opt_end": "CONVERGED",
+  "stationarity_1": {
+    "max_angle_change": 0.00012,
+    "max_bond_change": 1e-06,
+    "cycles": 1
+  },
+  "stationarity_seconds": 1290.0,
+  "final_energy": -820.736209741845,
+  "residual_gradient": {
+    "rms": 4.2161718518697674e-07,
+    "max": 1.559521013522178e-06
+  },
+  "gradient_seconds": 1097.1,
+  "terms": {
+    "angle_CaCN": 113.5326160561393,
+    "angle_O_C_N": 123.82964749091127,
+    "angle_CA_C_O": 122.5179799110801,
+    "tau_deg": 112.20702415422852,
+    "angle_CNCa": 120.13870842085817,
+    "bond_N_CA": 1.4507268129974287,
+    "bond_CA_C": 1.5267930659419635,
+    "bond_C_O": 1.2230870342668798,
+    "bond_C_N_next": 1.3442585229618071,
+    "angle_N_CA_CB": 104.0947285905857,
+    "angle_C_CA_CB": 109.58583036635095,
+    "bond_CA_CB": 1.5448501130378638
+  },
+  "dihedrals": {
+    "phi_X": -74.99999974484062,
+    "psi_X": 165.00000101776962,
+    "phi_A": -119.99999935449917,
+    "psi_A": 130.0000004452322,
+    "omega_1": -175.80489827042493,
+    "omega_2": 174.69229845632603,
+    "omega_3": 177.52403289668894
+  },
+  "constraint_error": 1.0177696196933539e-06,
+  "chi1_start": null,
+  "chi1_left_start_rotamer": null,
+  "seconds_total": 45894.6
+}

@@ -1,0 +1,9 @@
+{
+ "passed": "151/160",
+ "panel_complete": true,
+ "verdict": {
+  "angle_CaCN": "v2 supported",
+  "angle_O_C_N": "pattern not reproduced by QM",
+  "angle_CA_C_O": "inconclusive"
+ }
+}

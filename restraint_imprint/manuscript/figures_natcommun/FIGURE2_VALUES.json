@@ -1,0 +1,214 @@
+{
+  "A": {
+    "interval": "Sequence-group bootstrap 95% CI",
+    "records": [
+      {
+        "bandwidth": 400,
+        "estimate": 0.12772516367789524,
+        "low": 0.026196024803631476,
+        "high": 0.26823662536050363,
+        "structures": 275,
+        "groups": 271
+      },
+      {
+        "bandwidth": 700,
+        "estimate": 0.2731554369906809,
+        "low": 0.1865406939642314,
+        "high": 0.3748552715379728,
+        "structures": 871,
+        "groups": 852
+      },
+      {
+        "bandwidth": 1100,
+        "estimate": 0.3626956408319475,
+        "low": 0.31891729154807197,
+        "high": 0.4070156739236394,
+        "structures": 1238,
+        "groups": 1209
+      }
+    ]
+  },
+  "B": {
+    "interval": "Sequence-group bootstrap pointwise 95% CI",
+    "reference_year": 2014,
+    "reference_marker_has_no_interval": true,
+    "sample": {
+      "n_structures": 2411,
+      "n_groups": 2360,
+      "bootstrap_draws_requested": 1000,
+      "bootstrap_draws_valid": 1000
+    },
+    "records": [
+      {
+        "year": 2011,
+        "estimate": 0.03669652814355623,
+        "low": -0.005769590214572435,
+        "high": 0.07877906642937095
+      },
+      {
+        "year": 2012,
+        "estimate": -0.0003035728981986924,
+        "low": -0.040912537416691645,
+        "high": 0.041105794851306804
+      },
+      {
+        "year": 2013,
+        "estimate": 0.009858917148458938,
+        "low": -0.03061754334690931,
+        "high": 0.049588399017104864
+      },
+      {
+        "year": 2015,
+        "estimate": -0.04019351431778777,
+        "low": -0.09907210125950953,
+        "high": 0.02124347598120509
+      },
+      {
+        "year": 2016,
+        "estimate": 0.2202740476137564,
+        "low": 0.16988315981268515,
+        "high": 0.2679564262839084
+      },
+      {
+        "year": 2017,
+        "estimate": 0.2867628067314586,
+        "low": 0.24087595098463627,
+        "high": 0.33515131972141216
+      }
+    ],
+    "joint_prelead_p": 0.28522015289171854
+  },
+  "C": {
+    "interval": "Fixed-reference Bayesian sequence-group-weight 95% sensitivity interval",
+    "records": [
+      {
+        "outcome": "before_pro",
+        "term": "angle_O_C_N_next",
+        "contrast": "new_minus_old|all",
+        "estimate": "-1.9083329592648268",
+        "fixed_low": "-1.9786465924445826",
+        "fixed_high": "-1.8296629902807848",
+        "joint_low": "-1.978478173970162",
+        "joint_high": "-1.8288595008546575",
+        "valid_draws": "1000",
+        "eligible_structures": "6571",
+        "eligible_groups": "6324"
+      },
+      {
+        "outcome": "before_pro",
+        "term": "angle_CaCN",
+        "contrast": "new_minus_old|all",
+        "estimate": "0.47158723361912125",
+        "fixed_low": "0.4085838432892275",
+        "fixed_high": "0.5329669190658305",
+        "joint_low": "0.4079302899500247",
+        "joint_high": "0.5338374451439725",
+        "valid_draws": "1000",
+        "eligible_structures": "6570",
+        "eligible_groups": "6323"
+      },
+      {
+        "outcome": "before_pro",
+        "term": "angle_CA_C_O",
+        "contrast": "new_minus_old|all",
+        "estimate": "1.4395674135941112",
+        "fixed_low": "1.3511403807853766",
+        "fixed_high": "1.518140703303569",
+        "joint_low": "1.3517898999934732",
+        "joint_high": "1.5181143027726172",
+        "valid_draws": "1000",
+        "eligible_structures": "6570",
+        "eligible_groups": "6323"
+      },
+      {
+        "outcome": "before_pro",
+        "term": "angle_O_C_N_next",
+        "contrast": "late_minus_old|all",
+        "estimate": "-1.6613388052438247",
+        "fixed_low": "-1.7442351081069791",
+        "fixed_high": "-1.577949150308992",
+        "joint_low": "-1.7407262756231665",
+        "joint_high": "-1.5766070590178836",
+        "valid_draws": "1000",
+        "eligible_structures": "6571",
+        "eligible_groups": "6324"
+      },
+      {
+        "outcome": "before_pro",
+        "term": "angle_CaCN",
+        "contrast": "late_minus_old|all",
+        "estimate": "1.1966172051239574",
+        "fixed_low": "1.1203999395322124",
+        "fixed_high": "1.272771612787303",
+        "joint_low": "1.121139952440297",
+        "joint_high": "1.2711542938286453",
+        "valid_draws": "1000",
+        "eligible_structures": "6570",
+        "eligible_groups": "6323"
+      },
+      {
+        "outcome": "before_pro",
+        "term": "angle_CA_C_O",
+        "contrast": "late_minus_old|all",
+        "estimate": "0.4654502844934916",
+        "fixed_low": "0.3959616535956592",
+        "fixed_high": "0.5377608812932624",
+        "joint_low": "0.393685582111132",
+        "joint_high": "0.5371064672093603",
+        "valid_draws": "1000",
+        "eligible_structures": "6570",
+        "eligible_groups": "6323"
+      }
+    ]
+  },
+  "D": {
+    "interval": "Fixed-reference Bayesian sequence-group-weight 95% sensitivity interval",
+    "records": [
+      {
+        "outcome": "before_gly_placebo",
+        "term": "angle_O_C_N_next",
+        "contrast": "DiD|all",
+        "estimate": "0.1817649914775233",
+        "fixed_low": "0.11807502471077207",
+        "fixed_high": "0.25124834638344745",
+        "joint_low": "0.12103715784381967",
+        "joint_high": "0.2545838661678717",
+        "valid_draws": "1000",
+        "eligible_structures": "7338",
+        "eligible_groups": "7052"
+      },
+      {
+        "outcome": "before_gly_placebo",
+        "term": "angle_CaCN",
+        "contrast": "DiD|all",
+        "estimate": "0.04000678302220877",
+        "fixed_low": "-0.05375762431903085",
+        "fixed_high": "0.132066176074402",
+        "joint_low": "-0.05591029611136582",
+        "joint_high": "0.13140806424082205",
+        "valid_draws": "1000",
+        "eligible_structures": "7339",
+        "eligible_groups": "7053"
+      },
+      {
+        "outcome": "before_gly_placebo",
+        "term": "angle_CA_C_O",
+        "contrast": "DiD|all",
+        "estimate": "-0.2175950635212926",
+        "fixed_low": "-0.29260962990605666",
+        "fixed_high": "-0.14283805227105129",
+        "joint_low": "-0.29452847379189473",
+        "joint_high": "-0.1415859374536762",
+        "valid_draws": "1000",
+        "eligible_structures": "7338",
+        "eligible_groups": "7052"
+      }
+    ]
+  },
+  "source_hashes": {
+    "NATURAL_EXPERIMENT_GROUP_AUDIT.json": "0f00764e8fc7fb7f45de05fbe0a985259b1242e193724141131e46bedf430443",
+    "CLOSING_CHECKS_TABLE.tsv": "e8e03c4e077de257c0d7e0034751a032d0a19045f054947e1747f8ea9e14ea02",
+    "CLOSING_INDEPENDENT_AUDIT.json": "42177cbe1e41f2e3f0c36d0ccd2c0e27dc0abdb56a48041ad670cb7e6a26c3b1"
+  },
+  "scope": "Reconstruction from checked processed summaries only; no refitting, new bootstrap or substitution of historical raw profiles. Observational associations. Panel C/D intervals are sensitivity intervals, not replacement primary frequentist CIs."
+}

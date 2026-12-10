@@ -1,0 +1,17 @@
+{
+ "status": "PASS",
+ "host": "shv-vnu-node3",
+ "time": "2026-12-07T11:22:17",
+ "cores": 96,
+ "orca_dir": "/home/wch002/orca_6_1_1",
+ "orca_version": "Program Version 6.1.1  -  RELEASE   -",
+ "orca_test_seconds": 5.0,
+ "mpirun": "mpirun (Open MPI) 4.1.6",
+ "xtb": "/home/wch002/conda_envs/pbm_xtb/bin/xtb",
+ "xtb_version": "* xtb version 6.7.1 (edcfbbe) compiled by 'conda@5dfe00f5fb80' on 2026-06-10",
+ "qc5_sha": "3a87b1e9236406e39155dc9280544fb57d24a45bc8dbddb19d61c09d8acb0616",
+ "design_sha": "ec069f405fbd251fc85df521823d440debc8c0dc6e3f78be33403fcfc913ae36",
+ "kit_sha256sums_sha": "3535b259afd5922063a30456d323ba6f1ad1fdb1007ba9a99976ec871f0b9bb7",
+ "ws_orca_version": "Program Version 6.1.1  -  RELEASE   -",
+ "ompi_binding": "none"
+}

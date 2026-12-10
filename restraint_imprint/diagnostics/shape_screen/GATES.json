@@ -1,0 +1,102 @@
+{
+ "all_pass": true,
+ "results": {
+  "M2-GB3": {
+   "V3_HARMONIC": {
+    "lambda0_identity": true,
+    "harmonic_equals_M4_v3": true,
+    "lambda1_per_term_numpy": true,
+    "lambda1_worst_rel": 8.803627365589349e-15,
+    "finite_difference": true,
+    "fd_worst_rel": 3.3723318201633854e-07,
+    "serialization": true,
+    "cuda": true,
+    "ns_per_day": 651.4,
+    "PASS": true
+   },
+   "V3_HUBER": {
+    "lambda0_identity": true,
+    "lambda1_per_term_numpy": true,
+    "lambda1_worst_rel": 1.771139483585125e-15,
+    "finite_difference": true,
+    "fd_worst_rel": 3.3723318201633854e-07,
+    "serialization": true,
+    "cuda": true,
+    "ns_per_day": 435.7,
+    "PASS": true
+   },
+   "V3_SATURATING": {
+    "lambda0_identity": true,
+    "lambda1_per_term_numpy": true,
+    "lambda1_worst_rel": 1.7072938196872672e-15,
+    "finite_difference": true,
+    "fd_worst_rel": 9.61576960488874e-06,
+    "serialization": true,
+    "cuda": false,
+    "cuda_error": "Particle coordinate is NaN.  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#nan",
+    "status": "EXCLUDED: failed gate 6 (NaN); bounded potential (2RT) cannot hold covalent geometry",
+    "PASS": false
+   },
+   "V3_FLATBOTTOM": {
+    "lambda0_identity": true,
+    "lambda1_per_term_numpy": true,
+    "lambda1_worst_rel": 0.0,
+    "finite_difference": true,
+    "fd_worst_rel": 1.7084599459337605e-06,
+    "serialization": true,
+    "cuda": true,
+    "ns_per_day": 703.0,
+    "PASS": true
+   }
+  },
+  "M2-UBQ": {
+   "V3_HARMONIC": {
+    "lambda0_identity": true,
+    "harmonic_equals_M4_v3": true,
+    "lambda1_per_term_numpy": true,
+    "lambda1_worst_rel": 4.319997653430672e-15,
+    "finite_difference": true,
+    "fd_worst_rel": 4.208196745736359e-06,
+    "serialization": true,
+    "cuda": true,
+    "ns_per_day": 669.2,
+    "PASS": true
+   },
+   "V3_HUBER": {
+    "lambda0_identity": true,
+    "lambda1_per_term_numpy": true,
+    "lambda1_worst_rel": 1.88306442428587e-15,
+    "finite_difference": true,
+    "fd_worst_rel": 4.208196745736359e-06,
+    "serialization": true,
+    "cuda": true,
+    "ns_per_day": 692.8,
+    "PASS": true
+   },
+   "V3_SATURATING": {
+    "lambda0_identity": true,
+    "lambda1_per_term_numpy": true,
+    "lambda1_worst_rel": 3.704632711414254e-15,
+    "finite_difference": true,
+    "fd_worst_rel": 1.3979047051275461e-05,
+    "serialization": true,
+    "cuda": false,
+    "cuda_error": "Particle coordinate is NaN.  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#nan",
+    "status": "EXCLUDED: failed gate 6 (NaN); bounded potential (2RT) cannot hold covalent geometry",
+    "PASS": false
+   },
+   "V3_FLATBOTTOM": {
+    "lambda0_identity": true,
+    "lambda1_per_term_numpy": true,
+    "lambda1_worst_rel": 0.0,
+    "finite_difference": true,
+    "fd_worst_rel": 4.191748098503201e-05,
+    "serialization": true,
+    "cuda": true,
+    "ns_per_day": 411.4,
+    "PASS": true
+   }
+  }
+ },
+ "build_sha": "ad5716b38fe043c16d39b7ff612a189931bcb6703220f620a468f49a84957da2"
+}

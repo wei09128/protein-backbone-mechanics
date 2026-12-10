@@ -1,0 +1,61 @@
+{
+  "sources": {
+    "Figure1": {
+      "A": "schematic",
+      "B": "STRUCTURE_VALUES.tsv",
+      "C": "STRUCTURE_VALUES.tsv (band means; exploratory)",
+      "D": "STRUCTURE_VALUES.tsv",
+      "E": "INDEPENDENT_REVIEW.json mean_of_structure_matrices",
+      "F": "derived from E (descriptive)",
+      "G": "STRUCTURE_VALUES.tsv matrix_mae, identity_mae",
+      "H": "ledger T6 (4YCA pilot; failed half-amplitude comparison)"
+    },
+    "Figure2": {
+      "A": "LINK_ANGLE_DIFF.tsv; DEL-OXT block (README)",
+      "B": "SITE_PREDICTIONS.tsv (4YCA, 18 before-Pro junctions; post hoc)",
+      "C": "SITE_PREDICTIONS.tsv (4YCA, 18 before-Pro junctions; post hoc)",
+      "D": "PREDICTION_METHODS.tsv",
+      "E": "CLOSING_CHECKS.json before_pro; PAIR controlled values (N17)",
+      "F": "CLOSING_CHECKS.json before_pro new_minus_old by band (exploratory)",
+      "G": "CLOSING_CHECKS.json before_gly_placebo vs before_pro",
+      "H": "ledger N8 (sum3 +0.003 [−0.007, 0.013]; late +0.001); SITE/PAIR controlled mean; LINK_ANGLE_DIFF.tsv"
+    },
+    "Figure3": {
+      "A": "structure_scores.tsv (blank), 200-build bins",
+      "B": "structure_scores.tsv; FIGURE2_VALUES.json A (sequence-group bootstrap)",
+      "C": "FIGURE2_VALUES.json A; scramble_estimates.tsv (original-feature run; blank-feature summary mean 0.010, range −0.08–0.11)",
+      "D": "FIGURE2_VALUES.json B (sequence-group bootstrap)",
+      "E": "SI Table S2a (si_tables_blank_out; structure bootstrap)",
+      "F": "structure_scores.tsv yearly means",
+      "G": "structure_scores.tsv by REFMAC version (version parsing as original)",
+      "H": "old_vs_corrected_rdd.tsv (settings match; script versions differ)"
+    },
+    "Figure4": {
+      "A": "signal_vs_noise_summary.json group_surfaces (no intervals)",
+      "B": "signal_vs_noise_summary.json strata",
+      "C": "FIGURE_VALUES.tsv panels A–B (sequence-component bootstrap; 322 / 140 groups)",
+      "D": "FIGURE_VALUES.tsv panel D (shared component weights)",
+      "E": "E6 PAIR_AUDIT.json and final geometries (SI-level evidence)",
+      "F": "FIGURE_VALUES.tsv panel C (all strata)",
+      "G": "QM_TERM_VALUES.tsv (archived MechLib-QM-Q1-v1; exploratory centred analysis, all 11 terms)",
+      "H": "MD_PAIRED_VALUES.tsv (released v1; 3 seed pairs, t-interval)"
+    }
+  },
+  "inputs": {
+    "struct": "/tmp/claude-0/-home-claude/6328c62f-2005-5cf4-9a91-72552cb7c210/scratchpad/fig1/PBM_TRANSMISSION_FIGURE1_v1/STRUCTURE_VALUES.tsv",
+    "review": "/tmp/claude-0/-home-claude/6328c62f-2005-5cf4-9a91-72552cb7c210/scratchpad/fig1/PBM_TRANSMISSION_FIGURE1_v1/INDEPENDENT_REVIEW.json",
+    "site_pred": "/tmp/claude-0/-home-claude/6328c62f-2005-5cf4-9a91-72552cb7c210/scratchpad/ppd/PBM_PTRANS_PREDICTION_AND_DICTIONARY_v1/SITE_PREDICTIONS.tsv",
+    "pred_methods": "/tmp/claude-0/-home-claude/6328c62f-2005-5cf4-9a91-72552cb7c210/scratchpad/ppd/PBM_PTRANS_PREDICTION_AND_DICTIONARY_v1/PREDICTION_METHODS.tsv",
+    "link_diff": "/tmp/claude-0/-home-claude/6328c62f-2005-5cf4-9a91-72552cb7c210/scratchpad/ppd/PBM_PTRANS_PREDICTION_AND_DICTIONARY_v1/LINK_ANGLE_DIFF.tsv",
+    "closing": "/tmp/claude-0/-home-claude/6328c62f-2005-5cf4-9a91-72552cb7c210/scratchpad/req2/pbm_required_checks.mvof9b/ptrans_checks/CLOSING_CHECKS.json",
+    "scores": "/tmp/claude-0/-home-claude/6328c62f-2005-5cf4-9a91-72552cb7c210/scratchpad/req2/pbm_required_checks.mvof9b/returned_status/pbm_rdd_did_blank_v1/structure_scores.tsv",
+    "groups": "/tmp/claude-0/-home-claude/6328c62f-2005-5cf4-9a91-72552cb7c210/scratchpad/req2/pbm_required_checks.mvof9b/ptrans_checks/before_pro_structure_scores.tsv",
+    "fig2vals": "/tmp/claude-0/-home-claude/6328c62f-2005-5cf4-9a91-72552cb7c210/scratchpad/ms11/PBM_MANUSCRIPT_UPDATE_v1_1/figures/FIGURE2_VALUES.json",
+    "scramble": "/tmp/claude-0/-home-claude/6328c62f-2005-5cf4-9a91-72552cb7c210/scratchpad/req2/pbm_required_checks.mvof9b/returned_status/pbm_rdd_scramble_results_v1/scramble_estimates.tsv",
+    "e1": "/tmp/claude-0/-home-claude/6328c62f-2005-5cf4-9a91-72552cb7c210/scratchpad/ms11/PBM_MANUSCRIPT_UPDATE_v1_1/supporting_values/signal_vs_noise_summary.json",
+    "bench": "/tmp/claude-0/-home-claude/6328c62f-2005-5cf4-9a91-72552cb7c210/scratchpad/e6f3/PBM_FIGURE3_BENCHMARK_v1/FIGURE_VALUES.tsv",
+    "qm": "/tmp/claude-0/-home-claude/6328c62f-2005-5cf4-9a91-72552cb7c210/scratchpad/phys/PBM_PHYSICS_EVIDENCE_REVIEW_v1/QM_TERM_VALUES.tsv",
+    "md": "/tmp/claude-0/-home-claude/6328c62f-2005-5cf4-9a91-72552cb7c210/scratchpad/phys/PBM_PHYSICS_EVIDENCE_REVIEW_v1/MD_PAIRED_VALUES.tsv",
+    "e6": "/tmp/claude-0/-home-claude/6328c62f-2005-5cf4-9a91-72552cb7c210/scratchpad/e6r/pbm_e6_fine_grid.wtJGLI/PAIR_AUDIT.json"
+  }
+}

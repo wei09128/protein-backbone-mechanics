@@ -1,0 +1,25 @@
+{
+  "basis": "def2-tzvp",
+  "k": 8,
+  "residues": 20,
+  "workers": 5,
+  "processes_per_worker": 4,
+  "seconds_per_case": {
+    "def2-tzvp": 31147.075,
+    "def2-svp": 3821.8999999999996
+  },
+  "ladder": [
+    {
+      "basis": "def2-tzvp",
+      "k": 8,
+      "residues": 20,
+      "projected_days": 11.2
+    }
+  ],
+  "basis_allowance": null,
+  "spec_sha": "31edca32bea46f2d456c767296a65b242ea6123f59e6be1f259ed9217b7d0968",
+  "points_sha": "b8e2cedd27eba2a0f21b1799be3a997c1662d22c18f112bf87eefd870df54186",
+  "qc5_sha": "3a87b1e9236406e39155dc9280544fb57d24a45bc8dbddb19d61c09d8acb0616",
+  "basis_rule_sha": "f6022f0396a2dd12f60eca543b9620ed900240e3708e90da94873c2c936991e9",
+  "time": "2026-11-24T13:26:31"
+}

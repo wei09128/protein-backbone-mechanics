@@ -1,0 +1,95 @@
+{
+ "locked_at": "2026-11-13 11:15:38",
+ "production_ns": 100.0,
+ "timestep_fs": 4.0,
+ "hmr": true,
+ "seeds": [
+  2026111301,
+  2026111302,
+  2026111303,
+  2026111304,
+  2026111305,
+  2026111306,
+  2026111307,
+  2026111308
+ ],
+ "cases": [
+  "M2-GB3",
+  "M2-UBQ"
+ ],
+ "arms": [
+  "AMBER_FIXED",
+  "MECHLIB_V2",
+  "MECHLIB_V3"
+ ],
+ "registered_pending_arms": [],
+ "protocol": {
+  "temperature_K": 298.0,
+  "pressure_bar": 1.0,
+  "friction_per_ps": 1.0,
+  "barostat_interval_steps": 25,
+  "minimize_tolerance_kJ_mol_nm": 10.0,
+  "minimize_max_iterations": 5000,
+  "nvt_ps": 100.0,
+  "nvt_timestep_fs": 1.0,
+  "nvt_restraint_kJ_mol_nm2": 1000.0,
+  "npt_restrained_stages": [
+   [
+    1000.0,
+    250.0
+   ],
+   [
+    100.0,
+    250.0
+   ],
+   [
+    10.0,
+    250.0
+   ]
+  ],
+  "npt_unrestrained_ps": 1000.0,
+  "production_chunk_ns": 10.0,
+  "frame_interval_ps": 10.0,
+  "state_interval_ps": 10.0,
+  "hmr_hydrogen_mass_amu": 3.024
+ },
+ "runner_sha256": "0e7befb5bc500e8ea5dd5d48771c1c57a91a6c4827970eef6b60c08cd81c2956",
+ "scorer_sha256": "c62bb395f62d7cb9c2fe05326db53aada604d81a9be1cee11d46d269a7a6d30a",
+ "builder_sha256": "7df8f9d18c86feb00a3cf2e35630539a8d29aa015d65cdd60643e3aac95489ee",
+ "protocol_doc_sha256": "c9c1a6b2252ee35a31467a785a3cce34555900da8c97d2b26fe5d88a36d19d12",
+ "systems_sha256": {
+  "M2-GB3/AMBER_FIXED": "ce21730a6fdde565f0ce32db31c8d57675f0aa1621c79a60393946edc343d409",
+  "M2-GB3/MECHLIB_V2": "c06c8d9f6c41181a8a5a39f62b1ec8929030be1597246056d02f6ab99e9fcf01",
+  "M2-UBQ/AMBER_FIXED": "eb99b46865bda56371935a3a18c74806c3924ca5c201db4ab8ed86c975246e00",
+  "M2-UBQ/MECHLIB_V2": "77fc87ac6a24ae9c924b5faac6d6bab0ad6a86c0e7ec3099102357ca1dbf8776",
+  "M2-GB3/MECHLIB_V3": "0799a97be9ce19e6b2c6e4f5479c616c3e3f2b8fe1cd0ffb529d9d879c40b4df",
+  "M2-UBQ/MECHLIB_V3": "da2dac36eca46602c012d189a7f32c4a4dac5edc2381cac7337c99f04cb3c87e"
+ },
+ "library_sha256": {
+  "MECHLIB_V2": "ef7b86b359c84492a0be791de52a1e64112a0153142b9f9f5a0417448d2731b1",
+  "MECHLIB_V3": "8404d010e9117b078524a781c9b73073b7116200b980b237dc7b0570831cd7f3"
+ },
+ "nmr_scored_before_lock": false,
+ "amendments": [
+  {
+   "id": 1,
+   "applied_at": "2026-11-13 15:37:31",
+   "change": "MECHLIB_V3 arm added as registered in M4_PROTOCOL.md (same seeds, velocities, protocol)",
+   "v3_frames_before": 0,
+   "v3_targets": "/mnt/c/Wei/PBM/pbm_mechlib_v3.s37m8h/MECHLIB_V3_TARGETS.npz"
+  },
+  {
+   "id": 2,
+   "name": "A2",
+   "applied_at": "2026-11-16 09:46:06",
+   "change": "production per lineage 150.0 -> 100.0 ns (seeds, arms, protocol unchanged); AMBER chunks beyond the new length are kept and never scored; recommended 8 workers, seed-major order",
+   "reason": "throughput (16 workers ~540 ns/day); decided before any MechLib production frame and before any scoring",
+   "previous": {
+    "production_ns": 150.0,
+    "runner_sha256": "ea6dc386aa5b20aecae87647fbae5944b79be2e1fa10e4ba9d3f0da5edba070d",
+    "protocol_doc_sha256": "e3818bc6b3a3101929acca2e4604b6642fb28d5deca62410954099a9895e6dbc"
+   },
+   "mechlib_frames_before": 0
+  }
+ ]
+}

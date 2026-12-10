@@ -1,0 +1,26 @@
+{
+  "per_angle": {
+    "angle_CaCN": {
+      "shape_sd_svp_minus_tzvp": 0.4115,
+      "delta_b_slope": 0.5849
+    },
+    "angle_O_C_N": {
+      "shape_sd_svp_minus_tzvp": 0.0211,
+      "delta_b_slope": 0.0405
+    },
+    "angle_CA_C_O": {
+      "shape_sd_svp_minus_tzvp": 0.3939,
+      "delta_b_slope": 0.093
+    }
+  },
+  "decision": {
+    "rule_basis": "def2-tzvp",
+    "threshold_deg": 0.1
+  },
+  "seconds_per_case": {
+    "def2-tzvp": 35354.375,
+    "def2-svp": 3751.7749999999996
+  },
+  "qc5_sha": "3a87b1e9236406e39155dc9280544fb57d24a45bc8dbddb19d61c09d8acb0616",
+  "time": "2026-11-20T08:47:15"
+}

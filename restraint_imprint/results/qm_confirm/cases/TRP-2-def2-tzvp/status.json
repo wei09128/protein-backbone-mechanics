@@ -1,0 +1,32 @@
+{
+  "case_id": "TRP-2-def2-tzvp",
+  "residue": "TRP",
+  "order": 2,
+  "basis": "def2-tzvp",
+  "phi": -155.0,
+  "psi": 165.0,
+  "status": "FAIL",
+  "method": "! wB97X-D3 def2-TZVP RIJONX def2/J VeryTightSCF DEFGRID3 CPCM(water) VeryTightOpt Opt",
+  "qc5_sha": "3a87b1e9236406e39155dc9280544fb57d24a45bc8dbddb19d61c09d8acb0616",
+  "orca": "Program Version 6.1.1  -  RELEASE   -",
+  "xtb": "connectivity changed; tleap start used",
+  "xtb_seconds": 6.8,
+  "opt_seconds": 772932.8,
+  "opt_restarts": 0,
+  "opt_cycles": 195,
+  "opt_end": "CONVERGED",
+  "stationarity_1": {
+    "max_angle_change": 0.00032,
+    "max_bond_change": 5e-06,
+    "cycles": 1
+  },
+  "stationarity_seconds": 5918.5,
+  "final_energy": -1105.883017941652,
+  "residual_gradient": {
+    "rms": 2.0409976997741206e-06,
+    "max": 1.2385172693743919e-05
+  },
+  "gradient_seconds": 8908.6,
+  "failure": "CONNECTIVITY_CHANGED",
+  "seconds_total": 787766.7
+}

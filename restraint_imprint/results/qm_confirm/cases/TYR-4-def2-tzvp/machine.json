@@ -1,0 +1,7 @@
+{
+ "host": "shv-vnu-node1",
+ "slurm_job": "3817",
+ "chunk": "1/4",
+ "list": "CLUSTER_LIST.txt",
+ "finished": "2026-12-09T09:36:45"
+}

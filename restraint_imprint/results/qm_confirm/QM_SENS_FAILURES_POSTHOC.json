@@ -1,0 +1,166 @@
+{
+ "note": "POST HOC, not registered; decides nothing",
+ "failed": [
+  "HIS-2 (phi -155, psi 165)",
+  "LEU-3 (phi -155, psi 135)",
+  "PHE-2 (phi -145, psi 155)",
+  "PHE-5 (phi -155, psi 145)",
+  "TRP-2 (phi -155, psi 165)",
+  "TRP-5 (phi -125, psi 145)",
+  "TYR-2 (phi -155, psi 155)",
+  "TYR-4 (phi -145, psi 135)",
+  "TYR-7 (phi -145, psi 145)"
+ ],
+ "A_all_passing": {
+  "G": 20,
+  "n": 151,
+  "angles": {
+   "angle_CaCN": {
+    "verdict": "v2 supported",
+    "slope": 0.602,
+    "interval": [
+     0.51,
+     0.694
+    ],
+    "r": 0.853,
+    "holm": {
+     "rho": 0.982,
+     "one": 2.51e-08,
+     "rho_holm": 1.0,
+     "one_holm": 7.54e-08
+    }
+   },
+   "angle_O_C_N": {
+    "verdict": "pattern not reproduced by QM",
+    "slope": 0.038,
+    "interval": [
+     -0.015,
+     0.092
+    ],
+    "r": 0.123,
+    "holm": null
+   },
+   "angle_CA_C_O": {
+    "verdict": "inconclusive",
+    "slope": 0.876,
+    "interval": [
+     0.776,
+     0.976
+    ],
+    "r": 0.907,
+    "holm": {
+     "rho": 2.93e-06,
+     "one": 0.0174,
+     "rho_holm": 8.78e-06,
+     "one_holm": 0.0347
+    }
+   }
+  }
+ },
+ "B_complete_residues_only": {
+  "dropped_residues": [
+   "HIS",
+   "LEU",
+   "PHE",
+   "TRP",
+   "TYR"
+  ],
+  "G": 15,
+  "n": 120,
+  "angles": {
+   "angle_CaCN": {
+    "verdict": "v2 supported",
+    "slope": 0.59,
+    "interval": [
+     0.48,
+     0.7
+    ],
+    "r": 0.846,
+    "holm": {
+     "rho": 0.828,
+     "one": 1.37e-06,
+     "rho_holm": 1.0,
+     "one_holm": 4.11e-06
+    }
+   },
+   "angle_O_C_N": {
+    "verdict": "pattern not reproduced by QM",
+    "slope": 0.042,
+    "interval": [
+     -0.025,
+     0.108
+    ],
+    "r": 0.128,
+    "holm": null
+   },
+   "angle_CA_C_O": {
+    "verdict": "inconclusive",
+    "slope": 0.873,
+    "interval": [
+     0.75,
+     0.997
+    ],
+    "r": 0.902,
+    "holm": {
+     "rho": 9.88e-05,
+     "one": 0.0448,
+     "rho_holm": 0.000296,
+     "one_holm": 0.0897
+    }
+   }
+  }
+ },
+ "C_without_failure_region": {
+  "region": "phi <= -125 and psi >= 135",
+  "G": 20,
+  "n": 123,
+  "angles": {
+   "angle_CaCN": {
+    "verdict": "inconclusive",
+    "slope": 0.715,
+    "interval": [
+     0.607,
+     0.823
+    ],
+    "r": 0.894,
+    "holm": {
+     "rho": 0.0391,
+     "one": 2.54e-05,
+     "rho_holm": 0.0782,
+     "one_holm": 7.62e-05
+    }
+   },
+   "angle_O_C_N": {
+    "verdict": "pattern not reproduced by QM",
+    "slope": 0.064,
+    "interval": [
+     -0.018,
+     0.146
+    ],
+    "r": 0.157,
+    "holm": null
+   },
+   "angle_CA_C_O": {
+    "verdict": "v3 supported",
+    "slope": 0.907,
+    "interval": [
+     0.8,
+     1.015
+    ],
+    "r": 0.912,
+    "holm": {
+     "rho": 2.23e-06,
+     "one": 0.0875,
+     "rho_holm": 6.69e-06,
+     "one_holm": 0.175
+    }
+   }
+  }
+ },
+ "rho": {
+  "angle_CaCN": 0.601,
+  "angle_O_C_N": 0.632,
+  "angle_CA_C_O": 0.564
+ },
+ "A_reproduces_registered_result": true
+}
