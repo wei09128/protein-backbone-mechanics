@@ -191,7 +191,7 @@ All structures analysed are public Protein Data Bank entries, used with their de
 
 ## Code availability
 
-Analysis code for every result, the checksummed analysis kits and the figure-generating code are available at https://github.com/wei09128/protein-backbone-mechanics/tree/main/restraint_imprint (commit [TO FILL]) and archived at Zenodo ([DOI TO FILL]).
+Analysis code for every result, the checksummed analysis kits and the figure-generating code are available at https://github.com/wei09128/protein-backbone-mechanics/tree/main/restraint_imprint (release v1.0-natcommun).
 
 ## Author contributions
 
