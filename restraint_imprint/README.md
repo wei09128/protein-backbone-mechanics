@@ -22,6 +22,14 @@ specification's SHA-256 before reading data. Table S16 of the Supporting informa
   final geometries, scorer output and the post hoc exclusion check), M4 MD/NMR scores, and the earlier analyses.
 - `registered_predictions/PREDICTIONS.tsv` swap forecast frozen before refinement (8b3f6277...).
 - `reserve_split/` structures set aside for future environment-resolved work (decision DEC5).
+- `analysis/` the analyses behind Figures 1-3, as run:
+  - `controlled_response/` complete signed-response run records for 4AQO and 4YCA (per-structure values and matrix
+    code for all 19 structures are in `kits/PBM_SWAP_v1` and `kits/PBM_REFMAC_RESPONSE_v1/inputs/PHENIX_STRUCTURE_VALUES.tsv`);
+  - `archive/` PHENIX adoption and CCP4 2018 analyses (RDD, DiD, event study, family trends, PTRANS) and the closing
+    checks with per-structure scores and headers;
+  - `clean_benchmark/` training rebuild (5,926 training chains), held-out scoring (1,295 structures with components
+    and refinement strata), E1 context prediction and the clean benchmark results;
+  - `LARGE_FILES.tsv` files too large for GitHub, by size and SHA-256 (available from the authors).
 - `diagnostics/` exploratory analyses that decide nothing (QM design simulation, v3 shrinkage, potential-shape screen).
 - `SHA256SUMS.txt` checksums of every file here.
 
