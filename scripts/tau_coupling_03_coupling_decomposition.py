@@ -41,9 +41,9 @@ We compute this for:
 Then we map WHERE the coupling is strongest on the Ramachandran plane.
 
 Usage:
-  python paper3_03_coupling_decomposition.py \\
+  python tau_coupling_03_coupling_decomposition.py \\
       --csv /mnt/f/Protein_Folding/v6_GeometryDeformation/features.csv \\
-      --out ./paper3_coupling/ --bin_size 10
+      --out ./tau_coupling_coupling/ --bin_size 10
 
 Author: Wei (Cvek Lab, LSUS)
 """
@@ -776,7 +776,7 @@ def main():
     ap = argparse.ArgumentParser(
         description='Paper 3 — Coupling structure decomposition')
     ap.add_argument('--csv', required=True)
-    ap.add_argument('--out', default='./paper3_coupling')
+    ap.add_argument('--out', default='./tau_coupling_coupling')
     ap.add_argument('--bin_size', type=int, default=10,
                     help='Ramachandran bin size in degrees (default: 10)')
     args = ap.parse_args()

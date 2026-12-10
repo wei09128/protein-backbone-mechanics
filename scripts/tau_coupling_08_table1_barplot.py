@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-paper3_08_table1_barplot.py
+tau_coupling_08_table1_barplot.py
 
 Converts Table 1 (GAM-based coupling decomposition, ΔR²_coupling per
 observable) into a horizontal bar chart with 95% CI error bars, per the

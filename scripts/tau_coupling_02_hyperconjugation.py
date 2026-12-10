@@ -30,10 +30,10 @@ This script:
      (the excess bond-angle variance in VAL/ILE/THR vs LEU/MET/PHE)
 
 Usage:
-  python paper3_02_hyperconjugation.py \\
+  python tau_coupling_02_hyperconjugation.py \\
       --csv /mnt/f/Protein_Folding/v6_GeometryDeformation/features.csv \\
       --pdb_dir /mnt/f/Protein_Folding/pdb_cache \\
-      --out ./paper3_hyperconj/ --max_pdbs 5
+      --out ./tau_coupling_hyperconj/ --max_pdbs 5
 
 Author: Wei (Cvek Lab, LSUS)
 """
@@ -722,7 +722,7 @@ def main():
         description='Paper 3 — Hyperconjugation geometry extraction')
     ap.add_argument('--csv', required=True)
     ap.add_argument('--pdb_dir', required=True)
-    ap.add_argument('--out', default='./paper3_hyperconj')
+    ap.add_argument('--out', default='./tau_coupling_hyperconj')
     ap.add_argument('--max_pdbs', type=int, default=None)
     ap.add_argument('--workers', type=int, default=None)
     args = ap.parse_args()

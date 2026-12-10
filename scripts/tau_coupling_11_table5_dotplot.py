@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-paper3_11_table5_dotplot.py
+tau_coupling_11_table5_dotplot.py
 Converts Table 5 (QM descriptors do not improve prediction beyond phi/psi)
 into a dot plot. Values hardcoded from the published table; see note in
-paper3_08 script. Inequality values (<, <=) are plotted at the stated
+tau_coupling_08 script. Inequality values (<, <=) are plotted at the stated
 bound and annotated accordingly -- these are upper bounds, not point
 estimates, so no error bars are drawn for them.
 """

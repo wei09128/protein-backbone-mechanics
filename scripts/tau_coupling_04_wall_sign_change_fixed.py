@@ -28,10 +28,10 @@ Concretely:
      Gly/Pro/β-branched.
 
 Usage:
-  python paper3_04_wall_sign_change.py \
-      --coupling_dir ./paper3_coupling/ \
+  python tau_coupling_04_wall_sign_change.py \
+      --coupling_dir ./tau_coupling_coupling/ \
       --csv /mnt/f/Protein_Folding/v8_g/p3.csv \
-      --out ./paper3_walls/ --bin_size 10
+      --out ./tau_coupling_walls/ --bin_size 10
 
 Author: Wei (Cvek Lab, LSUS)
 """
@@ -660,7 +660,7 @@ def main():
     ap = argparse.ArgumentParser(
         description='Paper 3 — Steric wall sign-change analysis')
     ap.add_argument('--csv', required=True, help='features CSV (p3.csv)')
-    ap.add_argument('--out', default='./paper3_walls')
+    ap.add_argument('--out', default='./tau_coupling_walls')
     ap.add_argument('--bin_size', type=int, default=10)
     args = ap.parse_args()
     

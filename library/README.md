@@ -27,7 +27,7 @@ This repository contains the data, code, and geometry library for a four-paper s
 *Figure 1: The 3-layer mechanical model of backbone geometry.*
 ![Paper 2 Results](figures/paper2_F0.png)
 *Figure 2: The three-channel mechanical hierarchy showing how N–Cα–C (τ) bond angles vary systematically with (φ,ψ)*
-![Paper 3 Results](figures/paper3_F0.png)
+![Paper 3 Results](figures/tau_coupling_F0.png)
 *Figure 3: Analysis of φ × ψ coupling and the geometric redundancy of quantum mechanical corrections.*
 ![Paper 4 Results](figures/paper4_F0.png)
 *Figure 4: Performance of the CDL as a drop-in replacement, demonstrating the reduction in phantom strain.*
@@ -140,13 +140,13 @@ protein-backbone-geometry/
 │   ├── paper2_f2_assembly.py                      # Figure 2 panel assembly
 │   ├── paper2_f3_assembly.py                      # Figure 3 panel assembly
 │
-│   # paper3  Coupling structure
-│   ├── paper3_01_npi_star_geometry.py             # n→π* orbital overlap extraction
-│   ├── paper3_02_hyperconjugation.py              # σ→σ* hyperconjugation geometry
-│   ├── paper3_03_coupling_decomposition.py        # Two-way ANOVA decomposition
-│   ├── paper3_04_wall_sign_change.py              # Sign-change test at steric walls
-│   ├── paper3_05_comprehensive.py                 # Resolution, per-residue, SS, energy analyses
-│   ├── paper3_06_gam_coupling.py                  # GAM-based corrected decomposition
+│   # tau_coupling (formerly paper3)  Coupling structure
+│   ├── tau_coupling_01_npi_star_geometry.py             # n→π* orbital overlap extraction
+│   ├── tau_coupling_02_hyperconjugation.py              # σ→σ* hyperconjugation geometry
+│   ├── tau_coupling_03_coupling_decomposition.py        # Two-way ANOVA decomposition
+│   ├── tau_coupling_04_wall_sign_change.py              # Sign-change test at steric walls
+│   ├── tau_coupling_05_comprehensive.py                 # Resolution, per-residue, SS, energy analyses
+│   ├── tau_coupling_06_gam_coupling.py                  # GAM-based corrected decomposition
 │
 │   # paper4  Geometry library
 │   ├── paper4_01_constant_library.py              # Library extraction

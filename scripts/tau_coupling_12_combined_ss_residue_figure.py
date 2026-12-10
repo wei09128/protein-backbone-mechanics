@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-paper3_12_combined_ss_residue_figure.py
+tau_coupling_12_combined_ss_residue_figure.py
 
 Combines the Table 2 (secondary structure) and Table 3 (residue class)
 conversions into a single two-panel figure, per the feedback doc's
 suggested figure order: "Figure 4: Secondary structure + residue-
 dependence (current Tables 2+3)". Supersedes running
-paper3_09_table2_barplot.py and paper3_10_table3_barplot.py separately
+tau_coupling_09_table2_barplot.py and tau_coupling_10_table3_barplot.py separately
 if you want the merged version for the main text; those two scripts
 still work standalone if you'd rather keep them as separate figures.
 """

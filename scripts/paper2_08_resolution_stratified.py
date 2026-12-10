@@ -18,7 +18,7 @@ If R²(local) rises sharply at sub-1.2 Å → Paper 3 is alive.
 If R²(local) stays flat even at sub-1.0 Å → bond lengths are invariant.
 
 Usage:
-  python paper3_resolution_stratified.py \
+  python tau_coupling_resolution_stratified.py \
       --bonds ./scoping/bond_lengths.csv \
       --pdb_dir /path/to/pdb_cache \
       --out ./scoping_resolution/
@@ -39,14 +39,14 @@ from scipy import stats as sp_stats
 # Reuse feature engineering from the scoping script
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 try:
-    from paper3_bond_length_scoping import (
+    from tau_coupling_bond_length_scoping import (
         engineer_features, run_anova_decomposition,
         BLOCK_A_COLS, BLOCK_B_COLS, BOND_NAMES, BOND_LABELS,
     )
     HAVE_SCOPING = True
 except ImportError:
     HAVE_SCOPING = False
-    print("WARNING: paper3_bond_length_scoping.py not found in same directory.")
+    print("WARNING: tau_coupling_bond_length_scoping.py not found in same directory.")
     print("         Will use inline feature engineering (reduced feature set).")
 
 

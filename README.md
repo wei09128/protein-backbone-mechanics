@@ -1,4 +1,4 @@
-# Protein Backbone Mechanics: A Four-Paper Series
+# Protein Backbone Mechanics
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
@@ -13,14 +13,16 @@ Louisiana State University Health Sciences Center, Shreveport
 
 ## Overview
 
-This repository contains the data, code, and geometry library for a four-paper series that reinterprets protein backbone geometry as a mechanical system and delivers MechLib, a practical, conformation-dependent correction library for molecular mechanics force fields, extended to DNA.
+This repository contains the data, code, and geometry library for a series of papers that reinterprets protein backbone geometry as a mechanical system and delivers MechLib, a practical, conformation-dependent correction library for molecular mechanics force fields, extended to DNA.
 
-| Paper | Title | Key Finding |
-|:---:|---|---|
-| **I** | Protein Backbone Mechanics I: The Ramachandran Plot as a Mechanical Force Field | The Ramachandran plot behaves as a mechanical force field, with two orthogonal steric discontinuities at φ ≈ −60° and ψ ≈ −40° |
-| **II** | Protein Backbone Mechanics II: Systematic Bond-Angle Deformation Across Conformational Space | τ (N–Cα–C) varies 8.4° peak-to-peak across the Ramachandran plane; deformation is not fixed but conformation-dependent |
-| **III** | Protein Backbone Mechanics III: Geometric Coupling and Bonded Strain | φ×ψ coupling adds ΔR² = 0.3–2.7% beyond additive models; quantum-mechanical corrections (n→π*, hyperconjugation) are geometrically redundant with it |
-| **IV** | MechLib: A Conformation-Dependent Geometry Library for Protein and Nucleic Acid Backbone Mechanics | Drop-in correction library for AMBER/OPLS-AA/M/CHARMM36; reduces protein phantom strain by 38.7%, extends to the DNA sugar-phosphate backbone |
+| Paper | Title | Status | Main point |
+|---|---|---|---|
+| **τ coupling** (formerly Papers I and III) | A sampling-matched test of whether local peptide mechanics explains protein backbone bond-angle coupling | PROTEINS, in revision | Asks whether an isolated-peptide model reproduces how τ (N–Cα–C) changes with φ and ψ in proteins, comparing like with like at matched φ/ψ |
+| **II** | Systematic bond-angle deformation across conformational space | paused | τ varies 8.4° peak-to-peak across the Ramachandran plane; deformation depends on conformation and residue |
+| **MechLib** (formerly Paper IV) | MechLib: a conformation-dependent geometry library for protein and nucleic acid backbones | paused | Drop-in correction library for AMBER/OPLS-AA/M/CHARMM36, extended to the DNA backbone |
+| **Restraint imprint** | The restraint imprint: how crystallographic refinement shapes deposited protein geometry | submitted to Nature Communications | Refinement writes library geometry into deposited coordinates; correcting for it restores conformation dependence that flat dictionaries removed, and its strength differs between protein crystals and an isolated peptide in water |
+
+Earlier names: Paper I was merged into the τ-coupling paper, and files named `paper3_*` or `PaperIII` were renamed `tau_coupling_*` on 10 Dec 2026 (list in `RENAMES_20261210.md`). Files for Papers I, II and IV keep their names.
 
 **The central deliverable is MechLib** — a conformation-dependent geometry correction library that replaces the fixed backbone bond-length and bond-angle equilibria used in AMBER, CHARMM, and OPLS with values derived directly from experimental structures, for both protein and DNA backbones.
 
@@ -111,8 +113,7 @@ protein-backbone-mechanics/
 ├── manuscript/
 │   ├── paper1_rdm_v3_clear.docx
 │   ├── paper2_gd_v3_clear.docx
-│   ├── paper3_v3_JCIM_MAIN.docx
-│   ├── paper3_v3_JCIM_SI.docx
+│   ├── tau_coupling/                 # current manuscript; earlier_versions/ (Oct 2026, JCIM v3)
 │   ├── paper4_v3_JCIM_MAIN.docx
 │   └── paper4_v3_JCIM_SI.docx
 │
@@ -121,12 +122,11 @@ protein-backbone-mechanics/
 │   ├── paper2_TOC_graphic.png, paper2_figure1.png ... paper2_figure5.png,
 │   │   paper2_figure_s3_sidechain_scatter.png, paper2_table_s1.csv, paper2_s2.csv,
 │   │   paper2_table_s4_relaxing.xlsx, paper2_log.txt
-│   ├── paper3_TOC.png, paper3_figure1.png, paper3_figure1_new.png,
-│   │   paper3_figure2A.png, paper3_figure2B.png, paper3_figure3.png, paper3_figure4.png
+│   ├── tau_coupling/                 # figures, source-data package; earlier_versions/
 │   └── paper4_TOC.png, paper4_figure1_protein_amber_mechlib.png ... paper4_figure9_resolution_check.png
 │
 └── scripts/                           # Analysis pipeline, prefixed by paper (paper1_*, paper2_*,
-                                        # paper3_*, paper4_*) plus shared utilities (geom_utils.py,
+                                        # tau_coupling_*, paper4_*) plus shared utilities (geom_utils.py,
                                         # molcore.py, nerf_builder.py, pdb_loader.py,
                                         # features_collector.py, download_pdbs.py, etc.).
                                         # See scripts/ for the complete, current listing --
@@ -162,7 +162,7 @@ expected of a real, generalizable geometric regularity rather than overfitting.
 
 ## Paper Summaries
 
-### Paper I — The Ramachandran Plot as a Mechanical Force Field
+### Paper I — The Ramachandran Plot as a Mechanical Force Field (merged into τ coupling)
 Reinterprets the Ramachandran plot in explicitly mechanical terms: local (phi,psi) conformations
 represent dynamic equilibria among steric, electrostatic, and hydrogen-bonding forces, with two
 orthogonal steric discontinuities at phi ~ -60 deg and psi ~ -40 deg.
@@ -171,12 +171,17 @@ orthogonal steric discontinuities at phi ~ -60 deg and psi ~ -40 deg.
 Shows backbone bond angles are not fixed: tau (N-Ca-C) varies 8.4 deg peak-to-peak across the
 Ramachandran plane, deforming systematically with conformation and residue identity.
 
-### Paper III — Geometric Coupling and Bonded Strain
-Tests whether backbone bonded geometry separates into independent phi- and psi-dependent
-contributions. GAM decomposition shows non-additive coupling (DeltaR^2 = 0.3-2.7%), strongest
-in coil regions, with a second, independent coupling channel introduced by sidechain chi1
-rotamer state. Candidate electronic-structure explanations (n->pi*, hyperconjugation) are
-geometrically redundant with the observed coupling.
+### τ coupling (formerly Papers I and III)
+Asks whether local peptide physics explains how backbone bond angles, above all τ (N–Cα–C), couple to φ and ψ in
+proteins. Isolated-peptide models are compared with protein structures at matched φ/ψ sampling, so that differences
+cannot come from where in the Ramachandran plane each set happens to sample. Earlier versions (the GAM coupling
+analysis and the Ramachandran-mechanics paper) are kept under `manuscript/tau_coupling/earlier_versions/`.
+
+### Restraint imprint
+Measures how much of a restraint library crystallographic refinement writes into deposited coordinates, finds the
+library switch in the archive, removes the imprint by calculation and tests the result against referees that no
+candidate library could have shaped. All code, frozen specifications, the evidence ledger and results are in
+`restraint_imprint/` (see its README).
 
 ### Paper IV — MechLib
 Builds, validates, and delivers the correction library itself: consistent phantom-strain

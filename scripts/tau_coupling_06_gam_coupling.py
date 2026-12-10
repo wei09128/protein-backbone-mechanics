@@ -22,9 +22,9 @@ Because pyGAM's te() is memory-intensive, we:
   4. Cross-validate the cell-means R² on full data as a check
 
 Usage:
-  python paper3_06_gam_coupling.py \
+  python tau_coupling_06_gam_coupling.py \
       --csv /mnt/f/Protein_Folding/v8_g/p3.csv \
-      --out ./paper3_gam/ --n_sub 50000 --n_boot 20
+      --out ./tau_coupling_gam/ --n_sub 50000 --n_boot 20
 
 Author: Wei (Cvek Lab, LSUS)
 """
@@ -374,7 +374,7 @@ def main():
     ap = argparse.ArgumentParser(
         description='Paper 3 — GAM-based coupling decomposition')
     ap.add_argument('--csv', required=True)
-    ap.add_argument('--out', default='./paper3_gam')
+    ap.add_argument('--out', default='./tau_coupling_gam')
     ap.add_argument('--bin_size', type=int, default=10)
     ap.add_argument('--n_sub', type=int, default=50000,
                     help='Subsample size for GAM (default: 50K)')

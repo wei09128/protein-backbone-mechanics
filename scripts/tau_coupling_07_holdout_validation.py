@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-paper3_07_holdout_validation.py
+tau_coupling_07_holdout_validation.py
 
 Structure-level held-out predictive validation of the (phi,psi) coupling
 surface. Answers: does the full tensor-product coupling model actually
@@ -19,9 +19,9 @@ Split is by STRUCTURE (pdb_id), not by residue, to avoid leakage between
 train and test (residues from the same structure share crystal-packing /
 refinement idiosyncrasies).
 
-Usage (mirrors paper3_06_gam_coupling.py conventions):
-    python paper3_07_holdout_validation.py \
-        --csv features_lj_v3_FINAL_CLEAN.csv --out ./figures/paper3/ \
+Usage (mirrors tau_coupling_06_gam_coupling.py conventions):
+    python tau_coupling_07_holdout_validation.py \
+        --csv features_lj_v3_FINAL_CLEAN.csv --out ./figures/tau_coupling/ \
         --n_splits 20 --test_frac 0.2 --n_sub 50000
 
 Output:

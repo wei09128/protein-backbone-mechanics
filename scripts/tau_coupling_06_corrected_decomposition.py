@@ -30,9 +30,9 @@ This script uses two corrected approaches:
   ALONE cannot?"
 
 Usage:
-  python paper3_06_corrected_decomposition.py \
+  python tau_coupling_06_corrected_decomposition.py \
       --csv /mnt/f/Protein_Folding/v8_g/p3.csv \
-      --out ./paper3_corrected/ --bin_size 10
+      --out ./tau_coupling_corrected/ --bin_size 10
 
 Author: Wei (Cvek Lab, LSUS)
 """
@@ -413,7 +413,7 @@ def main():
     ap = argparse.ArgumentParser(
         description='Paper 3 — Corrected coupling decomposition')
     ap.add_argument('--csv', required=True)
-    ap.add_argument('--out', default='./paper3_corrected')
+    ap.add_argument('--out', default='./tau_coupling_corrected')
     ap.add_argument('--bin_size', type=int, default=10)
     ap.add_argument('--max_sample', type=int, default=200000,
                     help='Max sample size for OLS (default: 200K)')

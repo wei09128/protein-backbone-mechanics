@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-paper3_vs_paper1_correlation.py — Is coupling actually linked to k_eff?
+tau_coupling_vs_paper1_correlation.py — Is coupling actually linked to k_eff?
 ================================================================================
 Section 3.3 of Paper 3 currently ASSERTS that the bond-angle coupling
 reported there is "the direct manifestation" of Paper 1's k_eff curvature
@@ -17,7 +17,7 @@ population), producing the scatter plot that should either support or
 replace the current unsupported assertion in Section 3.3.
 
 Usage:
-  python paper3_vs_paper1_correlation.py --csv features_lj_FINAL_CLEAN.csv --bin_size 10
+  python tau_coupling_vs_paper1_correlation.py --csv features_lj_FINAL_CLEAN.csv --bin_size 10
 """
 
 import argparse
@@ -37,7 +37,7 @@ def wrap180(x):
 
 
 def anova2_decomposition(df, phi_col, psi_col, value_col, bin_size=10):
-    """VERBATIM from paper3_03_coupling_decomposition.py -- unchanged."""
+    """VERBATIM from tau_coupling_03_coupling_decomposition.py -- unchanged."""
     sub = df[[phi_col, psi_col, value_col]].dropna().copy()
     if len(sub) < 100:
         return None
@@ -182,7 +182,7 @@ def main():
     plt.colorbar(sc, ax=ax, label='n residues/bin')
 
     plt.tight_layout()
-    out_path = f"{args.out_dir}/paper3_vs_paper1_correlation.png"
+    out_path = f"{args.out_dir}/tau_coupling_vs_paper1_correlation.png"
     plt.savefig(out_path, dpi=300, bbox_inches='tight')
     print(f"\nSaved {out_path}")
 

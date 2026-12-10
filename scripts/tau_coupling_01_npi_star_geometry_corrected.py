@@ -29,15 +29,15 @@ Key question for Paper 3: do the residual patterns from Papers 1–2
 (the ~15–20% unexplained variance) localise to regions of strong n→π*?
 
 Usage:
-  python paper3_01_npi_star_geometry.py \
+  python tau_coupling_01_npi_star_geometry.py \
       --csv /mnt/f/Protein_Folding/v6_GeometryDeformation/features.csv \
       --pdb_dir /mnt/f/Protein_Folding/pdb_cache \
-      --out ./paper3_npi/ \
+      --out ./tau_coupling_npi/ \
       --max_pdbs 500
 
   # Quick test (5 structures):
-  python paper3_01_npi_star_geometry.py \
-      --csv features.csv --pdb_dir ./pdb_cache --out ./paper3_npi/ --max_pdbs 5
+  python tau_coupling_01_npi_star_geometry.py \
+      --csv features.csv --pdb_dir ./pdb_cache --out ./tau_coupling_npi/ --max_pdbs 5
 
 Author: Wei (Cvek Lab, LSUS)
 """
@@ -313,7 +313,7 @@ NPI_ACC_COLS = [
 
 def assign_basin(phi, psi):
     """5-way basin assignment, matching the classifier used consistently
-    elsewhere in Paper 3 (paper3_stratified_robustness.py etc.).
+    elsewhere in Paper 3 (tau_coupling_stratified_robustness.py etc.).
 
     FIXED from the original 3-way version: the original lacked a PPII
     category entirely (PPII residues, psi~150, satisfied 'psi >= 50' and
@@ -633,7 +633,7 @@ def run_analysis(df, out_dir):
       → Gly: expected weakest (flexible, no preferred geometry).
   
   Next steps depend on Q3:
-    ΔR² > 1%  → run alanine dipeptide QM benchmark (paper3_02)
+    ΔR² > 1%  → run alanine dipeptide QM benchmark (tau_coupling_02)
     ΔR² < 0.1% → n→π* is implicitly captured; look at hyperconjugation instead
 """)
     
@@ -770,7 +770,7 @@ def main():
                     help='Path to features.csv (unified)')
     ap.add_argument('--pdb_dir', required=True,
                     help='Directory containing PDB files')
-    ap.add_argument('--out', default='./paper3_npi',
+    ap.add_argument('--out', default='./tau_coupling_npi',
                     help='Output directory')
     ap.add_argument('--max_pdbs', type=int, default=None,
                     help='Limit number of PDBs for testing')

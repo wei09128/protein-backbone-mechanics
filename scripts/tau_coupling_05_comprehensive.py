@@ -25,9 +25,9 @@ Fills the remaining gaps for a complete Paper 3 manuscript:
       — E_coupling ≈ ½ k (Δθ)² where k is from Paper 2's spring constants
 
 Usage:
-  python paper3_05_comprehensive.py \
+  python tau_coupling_05_comprehensive.py \
       --csv /mnt/f/Protein_Folding/v8_g/p3_filtered.csv \
-      --out ./paper3_comprehensive/ --bin_size 10
+      --out ./tau_coupling_comprehensive/ --bin_size 10
 
 Author: Wei (Cvek Lab, LSUS)
 """
@@ -663,7 +663,7 @@ def main():
     ap = argparse.ArgumentParser(
         description='Paper 3 — Comprehensive supplementary analysis')
     ap.add_argument('--csv', required=True)
-    ap.add_argument('--out', default='./paper3_comprehensive')
+    ap.add_argument('--out', default='./tau_coupling_comprehensive')
     ap.add_argument('--bin_size', type=int, default=10)
     args = ap.parse_args()
 

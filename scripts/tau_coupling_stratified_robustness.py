@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-paper3_stratified_robustness.py — Resolution + refinement-software stratification
+tau_coupling_stratified_robustness.py — Resolution + refinement-software stratification
 ================================================================================
 Reviewer 1's explicit requirement: "The author should at least repeat the
 analysis on high/ultrahigh-resolution structures (e.g., <=1.5 A), report
@@ -8,7 +8,7 @@ refinement software/restraint libraries where possible. Without these
 controls, the ANOVA/GAM coupling values are not reliably interpretable."
 
 This reuses anova2_decomposition() VERBATIM from
-paper3_03_coupling_decomposition.py (copied, not reimplemented, to avoid
+tau_coupling_03_coupling_decomposition.py (copied, not reimplemented, to avoid
 introducing a new bug into an already-correct calculation) and reruns it
 stratified by:
   1. Resolution: <=1.5 A (ultrahigh) vs 1.5-2.0 A (standard)
@@ -19,7 +19,7 @@ Requires: resolutions.csv (PDB resolution per structure, already used for
 Paper 4's Fig 9) and access to the same pdb_cache/ directory.
 
 Usage:
-  python paper3_stratified_robustness.py \
+  python tau_coupling_stratified_robustness.py \
       --csv features_lj_FINAL_CLEAN.csv --resolutions resolutions.csv \
       --pdb_dir ./pdb_cache --bin_size 10
 """
@@ -37,7 +37,7 @@ OBSERVABLES = ['tau_deg', 'angle_NCaC', 'angle_C_CA_CB', 'angle_N_CA_CB',
 
 
 def anova2_decomposition(df, phi_col, psi_col, value_col, bin_size=10):
-    """VERBATIM copy from paper3_03_coupling_decomposition.py -- do not
+    """VERBATIM copy from tau_coupling_03_coupling_decomposition.py -- do not
     modify the core calculation, only how/where it's called from."""
     sub = df[[phi_col, psi_col, value_col]].dropna().copy()
     if len(sub) < 100:
