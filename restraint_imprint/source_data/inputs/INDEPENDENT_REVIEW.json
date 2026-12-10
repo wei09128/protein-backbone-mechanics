@@ -1,0 +1,196 @@
+{
+  "status": "PASS_INDEPENDENT_RETURN_TABLE_AUDIT",
+  "source_archive_sha256": "67f54d156233e1db5b66ca829f8245283993fddfa7d9d568d63e31a9049d3bba",
+  "source_config_sha256": "e5850dbed398ac964e814d0b73684edac96c4cd59a09ae78e763f9ba5985e072",
+  "proxy_rows_checked": 52707,
+  "primary": {
+    "estimate": 0.31455210057217853,
+    "ci95": [
+      0.2957130796900181,
+      0.3319255625807832
+    ],
+    "n_structures": 19,
+    "by_band": {
+      "gt1.0_le1.5": 7,
+      "gt1.5_le2.0": 6,
+      "le1.0": 6
+    }
+  },
+  "secondary": {
+    "estimate": 0.2946590261702572,
+    "ci95": [
+      0.2790727950609411,
+      0.3089197633121409
+    ],
+    "n_structures": 19,
+    "by_band": {
+      "gt1.0_le1.5": 7,
+      "gt1.5_le2.0": 6,
+      "le1.0": 6
+    }
+  },
+  "term_summaries": {
+    "cac": {
+      "estimate": 0.8570719895467638,
+      "ci95": [
+        0.8133826432379847,
+        0.8991134280319156
+      ],
+      "n_structures": 19,
+      "by_band": {
+        "gt1.0_le1.5": 7,
+        "gt1.5_le2.0": 6,
+        "le1.0": 6
+      }
+    },
+    "nca": {
+      "estimate": 0.8737396456258054,
+      "ci95": [
+        0.8301758351320704,
+        0.9174098052126946
+      ],
+      "n_structures": 19,
+      "by_band": {
+        "gt1.0_le1.5": 7,
+        "gt1.5_le2.0": 6,
+        "le1.0": 6
+      }
+    },
+    "cacn": {
+      "estimate": 0.4752766740812738,
+      "ci95": [
+        0.44721452240422327,
+        0.5038193763974959
+      ],
+      "n_structures": 19,
+      "by_band": {
+        "gt1.0_le1.5": 7,
+        "gt1.5_le2.0": 6,
+        "le1.0": 6
+      }
+    },
+    "tau": {
+      "estimate": 0.6264307599469385,
+      "ci95": [
+        0.5773333837198162,
+        0.6828344959602803
+      ],
+      "n_structures": 19,
+      "by_band": {
+        "gt1.0_le1.5": 7,
+        "gt1.5_le2.0": 6,
+        "le1.0": 6
+      }
+    },
+    "compensated": {
+      "estimate": 0.7699357002515308,
+      "ci95": [
+        0.7305187860837786,
+        0.8086012034363381
+      ],
+      "n_structures": 19,
+      "by_band": {
+        "gt1.0_le1.5": 7,
+        "gt1.5_le2.0": 6,
+        "le1.0": 6
+      }
+    }
+  },
+  "matrix_prediction": {
+    "matrix": {
+      "estimate": 0.05336480504002541,
+      "ci95": [
+        0.04344700353678751,
+        0.06490120536981168
+      ],
+      "n_structures": 19,
+      "by_band": {
+        "gt1.0_le1.5": 7,
+        "gt1.5_le2.0": 6,
+        "le1.0": 6
+      }
+    },
+    "identity": {
+      "estimate": 0.17024550688813803,
+      "ci95": [
+        0.14717087076600957,
+        0.19411440994402113
+      ],
+      "n_structures": 19,
+      "by_band": {
+        "gt1.0_le1.5": 7,
+        "gt1.5_le2.0": 6,
+        "le1.0": 6
+      }
+    },
+    "zero": {
+      "estimate": 0.5467421013535156,
+      "ci95": [
+        0.520741449043449,
+        0.5723758818407684
+      ],
+      "n_structures": 19,
+      "by_band": {
+        "gt1.0_le1.5": 7,
+        "gt1.5_le2.0": 6,
+        "le1.0": 6
+      }
+    },
+    "identity_minus_matrix": {
+      "estimate": 0.11688070184811261,
+      "ci95": [
+        0.09253481365318403,
+        0.1427933059008093
+      ],
+      "n_structures": 19,
+      "by_band": {
+        "gt1.0_le1.5": 7,
+        "gt1.5_le2.0": 6,
+        "le1.0": 6
+      }
+    },
+    "structures_better_than_identity": 18,
+    "mean_of_structure_matrices": [
+      [
+        0.4752766740812736,
+        -0.30002042648037003,
+        -0.28134560832303934
+      ],
+      [
+        -0.24347312646905941,
+        0.6009978085149212,
+        -0.28245564629228215
+      ],
+      [
+        -0.23131152777442712,
+        -0.30021471823078383,
+        0.5644664277445552
+      ]
+    ],
+    "median_structure_singular_values": [
+      0.9523708654807905,
+      0.8465546444320324,
+      0.0005856264984059195
+    ]
+  },
+  "stock_repeat_rmsd_A": {
+    "9QDV": 0.0,
+    "4YSL": 0.0,
+    "4KWD": 0.0
+  },
+  "excluded_structures": [
+    "3Q46",
+    "7Q0O",
+    "6STL",
+    "4KWD",
+    "2GSV"
+  ],
+  "post_run_policy": "Nine print-precision-only arms reinstated by disclosed bounded GEO audit correction; filtered-support failures remain excluded",
+  "scope": [
+    "19 complete cases from frozen 24, not a newly selected cohort",
+    "Equal structure weights; 10000 structure resamples within resolution bands, seed20261106",
+    "Main and compensation hypotheses prespecified; added matrix directions exploratory after pilots",
+    "Finite one-cycle global target edits, not converged truth geometry or per-site information fractions",
+    "Raw GEO/PDB/MTZ outputs remain on user PC; this independent audit reconstructs returned proxy/matrix tables, linked to native audits through source hashes"
+  ]
+}
