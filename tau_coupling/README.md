@@ -18,12 +18,13 @@ This folder holds everything added for the revision. Reviewer correspondence is 
 | Paper item | Results | Code |
 |---|---|---|
 | Fig. 2 (held-out atlas prediction; panel I gain by density quartile) | `r21_bins_with_local.csv`, `partition_v1_60_20_20.csv` | `r21_boundary.py`, `fig2_rebuild.py` |
-| Fig. 3 (peptide coupling, repulsion, local contacts), Table S6 | `local_contacts_ff14sb_vac.csv`, `steric_coupling_centres.csv` | `local_contacts.py`, `steric_coupling.py` |
+| Fig. 3A–F (τ and contrast maps, alanine atlas vs peptide) | `ala_atlas_maps.npz`, `fullmap_ff14sb_vac.csv`, `mapstats_ALA_ff14sb_vac.csv` | `ala_maps.py`, `gridrun.py`, `fig3_maps_repulsion.py` |
+| Fig. 3G (weakened repulsion; values from the October 2026 package) | `repulsion_contrasts.csv` | `fig3_maps_repulsion.py` |
+| Table S6 (local contacts and coupling) | `local_contacts_ff14sb_vac.csv`, `steric_coupling_centres.csv` | `local_contacts.py`, `steric_coupling.py` |
 | Fig. S3 (restraint strength: τ at the reached torsions is k-invariant) | `kscan_raw.csv`, `kscan_summary.csv` | `kscan.py`, `fig_kscan.py` |
-| Fig. 4 (τ and contrast maps, alanine atlas vs model) | `ala_atlas_maps.npz`, `fullmap_ff14sb_vac.csv`, `mapstats_ALA_ff14sb_vac.csv` | `ala_maps.py`, `gridrun.py`, `fig_maps_ala.py` |
-| Fig. 5 (matched protein vs ff14SB vacuum) | `matched_ff14sb_vac_*.csv`, `matched_nodes_ff14sb_vac.csv` | `gridrun.py`, `matched_stats.py` |
+| Fig. 4 (matched protein vs ff14SB vacuum) | `matched_ff14sb_vac_*.csv`, `matched_nodes_ff14sb_vac.csv` | `gridrun.py`, `matched_stats.py` |
 | Table S2 within-entry rows (two-way fixed effects: entry + corner) | `matched_fe_check_ff14sb_vac.csv` | `matched_fe_check.py` |
-| Fig. 6, Table S7 (ten models: six minimized, four at 300 K) | `Figure6_source_data.csv`, `matched_<model>_*.csv`, `umbrella/<model>/matched_md_*` | `gridrun.py`, `matched_residues.py`, `analyze_umbrella.py`, `fig6_models.py` |
+| Fig. 5, Table S7 (ten models: six minimized, four at 300 K) | `Figure5_source_data.csv`, `matched_<model>_*.csv`, `umbrella/<model>/matched_md_*` | `gridrun.py`, `matched_residues.py`, `analyze_umbrella.py`, `fig6_models.py` |
 | Table S5 (Fourier basis and coefficients) | `Table_S_Fourier_coefficients.csv` | `fourier_export.py` |
 | Table S8 (umbrella corner contrasts and convergence) | `umbrella/<model>/fit.json`, `corner_contrasts.csv`, `overlap_windows.csv` | `gpu_umbrella.py`, `analyze_umbrella.py`, `umbrella_diagnostics.py` |
 | Table S9 (cryo-EM, NMR, AlphaFold DB; amyloid counted) | `r22_*_summary.csv`, `r22_*_unitmeans.csv` (unit lists), `amyloid_*.csv` | `r22_cohorts.py`, `r22_analyze.py`, `r22_amyloid_*.py` |

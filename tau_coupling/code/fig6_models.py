@@ -65,9 +65,9 @@ axes[0].text(-0.62, 3.6, "300 K MD", transform=axes[0].get_yaxis_transform(), co
 axes[0].set_ylim(-0.7, 11.6)
 fig.supxlabel("Matched residual, protein − model (°)", fontsize=9, y=-0.02)
 OUT.mkdir(parents=True, exist_ok=True)
-fn = OUT / "Figure6_models.png"
+fn = OUT / "Figure5_models.png"
 fig.savefig(fn)
-D.to_csv(OUT / "Figure6_source_data.csv", index=False)
+D.to_csv(OUT / "Figure5_source_data.csv", index=False)
 
 from PIL import Image
 scratch = pathlib.Path("/tmp/fig5check"); scratch.mkdir(exist_ok=True)
