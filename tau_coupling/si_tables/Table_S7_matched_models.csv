@@ -1,0 +1,31 @@
+evaluation,force_field,environment,region,model_contrast,model_C_over_D2_deg_per_rad2,residual,lo,hi
+minimized,ff14SB,vacuum,alpha,0.0788,2.59,-0.1485,-0.2,-0.0957
+minimized,ff14SB,vacuum,beta,0.0189,0.62,-0.0378,-0.1262,0.0522
+minimized,ff14SB,vacuum,ppii,-0.0101,-0.33,-0.1812,-0.2444,-0.1176
+minimized,ff14SB,GBn2,alpha,0.0722,2.37,-0.1418,-0.1936,-0.0889
+minimized,ff14SB,GBn2,beta,0.0229,0.75,-0.0419,-0.13,0.0479
+minimized,ff14SB,GBn2,ppii,-0.0102,-0.33,-0.1811,-0.2443,-0.118
+minimized,ff14SB,OBC2,alpha,0.0744,2.44,-0.1441,-0.1958,-0.0912
+minimized,ff14SB,OBC2,beta,0.0131,0.43,-0.0321,-0.1199,0.0575
+minimized,ff14SB,OBC2,ppii,-0.008,-0.26,-0.1833,-0.2466,-0.1202
+minimized,ff19SB,vacuum,alpha,0.0793,2.6,-0.1489,-0.2006,-0.0959
+minimized,ff19SB,vacuum,beta,0.0169,0.55,-0.0358,-0.1241,0.0542
+minimized,ff19SB,vacuum,ppii,-0.0082,-0.27,-0.1831,-0.2464,-0.1195
+minimized,ff19SB,GBn2,alpha,0.0725,2.38,-0.1422,-0.194,-0.0892
+minimized,ff19SB,GBn2,beta,0.0212,0.7,-0.0401,-0.1284,0.0498
+minimized,ff19SB,GBn2,ppii,-0.0088,-0.29,-0.1825,-0.2456,-0.119
+minimized,CHARMM36,vacuum,alpha,0.1028,3.37,-0.1725,-0.2244,-0.1198
+minimized,CHARMM36,vacuum,beta,0.0251,0.82,-0.044,-0.1332,0.0464
+minimized,CHARMM36,vacuum,ppii,-0.0254,-0.83,-0.1659,-0.23,-0.1011
+300 K umbrella MD,ff14SB,vacuum,alpha,0.0816,2.68,-0.1512,-0.2029,-0.0985
+300 K umbrella MD,ff14SB,vacuum,beta,0.0154,0.51,-0.0344,-0.1222,0.0556
+300 K umbrella MD,ff14SB,vacuum,ppii,-0.0092,-0.3,-0.182,-0.2452,-0.1188
+300 K umbrella MD,ff14SB,GBn2,alpha,0.0647,2.12,-0.1344,-0.1862,-0.0815
+300 K umbrella MD,ff14SB,GBn2,beta,0.0277,0.91,-0.0467,-0.1347,0.0431
+300 K umbrella MD,ff14SB,GBn2,ppii,0.005,0.16,-0.1963,-0.2597,-0.1326
+300 K umbrella MD,ff14SB,TIP3P,alpha,0.0699,2.29,-0.1396,-0.1918,-0.0869
+300 K umbrella MD,ff14SB,TIP3P,beta,0.0179,0.59,-0.0368,-0.1248,0.0528
+300 K umbrella MD,ff14SB,TIP3P,ppii,-0.0125,-0.41,-0.1788,-0.2416,-0.1154
+300 K umbrella MD,ff19SB,OPC,alpha,0.0755,2.48,-0.1452,-0.1975,-0.0926
+300 K umbrella MD,ff19SB,OPC,beta,0.0133,0.44,-0.0323,-0.1207,0.0575
+300 K umbrella MD,ff19SB,OPC,ppii,-0.0083,-0.27,-0.183,-0.2466,-0.1199

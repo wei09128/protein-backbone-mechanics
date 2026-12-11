@@ -1,0 +1,5 @@
+region,offset_phi,offset_psi,residues,pdb_entries
+alpha,10,10,490,462
+alpha,10,-10,1222,1014
+alpha,-10,10,4212,2824
+alpha,-10,-10,1925,1570

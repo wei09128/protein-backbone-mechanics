@@ -1,0 +1,5 @@
+region,offset_phi,offset_psi,dedup_residues,entries,proteins,top_protein,top_protein_residues,pass_rule
+beta,-10,-10,218,168,32,P37840,142,True
+beta,-10,10,216,161,34,P37840,128,True
+beta,10,-10,101,92,24,P37840,47,True
+beta,10,10,52,50,13,P37840,30,False

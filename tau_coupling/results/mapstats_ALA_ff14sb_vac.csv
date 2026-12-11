@@ -1,0 +1,2 @@
+model,offset,shape_rmse,r_all,n_all,r_sig,n_sig,sign_agree_sig
+ff14sb_vac,1.8139052532758768,0.725677531236405,0.4990960288934095,75,0.5375464800962634,25,0.68

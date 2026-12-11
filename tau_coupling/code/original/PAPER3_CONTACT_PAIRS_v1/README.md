@@ -1,0 +1,6 @@
+# Alternate-state contact pair candidates
+Run bash PAPER3_CONTACT_PAIRS_v1/run_pairs.sh from /mnt/c/Wei/PBM in amber. If needed pass the intake return ZIP path as the first argument. The intake ZIP can be obtained by unzipping the uploaded return or copied from its PC output location; the script requires the ZIP itself. Requires NumPy and SciPy. No simulations or downloads; validates cache file hashes against intake.
+
+Exploratory candidate screen: each phi/psi difference <=5 degrees; alternate occupancy >=0.2, backbone B <=30; identical target heavy-atom coverage. Fixed partner sidechain atoms have occupancy >=0.9, B <=30. Distance switch <=3.5 Angstrom in one state and >=4.5 in the other; records atom pair, distances, and whether distance exceeds 5-A search radius. Partners with any alternate labels are excluded. No chemistry-specific contact classification, crystal symmetry, chi2, or electron-density assessment. Adjacent backbone state labels still require coherent-state review. Rows are retained irrespective of tau difference, including identical N/CA/C coordinates as flagged controls. No selection on outcome sign or magnitude.
+
+Return _RETURN.zip. Candidate counts are feasibility evidence, not independent observations or a mechanism result. No registered effect test is performed.

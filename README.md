@@ -125,6 +125,10 @@ protein-backbone-mechanics/
 │   ├── tau_coupling/                 # figures, source-data package; earlier_versions/
 │   └── paper4_TOC.png, paper4_figure1_protein_amber_mechlib.png ... paper4_figure9_resolution_check.png
 │
+├── tau_coupling/                     # τ-coupling revision: code, results, SI tables, umbrella windows
+│
+├── restraint_imprint/                # restraint-imprint paper (Nature Communications); see its README
+│
 └── scripts/                           # Analysis pipeline, prefixed by paper (paper1_*, paper2_*,
                                         # tau_coupling_*, paper4_*) plus shared utilities (geom_utils.py,
                                         # molcore.py, nerf_builder.py, pdb_loader.py,
@@ -176,6 +180,8 @@ Asks whether local peptide physics explains how backbone bond angles, above all 
 proteins. Isolated-peptide models are compared with protein structures at matched φ/ψ sampling, so that differences
 cannot come from where in the Ramachandran plane each set happens to sample. Earlier versions (the GAM coupling
 analysis and the Ramachandran-mechanics paper) are kept under `manuscript/tau_coupling/earlier_versions/`.
+Analyses added for the PROTEINS revision (umbrella MD at 300 K, ten peptide models, cryo-EM/NMR/AlphaFold cohorts,
+SI tables and raw umbrella windows) are in `tau_coupling/` (see its README).
 
 ### Restraint imprint
 Measures how much of a restraint library crystallographic refinement writes into deposited coordinates, finds the

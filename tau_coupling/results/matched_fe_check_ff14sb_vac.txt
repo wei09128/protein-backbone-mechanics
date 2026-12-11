@@ -1,0 +1,3 @@
+ff14sb_vac alpha: PDBs 4056, in >=2 corners 1452; FE protein -0.0433 model +0.0787 residual -0.1220 [-0.1909, -0.0496]
+ff14sb_vac beta: PDBs 1774, in >=2 corners 262; FE protein -0.1788 model +0.0225 residual -0.2013 [-0.4086, +0.0113]
+ff14sb_vac ppii: PDBs 2867, in >=2 corners 714; FE protein -0.1929 model -0.0098 residual -0.1830 [-0.2979, -0.0725]

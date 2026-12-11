@@ -1,0 +1,16 @@
+model,region,C,fit_range,G1,halves,G2,max_abs_z,mean_z2,G3
+ff14SB vacuum,alpha,+0.1310 ± 0.0066,+0.128 to +0.136,pass,+0.1242 / +0.1377,pass,1.88,0.73,pass
+ff14SB vacuum,beta,+0.0149 ± 0.0083,+0.015 to +0.026,pass,+0.0072 / +0.0225,pass,1.36,0.47,pass
+ff14SB vacuum,ppii,+0.0119 ± 0.0077,+0.004 to +0.018,pass,+0.0158 / +0.0080,pass,1.53,0.43,pass
+ff14SB GBn2,alpha,+0.1105 ± 0.0068,+0.089 to +0.111,fail,+0.1133 / +0.1077,pass,1.75,0.85,pass
+ff14SB GBn2,beta,+0.0374 ± 0.0080,+0.025 to +0.038,pass,+0.0385 / +0.0366,pass,1.5,0.48,pass
+ff14SB GBn2,ppii,+0.0410 ± 0.0073,+0.019 to +0.041,fail,+0.0271 / +0.0548,pass,1.86,0.72,pass
+ff14SB TIP3P,alpha,+0.1221 ± 0.0069,+0.122 to +0.160,fail,+0.1226 / +0.1218,pass,1.97,0.5,pass
+ff14SB TIP3P,beta,+0.0161 ± 0.0082,+0.003 to +0.017,pass,+0.0215 / +0.0107,pass,1.66,0.64,pass
+ff14SB TIP3P,ppii,+0.0128 ± 0.0070,+0.007 to +0.013,pass,+0.0194 / +0.0062,pass,1.34,0.34,pass
+"ff19SB OPC, original",alpha,+0.1273 ± 0.0072,+0.118 to +0.127,pass,+0.1184 / +0.1361,pass,2.27,0.74,pass
+"ff19SB OPC, original",beta,+0.0231 ± 0.0085,+0.013 to +0.025,pass,+0.0283 / +0.0181,pass,6.15,9.81,fail
+"ff19SB OPC, original",ppii,+0.0166 ± 0.0077,+0.006 to +0.017,pass,+0.0268 / +0.0062,pass,8.64,15.98,fail
+"ff19SB OPC, fresh-start replaced (primary)",alpha,+0.1273 ± 0.0072,+0.118 to +0.127,pass,+0.1184 / +0.1361,pass,2.27,0.74,pass
+"ff19SB OPC, fresh-start replaced (primary)",beta,+0.0177 ± 0.0086,-0.002 to +0.026,fail,+0.0207 / +0.0148,pass,1.48,0.51,pass
+"ff19SB OPC, fresh-start replaced (primary)",ppii,+0.0126 ± 0.0081,+0.008 to +0.013,pass,+0.0207 / +0.0043,pass,1.96,0.45,pass

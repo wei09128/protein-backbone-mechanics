@@ -1,0 +1,39 @@
+{
+ "selected": {
+  "additive": {
+   "harmonics": 12,
+   "alpha": 10.0,
+   "validation_mse": 3.226605238516699
+  },
+  "joint": {
+   "harmonics": 6,
+   "alpha": 10.0,
+   "validation_mse": 3.1243959313571112
+  }
+ },
+ "max_reproduced_structure_MSE_error": 4.5705661477768444e-12,
+ "heldout_gain_deg2": 0.10605072015378443,
+ "conditional_PDB_bootstrap_95CI": [
+  0.09914062794222585,
+  0.11316987295980563
+ ],
+ "training_support_bins": 467,
+ "software": {
+  "numpy": "2.5.3",
+  "pandas": "3.0.5"
+ },
+ "coefficient_comparison_vs_D008_and_additive_npz": {
+  "additive": {
+   "max_abs_coef_diff": 2.3842039453825237e-13,
+   "abs_intercept_diff": 2.842170943040401e-14
+  },
+  "joint": {
+   "max_abs_coef_diff": 2.124495024347084e-12,
+   "abs_intercept_diff": 4.831690603168681e-13
+  }
+ },
+ "runner_sha256_prefix": "c0fd2d8c",
+ "fourier_helper_sha256_prefix": "710c6365",
+ "partition_sha256_prefix": "1cfe2f20",
+ "verdict": "original runner reproduces archived models, maps and held-out gain"
+}
